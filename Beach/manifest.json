@@ -1,0 +1,319 @@
+{
+  "name": "Beach",
+  "source": "Generic Southern California beach (Santa Monica / Venice / Laguna / Huntington looks); no reference video",
+  "approximate": true,
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Clear Day",
+  "bounds": {
+    "min": [
+      -260,
+      -31.077,
+      -150
+    ],
+    "max": [
+      260,
+      37.504,
+      250
+    ]
+  },
+  "groups": [
+    "Sand and headland",
+    "Ocean",
+    "Surf",
+    "Palms and plants",
+    "Promenade",
+    "Pier",
+    "Lifeguard towers",
+    "Beach life",
+    "Rocks and dunes"
+  ],
+  "cameras": [
+    [
+      "Beach wide",
+      [
+        -6,
+        3.2,
+        10
+      ],
+      [
+        40,
+        2.2,
+        -12
+      ]
+    ],
+    [
+      "Lifeguard tower",
+      [
+        20,
+        1.6,
+        6
+      ],
+      [
+        14,
+        4.4,
+        -4
+      ]
+    ],
+    [
+      "Tower deck",
+      [
+        14.6,
+        5.861,
+        -2.4
+      ],
+      [
+        -20,
+        2,
+        12
+      ]
+    ],
+    [
+      "Pier from the sand",
+      [
+        22,
+        1.7,
+        2
+      ],
+      [
+        36,
+        5.5,
+        60
+      ]
+    ],
+    [
+      "On the pier",
+      [
+        32.5,
+        6.9,
+        0
+      ],
+      [
+        35,
+        6.8,
+        90
+      ]
+    ],
+    [
+      "Pier cafe",
+      [
+        40,
+        7,
+        94
+      ],
+      [
+        34,
+        7.4,
+        109
+      ]
+    ],
+    [
+      "Waterline",
+      [
+        -14,
+        0.9,
+        7.017
+      ],
+      [
+        22,
+        0.5,
+        15.213
+      ]
+    ],
+    [
+      "Palm promenade",
+      [
+        -30,
+        6.3,
+        -41
+      ],
+      [
+        40,
+        9.5,
+        -44
+      ]
+    ],
+    [
+      "Headland",
+      [
+        -22,
+        2.2,
+        10
+      ],
+      [
+        -66,
+        10,
+        0
+      ]
+    ],
+    [
+      "Jetty",
+      [
+        -44,
+        2.2,
+        12
+      ],
+      [
+        -50,
+        1,
+        42
+      ]
+    ],
+    [
+      "Volleyball",
+      [
+        -31,
+        1.9,
+        -5
+      ],
+      [
+        -37,
+        1.4,
+        -22
+      ]
+    ],
+    [
+      "Snack shack",
+      [
+        3,
+        2.6,
+        -18
+      ],
+      [
+        -2,
+        3,
+        -31
+      ]
+    ],
+    [
+      "Fire rings",
+      [
+        77,
+        2.5,
+        -5
+      ],
+      [
+        87,
+        0.6,
+        -14
+      ]
+    ],
+    [
+      "Establishing aerial",
+      [
+        70,
+        48,
+        70
+      ],
+      [
+        0,
+        0,
+        -10
+      ]
+    ]
+  ],
+  "spots": {
+    "towerDeck12": [
+      -23.64134848206336,
+      3.94,
+      -3.627
+    ],
+    "towerDeck13": [
+      14,
+      4.271,
+      -1.6
+    ],
+    "sandFront": [
+      10,
+      1.385,
+      0
+    ],
+    "waterline": [
+      0,
+      0.281,
+      11.323
+    ],
+    "pierDeck": [
+      34,
+      5.35,
+      40
+    ],
+    "pierEnd": [
+      41,
+      5.35,
+      115
+    ],
+    "promenade": [
+      0,
+      4.695,
+      -42
+    ],
+    "snackCounter": [
+      -2,
+      4.417,
+      -26.6
+    ],
+    "volleyball": [
+      -30,
+      1.678,
+      -18
+    ],
+    "fireRing": [
+      85,
+      1.623,
+      -12.5
+    ],
+    "jettyTip": [
+      -49,
+      1.322,
+      40
+    ],
+    "headlandTop": [
+      -72,
+      23.845,
+      -10
+    ],
+    "carPark": [
+      40,
+      4.58,
+      -71
+    ]
+  },
+  "spotChecks": {
+    "towerDeck12": "ok",
+    "towerDeck13": "ok",
+    "sandFront": "ok",
+    "waterline": "ok",
+    "pierDeck": "ok",
+    "pierEnd": "ok",
+    "promenade": "ok",
+    "snackCounter": "ok",
+    "volleyball": "ok",
+    "fireRing": "ok",
+    "jettyTip": "ok",
+    "headlandTop": "ok",
+    "carPark": "ok"
+  },
+  "textureBytes": {
+    "iceplant": 221473,
+    "lawn": 487378,
+    "sandstone": 347528,
+    "sand": 1661156,
+    "wetsand": 146427,
+    "water": 30415,
+    "foam": 5784,
+    "palmbark": 14974,
+    "fanleaf": 13797,
+    "frond": 23978,
+    "dunegrass": 9453,
+    "concrete": 88790,
+    "planks": 158223,
+    "asphalt": 460601,
+    "boards": 45936,
+    "canvas": 52664,
+    "net": 408,
+    "granite": 225806
+  },
+  "notes": "Built for a 2 m R6. Sea level y=0; promenade terrace y=4.5; pier deck y=5.2. Spot y values are ground heights.",
+  "sha256": "90cc93380743a4519d7780ca74d46cfea6719617ef0da5fbba2bb6d4df3fe25c"
+}

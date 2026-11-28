@@ -1,0 +1,336 @@
+{
+  "name": "Mountain",
+  "source": "Generic Canadian Rockies hike (Moraine Lake / Lake Louise / Lake Agnes looks); no reference video",
+  "approximate": true,
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Mountain Day",
+  "bounds": {
+    "min": [
+      -235,
+      -2.4,
+      -240
+    ],
+    "max": [
+      245,
+      197.542,
+      213.75
+    ]
+  },
+  "groups": [
+    "Valley and slopes",
+    "Peaks",
+    "Lake and falls",
+    "Forest",
+    "Boulders and cairns",
+    "Trail structures"
+  ],
+  "cameras": [
+    [
+      "Lake and peaks",
+      [
+        -2,
+        2.16,
+        30
+      ],
+      [
+        -40,
+        14,
+        56
+      ]
+    ],
+    [
+      "Canoe dock",
+      [
+        -21,
+        4.023,
+        19
+      ],
+      [
+        -14,
+        0.5,
+        28
+      ]
+    ],
+    [
+      "Trailhead",
+      [
+        -2,
+        2.151,
+        32
+      ],
+      [
+        -6,
+        2.26,
+        25
+      ]
+    ],
+    [
+      "Forest switchback",
+      [
+        16,
+        5.369,
+        18
+      ],
+      [
+        0,
+        8.946,
+        9
+      ]
+    ],
+    [
+      "Falls bridge",
+      [
+        45,
+        27.281,
+        -34
+      ],
+      [
+        60,
+        26.181,
+        -40
+      ]
+    ],
+    [
+      "On the bridge",
+      [
+        52,
+        27.381,
+        -38.2
+      ],
+      [
+        66,
+        27.381,
+        -38
+      ]
+    ],
+    [
+      "Waterfall",
+      [
+        54.363,
+        13.351,
+        -30
+      ],
+      [
+        57.967,
+        21,
+        -47
+      ]
+    ],
+    [
+      "Viewpoint",
+      [
+        64.5,
+        28.581,
+        -43.6
+      ],
+      [
+        57.967,
+        18,
+        -47.5
+      ]
+    ],
+    [
+      "Tea house",
+      [
+        -2,
+        26.714,
+        -30
+      ],
+      [
+        -6,
+        30.034,
+        -46
+      ]
+    ],
+    [
+      "Meadow larches",
+      [
+        8,
+        30.712,
+        -50
+      ],
+      [
+        40,
+        30,
+        -70
+      ]
+    ],
+    [
+      "Tarn",
+      [
+        35,
+        30.027,
+        -49
+      ],
+      [
+        55,
+        29.5,
+        -66
+      ]
+    ],
+    [
+      "Campsite",
+      [
+        -18,
+        26.972,
+        -30
+      ],
+      [
+        -25,
+        25.983,
+        -37
+      ]
+    ],
+    [
+      "Scree climb",
+      [
+        -1,
+        39.407,
+        -71
+      ],
+      [
+        16,
+        63.889,
+        -96
+      ]
+    ],
+    [
+      "Summit",
+      [
+        12.5,
+        61.589,
+        -94
+      ],
+      [
+        19.5,
+        61.489,
+        -98.5
+      ]
+    ],
+    [
+      "Summit view",
+      [
+        15,
+        62.289,
+        -93
+      ],
+      [
+        -20,
+        34,
+        20
+      ]
+    ],
+    [
+      "Establishing aerial",
+      [
+        80,
+        75,
+        70
+      ],
+      [
+        0,
+        15,
+        -25
+      ]
+    ]
+  ],
+  "spots": {
+    "trailhead": [
+      -6,
+      0.46,
+      29
+    ],
+    "dockEnd": [
+      -18.5,
+      0.54,
+      30.8
+    ],
+    "switchback": [
+      16,
+      3.162,
+      21
+    ],
+    "bridgeWest": [
+      49,
+      25.681,
+      -38
+    ],
+    "bridgeMiddle": [
+      57.7,
+      25.261,
+      -38
+    ],
+    "viewpoint": [
+      67.8,
+      25.681,
+      -41.6
+    ],
+    "teaHousePorch": [
+      -6,
+      28.084,
+      -40.4
+    ],
+    "meadow": [
+      10,
+      29.888,
+      -52
+    ],
+    "tarnBoardwalk": [
+      36,
+      29.322,
+      -51
+    ],
+    "campsite": [
+      -21.5,
+      24.983,
+      -33.2
+    ],
+    "scree": [
+      8,
+      40.189,
+      -76
+    ],
+    "summit": [
+      16,
+      60.489,
+      -96
+    ]
+  },
+  "spotChecks": {
+    "trailhead": "ok",
+    "dockEnd": "ok",
+    "switchback": "ok",
+    "bridgeWest": "ok",
+    "bridgeMiddle": "ok",
+    "viewpoint": "ok",
+    "teaHousePorch": "ok",
+    "meadow": "ok",
+    "tarnBoardwalk": "ok",
+    "campsite": "ok",
+    "scree": "ok",
+    "summit": "ok"
+  },
+  "textureBytes": {
+    "scree": 316289,
+    "limestone": 439936,
+    "meadow": 501089,
+    "snow": 61960,
+    "trail": 40443,
+    "forestfloor": 377617,
+    "water": 13577,
+    "cascade": 10988,
+    "bark": 64261,
+    "needles": 110147,
+    "spruce": 57074,
+    "larchmass": 126284,
+    "larch": 67258,
+    "tuft": 8618,
+    "boulder": 247649,
+    "planks": 158223,
+    "masonry": 205068,
+    "roofmetal": 10300
+  },
+  "notes": "Built for a 2 m R6. Lake surface y=0; trees: 230 spruce, 34 larch. Bridge deck between bridgeWest and the viewpoint; spot y values are ground heights.",
+  "sha256": "f0e931382919ac36178bf49ba6e7341270ddb61e2e79b1312eb8f1c9d63dc0d1"
+}
