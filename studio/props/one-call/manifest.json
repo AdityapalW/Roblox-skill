@@ -1,0 +1,682 @@
+[
+  {
+    "id": "smartphone",
+    "label": "Smartphone",
+    "tags": [
+      "phone",
+      "handheld"
+    ],
+    "nodes": [
+      "screen"
+    ],
+    "notes": "Screen material screen.off; screen node. Swap to smartphone-screen-on for a lit call.",
+    "height": 0.46,
+    "bytes": 12212,
+    "file": "smartphone.glb"
+  },
+  {
+    "id": "smartphone-screen-on",
+    "label": "Smartphone Screen On",
+    "tags": [
+      "phone",
+      "handheld"
+    ],
+    "nodes": [
+      "screen"
+    ],
+    "notes": "Screen material screen.on; paired on/off GLBs.",
+    "height": 0.46,
+    "bytes": 18096,
+    "file": "smartphone-screen-on.glb"
+  },
+  {
+    "id": "smartphone-smashed",
+    "label": "Smartphone Smashed",
+    "tags": [
+      "phone",
+      "damaged"
+    ],
+    "nodes": [
+      "screen"
+    ],
+    "notes": "",
+    "height": 0.4717944487638474,
+    "bytes": 16664,
+    "file": "smartphone-smashed.glb"
+  },
+  {
+    "id": "digital-alarm-clock",
+    "label": "Digital Alarm Clock",
+    "tags": [
+      "clock"
+    ],
+    "nodes": [
+      "digit.mount"
+    ],
+    "notes": "Snap a digit-panel origin to [0, 0.11, 0.176] relative to this clock; see README.",
+    "height": 0.5605,
+    "bytes": 12344,
+    "file": "digital-alarm-clock.glb"
+  },
+  {
+    "id": "clock-digits-1200-red",
+    "label": "Clock Digits 1200 Red",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13884,
+    "file": "clock-digits-1200-red.glb"
+  },
+  {
+    "id": "clock-digits-1201-red",
+    "label": "Clock Digits 1201 Red",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13580,
+    "file": "clock-digits-1201-red.glb"
+  },
+  {
+    "id": "clock-digits-1202-red",
+    "label": "Clock Digits 1202 Red",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13796,
+    "file": "clock-digits-1202-red.glb"
+  },
+  {
+    "id": "clock-digits-1203-red",
+    "label": "Clock Digits 1203 Red",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13796,
+    "file": "clock-digits-1203-red.glb"
+  },
+  {
+    "id": "clock-digits-0947-red",
+    "label": "Clock Digits 0947 Red",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13876,
+    "file": "clock-digits-0947-red.glb"
+  },
+  {
+    "id": "clock-digits-1200-amber",
+    "label": "Clock Digits 1200 Amber",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13884,
+    "file": "clock-digits-1200-amber.glb"
+  },
+  {
+    "id": "clock-digits-1203-amber",
+    "label": "Clock Digits 1203 Amber",
+    "tags": [
+      "clock",
+      "digits"
+    ],
+    "nodes": [
+      "digits",
+      "digit.0",
+      "digit.1",
+      "digit.2",
+      "digit.3"
+    ],
+    "notes": "Place at [0, 0.11, 0.176] relative to digital-alarm-clock; panel bottom 0, digit centre 0.18.",
+    "height": 0.36,
+    "bytes": 13796,
+    "file": "clock-digits-1203-amber.glb"
+  },
+  {
+    "id": "birthday-cake-10",
+    "label": "Birthday Cake 10",
+    "tags": [
+      "birthday"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.905,
+    "bytes": 27484,
+    "file": "birthday-cake-10.glb"
+  },
+  {
+    "id": "number-10-balloon",
+    "label": "Number 10 Balloon",
+    "tags": [
+      "birthday"
+    ],
+    "nodes": [
+      "balloon"
+    ],
+    "notes": "",
+    "height": 1.7634359061375855,
+    "bytes": 15852,
+    "file": "number-10-balloon.glb"
+  },
+  {
+    "id": "party-hat",
+    "label": "Party Hat",
+    "tags": [
+      "birthday",
+      "headwear"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.6450000059604645,
+    "bytes": 9436,
+    "file": "party-hat.glb"
+  },
+  {
+    "id": "claw-hammer",
+    "label": "Claw Hammer",
+    "tags": [
+      "handheld"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.7649999999999999,
+    "bytes": 12380,
+    "file": "claw-hammer.glb"
+  },
+  {
+    "id": "window-ac-unit",
+    "label": "Window Ac Unit",
+    "tags": [
+      "appliance",
+      "danger"
+    ],
+    "nodes": [
+      "housing"
+    ],
+    "notes": "",
+    "height": 0.7,
+    "bytes": 13104,
+    "file": "window-ac-unit.glb"
+  },
+  {
+    "id": "window-ac-unit-smashed",
+    "label": "Window Ac Unit Smashed",
+    "tags": [
+      "appliance",
+      "damaged"
+    ],
+    "nodes": [
+      "housing"
+    ],
+    "notes": "",
+    "height": 0.8446063042088555,
+    "bytes": 13796,
+    "file": "window-ac-unit-smashed.glb"
+  },
+  {
+    "id": "ice-cream-truck",
+    "label": "Ice Cream Truck",
+    "tags": [
+      "vehicle"
+    ],
+    "nodes": [
+      "wheel.rear.left",
+      "wheel.front.left",
+      "wheel.rear.right",
+      "wheel.front.right",
+      "door.side",
+      "hatch.serving",
+      "livery"
+    ],
+    "notes": "Front +Z. Wheels spin around local X. Door side pivots at front edge about Y; serving hatch pivots at top about Z.",
+    "height": 3.16,
+    "bytes": 29640,
+    "file": "ice-cream-truck.glb"
+  },
+  {
+    "id": "school-bus",
+    "label": "School Bus",
+    "tags": [
+      "vehicle",
+      "rescue"
+    ],
+    "nodes": [
+      "shell",
+      "interior",
+      "seat.left.1",
+      "seat.left.2",
+      "seat.left.3",
+      "seat.left.4",
+      "seat.left.5",
+      "seat.left.6",
+      "seat.right.1",
+      "seat.right.2",
+      "seat.right.3",
+      "seat.right.4",
+      "seat.right.5",
+      "seat.right.6",
+      "window.1.left",
+      "window.2.left",
+      "window.3.left",
+      "window.4.left",
+      "window.5.left",
+      "window.6.left",
+      "window.7.left",
+      "window.8.left",
+      "window.9.left",
+      "window.10.left",
+      "window.1.right",
+      "window.2.right",
+      "window.3.right",
+      "window.4.right",
+      "window.5.right",
+      "window.6.right",
+      "window.7.right",
+      "window.8.right",
+      "window.9.right",
+      "window.10.right",
+      "door.front",
+      "wheel.rear.left",
+      "wheel.front.left",
+      "wheel.rear.right",
+      "wheel.front.right"
+    ],
+    "notes": "Front +Z. Windows window.1.left…window.10.left and window.1.right…window.10.right are independent top-level panes; hide/remove before rescue. Six double rows (12 passengers) plus driver. Seat width 1.66 m fits the 1.57 m R6 with arms at its sides; standing aisle is narrow.",
+    "height": 3.365,
+    "bytes": 37784,
+    "file": "school-bus.glb"
+  },
+  {
+    "id": "lightning-bolt",
+    "label": "Lightning Bolt",
+    "tags": [
+      "fx",
+      "billboard"
+    ],
+    "nodes": [
+      "bolt"
+    ],
+    "notes": "Unlit double-sided silhouette; orient plane to camera at shot time.",
+    "height": 2.799999952316284,
+    "bytes": 1660,
+    "file": "lightning-bolt.glb"
+  },
+  {
+    "id": "scorched-streetlight",
+    "label": "Scorched Streetlight",
+    "tags": [
+      "danger",
+      "damaged"
+    ],
+    "nodes": [
+      "bend"
+    ],
+    "notes": "",
+    "height": 4.073335181055806,
+    "bytes": 16632,
+    "file": "scorched-streetlight.glb"
+  },
+  {
+    "id": "split-tree",
+    "label": "Split Tree",
+    "tags": [
+      "danger",
+      "damaged"
+    ],
+    "nodes": [
+      "trunk.left",
+      "trunk.right"
+    ],
+    "notes": "",
+    "height": 3.736912076703094,
+    "bytes": 22384,
+    "file": "split-tree.glb"
+  },
+  {
+    "id": "water-splash",
+    "label": "Water Splash",
+    "tags": [
+      "fx",
+      "billboard"
+    ],
+    "nodes": [
+      "splash"
+    ],
+    "notes": "Unlit double-sided splash. Camera-facing rotation supplied by shot.",
+    "height": 1.600000023841858,
+    "bytes": 1820,
+    "file": "water-splash.glb"
+  },
+  {
+    "id": "bubbles",
+    "label": "Bubbles",
+    "tags": [
+      "fx",
+      "billboard"
+    ],
+    "nodes": [
+      "bubble.0",
+      "bubble.1",
+      "bubble.2",
+      "bubble.3",
+      "bubble.4",
+      "bubble.5",
+      "bubble.6",
+      "bubble.7"
+    ],
+    "notes": "",
+    "height": 1.4729999992251397,
+    "bytes": 44040,
+    "file": "bubbles.glb"
+  },
+  {
+    "id": "ripple-ring",
+    "label": "Ripple Ring",
+    "tags": [
+      "fx",
+      "billboard"
+    ],
+    "nodes": [
+      "ring"
+    ],
+    "notes": "Rotate X -PI/2 for water surface; animate scale/opacity.",
+    "height": 2,
+    "bytes": 3840,
+    "file": "ripple-ring.glb"
+  },
+  {
+    "id": "rain-streaks-panel",
+    "label": "Rain Streaks Panel",
+    "tags": [
+      "fx",
+      "billboard"
+    ],
+    "nodes": [],
+    "notes": "Tall 4×7 m foreground layer. Slide down and repeat; camera-facing rotation is shot-owned.",
+    "height": 7.235160577939391,
+    "bytes": 9352,
+    "file": "rain-streaks-panel.glb"
+  },
+  {
+    "id": "debris-float",
+    "label": "Debris Float",
+    "tags": [
+      "fx",
+      "debris"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.8605948017070087,
+    "bytes": 3924,
+    "file": "debris-float.glb"
+  },
+  {
+    "id": "hot-dog-roller-grill",
+    "label": "Hot Dog Roller Grill",
+    "tags": [
+      "food",
+      "appliance"
+    ],
+    "nodes": [
+      "rollers",
+      "roller.0",
+      "roller.1",
+      "roller.2",
+      "roller.3",
+      "roller.4",
+      "roller.5",
+      "roller.6"
+    ],
+    "notes": "Roller group is an assembly; spin roller.0…roller.6 about local X individually.",
+    "height": 0.33050000000000007,
+    "bytes": 17256,
+    "file": "hot-dog-roller-grill.glb"
+  },
+  {
+    "id": "hot-dog",
+    "label": "Hot Dog",
+    "tags": [
+      "food"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.1050000000000001,
+    "bytes": 4032,
+    "file": "hot-dog.glb"
+  },
+  {
+    "id": "hot-dog-in-bun",
+    "label": "Hot Dog In Bun",
+    "tags": [
+      "food"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.22100000000000003,
+    "bytes": 10260,
+    "file": "hot-dog-in-bun.glb"
+  },
+  {
+    "id": "barber-chair",
+    "label": "Barber Chair",
+    "tags": [
+      "furniture"
+    ],
+    "nodes": [
+      "seat"
+    ],
+    "notes": "seat pivot swivels around Y at pedestal top.",
+    "height": 2.175,
+    "bytes": 16164,
+    "file": "barber-chair.glb"
+  },
+  {
+    "id": "hair-clippers",
+    "label": "Hair Clippers",
+    "tags": [
+      "handheld"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.3825,
+    "bytes": 12700,
+    "file": "hair-clippers.glb"
+  },
+  {
+    "id": "barber-cape",
+    "label": "Barber Cape",
+    "tags": [
+      "clothes"
+    ],
+    "nodes": [
+      "cape"
+    ],
+    "notes": "Draped flat cape; position over seated torso, top at collar.",
+    "height": 1.350000023841858,
+    "bytes": 8200,
+    "file": "barber-cape.glb"
+  },
+  {
+    "id": "bowl-cut-hair",
+    "label": "Bowl Cut Hair",
+    "tags": [
+      "hair",
+      "headwear"
+    ],
+    "nodes": [],
+    "notes": "2 m R6 head overlay. After head-centre attachment start at local Y=+0.035 m (root grounded), hide original hair. Outer width .56 m; clear interior width .47 m, depth .46 m; verified over the 2 m Liam head (.452 m wide).",
+    "height": 0.22500000000000003,
+    "bytes": 11800,
+    "file": "bowl-cut-hair.glb"
+  },
+  {
+    "id": "bowl-cut-hair-brown",
+    "label": "Bowl Cut Hair Brown",
+    "tags": [
+      "hair",
+      "headwear"
+    ],
+    "nodes": [],
+    "notes": "2 m R6 head overlay. After head-centre attachment start at local Y=+0.035 m (root grounded), hide original hair. Outer width .56 m; clear interior width .47 m, depth .46 m; verified over the 2 m Liam head (.452 m wide).",
+    "height": 0.22500000000000003,
+    "bytes": 11804,
+    "file": "bowl-cut-hair-brown.glb"
+  },
+  {
+    "id": "school-trash-can",
+    "label": "School Trash Can",
+    "tags": [
+      "school",
+      "container"
+    ],
+    "nodes": [
+      "lid"
+    ],
+    "notes": "Clear interior 1.73×1.0×2.0 m; 1.57 m R6 fits feet-first. lid pivots about X on rear rim.",
+    "height": 2.26,
+    "bytes": 19456,
+    "file": "school-trash-can.glb"
+  },
+  {
+    "id": "framed-newspaper",
+    "label": "Framed Newspaper",
+    "tags": [
+      "wall",
+      "art"
+    ],
+    "nodes": [
+      "art.newspaper-front-page"
+    ],
+    "notes": "",
+    "height": 1.52,
+    "bytes": 572648,
+    "file": "framed-newspaper.glb"
+  },
+  {
+    "id": "candle-lit",
+    "label": "Candle Lit",
+    "tags": [
+      "lighting"
+    ],
+    "nodes": [
+      "flame"
+    ],
+    "notes": "Emissive flame only; add Point Light in editor for cast illumination.",
+    "height": 0.54,
+    "bytes": 21532,
+    "file": "candle-lit.glb"
+  },
+  {
+    "id": "bedside-lamp",
+    "label": "Bedside Lamp",
+    "tags": [
+      "lighting"
+    ],
+    "nodes": [],
+    "notes": "Add editor Point Light for cast illumination.",
+    "height": 0.7944999970197677,
+    "bytes": 12476,
+    "file": "bedside-lamp.glb"
+  },
+  {
+    "id": "wall-calendar",
+    "label": "Wall Calendar",
+    "tags": [
+      "wall"
+    ],
+    "nodes": [],
+    "notes": "",
+    "height": 0.8,
+    "bytes": 118556,
+    "file": "wall-calendar.glb"
+  },
+  {
+    "id": "kid-poster-1",
+    "label": "Kid Poster 1",
+    "tags": [
+      "wall",
+      "art"
+    ],
+    "nodes": [
+      "art.kid-poster-1"
+    ],
+    "notes": "",
+    "height": 1.02,
+    "bytes": 339256,
+    "file": "kid-poster-1.glb"
+  },
+  {
+    "id": "kid-poster-2",
+    "label": "Kid Poster 2",
+    "tags": [
+      "wall",
+      "art"
+    ],
+    "nodes": [
+      "art.kid-poster-2"
+    ],
+    "notes": "",
+    "height": 1.02,
+    "bytes": 362712,
+    "file": "kid-poster-2.glb"
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "name": "Jail",
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Night",
+  "notes": "Two rooms with a shared access hall. Portrait presets cover the barred cell and a staged phone call. All measurements are in metres.",
+  "bounds": {
+    "min": [
+      -6.5,
+      -0.21,
+      -3.757
+    ],
+    "max": [
+      6.5,
+      3.7,
+      6.1
+    ]
+  },
+  "cameras": [
+    [
+      "Through the bars",
+      [
+        -3.66,
+        1.7,
+        5.71
+      ],
+      [
+        -3.12,
+        1.66,
+        -1.73
+      ],
+      24
+    ],
+    [
+      "Cell interior",
+      [
+        -5.27,
+        1.59,
+        2.77
+      ],
+      [
+        -2.53,
+        1.32,
+        -2.11
+      ],
+      17
+    ],
+    [
+      "Cot and barred window",
+      [
+        -3.78,
+        1.36,
+        1.32
+      ],
+      [
+        -2.08,
+        1.36,
+        -2.58
+      ],
+      23
+    ],
+    [
+      "Phone room",
+      [
+        5.05,
+        1.93,
+        3.35
+      ],
+      [
+        4.59,
+        1.45,
+        -2.24
+      ],
+      19
+    ],
+    [
+      "Call angle",
+      [
+        5.76,
+        1.83,
+        0.76
+      ],
+      [
+        3.88,
+        1.4,
+        -2.55
+      ],
+      24
+    ],
+    [
+      "Phone insert",
+      [
+        3.27,
+        1.74,
+        -1.52
+      ],
+      [
+        3.72,
+        1.65,
+        -3.1
+      ],
+      30
+    ]
+  ],
+  "spots": {
+    "cellStanding": [
+      -3.54,
+      0,
+      -0.92
+    ],
+    "phoneCaller": [
+      3.71,
+      0,
+      -2.14
+    ],
+    "phoneEntry": [
+      3.77,
+      0.061,
+      3.6
+    ]
+  },
+  "props": [
+    {
+      "name": "Phone handset",
+      "file": "PhoneHandset.gltf",
+      "at": [
+        3.514,
+        1.3215,
+        -2.9804
+      ],
+      "rotationY": 0,
+      "hidden": false,
+      "notes": "Independent receiver. Position against the caller’s ear for the call."
+    },
+    {
+      "name": "Phone tether",
+      "file": "PhoneTether.gltf",
+      "at": [
+        3.7216,
+        0.883,
+        -3.0064
+      ],
+      "rotationY": 0,
+      "hidden": false,
+      "notes": "Resting-pose coil. Hide or restage when lifting the handset."
+    }
+  ],
+  "lights": 7,
+  "sha256": "5b35ec904123c77e2722657c7e1a12c500c53218ff3e2c36161014f3dc91af7f",
+  "bytes": 3962095,
+  "textureCredits": [
+    "Concrete Floor 01 and Rough Plaster 03 by Poly Haven (CC0), reused from the Suburban material library.",
+    "Canvas maps reused from Beach. Metal, painted finish and rubber textures generated procedurally."
+  ]
+}

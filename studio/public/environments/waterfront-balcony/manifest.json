@@ -1,0 +1,79 @@
+{
+  "name": "Waterfront Balcony",
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Clear Day",
+  "notes": "Penthouse with a 21 m oceanfront balcony and three stylized boats in adjacent berths.",
+  "bounds": {
+    "min": [
+      -290,
+      -0.42,
+      -368
+    ],
+    "max": [
+      290,
+      24.54,
+      16
+    ]
+  },
+  "cameras": [
+    [
+      "Balcony reveal",
+      [
+        1.3,
+        25.7,
+        -2.65
+      ],
+      [
+        0.85,
+        17.7,
+        -11.5
+      ],
+      14.2
+    ],
+    [
+      "Phone call",
+      [
+        3.36,
+        22.85,
+        -4.8
+      ],
+      [
+        1.22,
+        22.56,
+        -4.1
+      ],
+      28
+    ],
+    [
+      "Oceanfront tower",
+      [
+        29,
+        24,
+        -37
+      ],
+      [
+        0,
+        13,
+        -5
+      ],
+      20
+    ]
+  ],
+  "spots": {
+    "rex": [
+      1.22,
+      21,
+      -4.1
+    ],
+    "balconyFloor": [
+      0,
+      21,
+      -4.1
+    ]
+  },
+  "props": [],
+  "lights": 0,
+  "sha256": "fc9fde1eaff48514d751239336ed2a40dca5e2124e832e0c140c4f29a674be41",
+  "bytes": 1298291
+}

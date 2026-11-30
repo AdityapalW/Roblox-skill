@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jessica · Look review</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: 0; background: #e8e5dd; color: #242b32; font: 16px system-ui, sans-serif }
+  main { max-width: 1160px; margin: auto; padding: 24px }
+  h1 { margin: 0 0 18px; font-size: 28px }
+  .views { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px }
+  figure { margin: 0; border-radius: 12px; overflow: hidden; background: #cdd3d3 }
+  canvas { display: block; width: 100%; height: auto }
+  figcaption { padding: 10px 14px; font-weight: 650 }
+  @media (max-width: 640px) { .views { grid-template-columns: 1fr } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Jessica · Look review</h1>
+  <div class="views">
+    <figure><canvas id="front" width="440" height="530" aria-label="Jessica from the front"></canvas><figcaption>Front</figcaption></figure>
+    <figure><canvas id="back" width="440" height="530" aria-label="Jessica from behind"></canvas><figcaption>Back three-quarter</figcaption></figure>
+    <figure><canvas id="detail" width="440" height="530" aria-label="Close-up of Jessica’s hair and jersey"></canvas><figcaption>Hair and jersey detail</figcaption></figure>
+  </div>
+</main>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

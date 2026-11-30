@@ -1,4 +1,18 @@
-# Scenery Maps
+# Roblox Shorts Studio
+
+A local browser studio for building animated shorts with reusable characters, props and sets. The editor runs locally using Node.js and a browser.
+
+## Run Studio
+
+```sh
+cd studio
+npm ci
+npm run dev
+```
+
+Open http://127.0.0.1:5210/. The Studio includes cast, wardrobe, sets, props, camera and animation tracks, captions, and local video export. See [Studio documentation](studio/README.md) and the [film language guide](docs/film-language.md).
+
+## Scenery exports
 
 Five reusable 3D environments: Itlay, School, Suburban, Beach, and Mountain.
 

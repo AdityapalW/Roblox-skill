@@ -1,0 +1,7 @@
+[
+ {"id": "bus", "label": "School bus (user asset)", "tags": ["vehicle", "bus", "school"], "height": 3.4, "file": "bus.glb", "notes": "From Assets/bus.glb. Long axis is X in the source file."},
+ {"id": "ice-cream-truck", "label": "Ice-cream truck (user asset)", "tags": ["vehicle", "truck", "ice cream"], "height": 4.2, "file": "ice-cream-truck.glb", "notes": "From Assets/ice_cream_truck.glb. Long axis is Z; the height includes the cone on the roof."},
+ {"id": "big-ship", "label": "Expensive big ship (user asset)", "tags": ["vehicle", "ship", "yacht", "rich"], "height": 9, "file": "big-ship.glb", "notes": "From Assets/Expensive_big_ship.glb. Long axis is X."},
+ {"id": "yacht", "label": "Yacht (user asset)", "tags": ["vehicle", "boat", "yacht"], "height": 5.3, "file": "yacht.glb", "notes": "From Assets/yacht.glb. Long axis is Z."},
+ {"id": "boat", "label": "Boat (user asset)", "tags": ["vehicle", "boat", "ship"], "height": 5.7, "file": "boat.glb", "notes": "From Assets/boat.glb. Long axis is Z. Studio copy uses core glTF materials mapped from the legacy specular-glossiness materials."}
+]

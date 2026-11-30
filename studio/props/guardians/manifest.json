@@ -1,0 +1,212 @@
+[
+  {
+    "id": "golden-dog-guardian",
+    "label": "Golden dog guardian",
+    "height": 1.9653999999999998,
+    "bytes": 27952,
+    "file": "golden-dog-guardian.glb"
+  },
+  {
+    "id": "grey-tabby-standing",
+    "label": "Grey tabby · standing",
+    "height": 2.2887316896397674,
+    "bytes": 33116,
+    "file": "grey-tabby-standing.glb"
+  },
+  {
+    "id": "grey-tabby-sitting",
+    "label": "Grey tabby · sitting",
+    "height": 2.0763316896397677,
+    "bytes": 33548,
+    "file": "grey-tabby-sitting.glb"
+  },
+  {
+    "id": "pink-slipper",
+    "label": "Pink fuzzy slipper",
+    "height": 0.1065,
+    "bytes": 23508,
+    "file": "pink-slipper.glb"
+  },
+  {
+    "id": "toy-dinosaur",
+    "label": "Green T-rex plush",
+    "height": 0.29450000000000004,
+    "bytes": 26180,
+    "file": "toy-dinosaur.glb"
+  },
+  {
+    "id": "wrapped-gummy-bear",
+    "label": "Wrapped gummy bear",
+    "height": 0.127,
+    "bytes": 21912,
+    "file": "wrapped-gummy-bear.glb"
+  },
+  {
+    "id": "red-dodgeball",
+    "label": "Red rubber dodgeball",
+    "height": 0.29,
+    "bytes": 32588,
+    "file": "red-dodgeball.glb"
+  },
+  {
+    "id": "backpack-navy",
+    "label": "Navy backpack",
+    "height": 0.5690000000000001,
+    "bytes": 13320,
+    "file": "backpack-navy.glb"
+  },
+  {
+    "id": "backpack-red",
+    "label": "Red backpack",
+    "height": 0.5690000000000001,
+    "bytes": 13320,
+    "file": "backpack-red.glb"
+  },
+  {
+    "id": "paper-lunch-bag",
+    "label": "Paper lunch bag",
+    "height": 0.2985137336530856,
+    "bytes": 12580,
+    "file": "paper-lunch-bag.glb"
+  },
+  {
+    "id": "lunch-tray",
+    "label": "Lunch tray",
+    "height": 0.132,
+    "bytes": 23004,
+    "file": "lunch-tray.glb"
+  },
+  {
+    "id": "locker-graffiti",
+    "label": "Locker graffiti",
+    "height": 0.34,
+    "bytes": 10016,
+    "file": "locker-graffiti.glb"
+  },
+  {
+    "id": "bathroom-mirror",
+    "label": "Bathroom mirror",
+    "height": 0.99,
+    "bytes": 28460,
+    "file": "bathroom-mirror.glb"
+  },
+  {
+    "id": "birthday-cake",
+    "label": "Birthday cake",
+    "height": 0.5605,
+    "bytes": 16468,
+    "file": "birthday-cake.glb"
+  },
+  {
+    "id": "birthday-balloons",
+    "label": "Three balloons",
+    "height": 1.8879163925368803,
+    "bytes": 16864,
+    "file": "birthday-balloons.glb"
+  },
+  {
+    "id": "birthday-bunting",
+    "label": "Happy Birthday bunting",
+    "height": 0.3386546367823769,
+    "bytes": 29376,
+    "file": "birthday-bunting.glb"
+  },
+  {
+    "id": "single-bed",
+    "label": "Blue single bed",
+    "height": 0.94,
+    "bytes": 12816,
+    "file": "single-bed.glb"
+  },
+  {
+    "id": "rocket-poster",
+    "label": "Rocket poster",
+    "height": 0.87,
+    "bytes": 7076,
+    "file": "rocket-poster.glb"
+  },
+  {
+    "id": "wooden-desk",
+    "label": "Wooden desk · working drawer",
+    "height": 0.796,
+    "bytes": 13568,
+    "file": "wooden-desk.glb"
+  },
+  {
+    "id": "sleeping-bag",
+    "label": "Floor sleeping bag",
+    "height": 0.2295,
+    "bytes": 13424,
+    "file": "sleeping-bag.glb"
+  },
+  {
+    "id": "swings",
+    "label": "Swing set",
+    "height": 2.942467863219474,
+    "bytes": 16568,
+    "file": "swings.glb"
+  },
+  {
+    "id": "slide",
+    "label": "Slide",
+    "height": 2.4,
+    "bytes": 19572,
+    "file": "slide.glb"
+  },
+  {
+    "id": "climbing-frame",
+    "label": "Climbing frame",
+    "height": 2.375,
+    "bytes": 16644,
+    "file": "climbing-frame.glb"
+  },
+  {
+    "id": "sandbox",
+    "label": "Wood-border sandbox",
+    "height": 0.3185,
+    "bytes": 24340,
+    "file": "sandbox.glb"
+  },
+  {
+    "id": "chain-link-fence",
+    "label": "Chain-link fence · modular panel",
+    "height": 1.8875000000000002,
+    "bytes": 22796,
+    "file": "chain-link-fence.glb"
+  },
+  {
+    "id": "basketball-court",
+    "label": "Basketball hoop and asphalt",
+    "height": 4.107499999999999,
+    "bytes": 33392,
+    "file": "basketball-court.glb"
+  },
+  {
+    "id": "school-playground",
+    "label": "Assembled school playground",
+    "height": 4.208,
+    "bytes": 182684,
+    "file": "school-playground.glb"
+  },
+  {
+    "id": "sandbox-dust-burst",
+    "label": "Sandbox dust burst · sprite",
+    "height": 1.5299999999999998,
+    "bytes": 41952,
+    "file": "sandbox-dust-burst.glb"
+  },
+  {
+    "id": "guardian-shimmer",
+    "label": "Guardian appears · shimmer sprite",
+    "height": 2.55,
+    "bytes": 80616,
+    "file": "guardian-shimmer.glb"
+  },
+  {
+    "id": "speech-bubble",
+    "label": "Speech bubble · blank overlay",
+    "height": 1.05,
+    "bytes": 5328,
+    "file": "speech-bubble.glb"
+  }
+]

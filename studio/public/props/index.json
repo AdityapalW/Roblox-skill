@@ -1,0 +1,17 @@
+[
+ {
+  "pack": "assets",
+  "label": "Your assets",
+  "manifest": "assets/manifest.json"
+ },
+ {
+  "pack": "guardians",
+  "label": "Guardians",
+  "manifest": "guardians/manifest.json"
+ },
+ {
+  "pack": "one-call",
+  "label": "One Call",
+  "manifest": "one-call/manifest.json"
+ }
+]

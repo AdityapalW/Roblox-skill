@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "pyjamas-blue-stars-men",
+    "label": "Blue Star Pyjamas (men)",
+    "rig": "men",
+    "file": "outfits/pyjamas-blue-stars-men.glb",
+    "tags": [
+      "stars",
+      "outfit-only"
+    ],
+    "bytes": 190424,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "pyjamas-blue-stars-women",
+    "label": "Blue Star Pyjamas (women)",
+    "rig": "women",
+    "file": "outfits/pyjamas-blue-stars-women.glb",
+    "tags": [
+      "stars",
+      "outfit-only"
+    ],
+    "bytes": 246204,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "pyjamas-striped-green-men",
+    "label": "Green Stripe Pyjamas (men)",
+    "rig": "men",
+    "file": "outfits/pyjamas-striped-green-men.glb",
+    "tags": [
+      "stripes",
+      "outfit-only"
+    ],
+    "bytes": 171516,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "pyjamas-striped-green-women",
+    "label": "Green Stripe Pyjamas (women)",
+    "rig": "women",
+    "file": "outfits/pyjamas-striped-green-women.glb",
+    "tags": [
+      "stripes",
+      "outfit-only"
+    ],
+    "bytes": 227284,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "pyjamas-pink-hearts",
+    "label": "Pink Heart Pyjamas",
+    "rig": "women",
+    "file": "outfits/pyjamas-pink-hearts.glb",
+    "tags": [
+      "hearts",
+      "outfit-only"
+    ],
+    "bytes": 229232,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "prison-jumpsuit-orange-men",
+    "label": "Orange Prison Jumpsuit (men)",
+    "rig": "men",
+    "file": "outfits/prison-jumpsuit-orange-men.glb",
+    "tags": [
+      "jumpsuit",
+      "outfit-only"
+    ],
+    "bytes": 163052,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "prison-jumpsuit-orange-women",
+    "label": "Orange Prison Jumpsuit (women)",
+    "rig": "women",
+    "file": "outfits/prison-jumpsuit-orange-women.glb",
+    "tags": [
+      "jumpsuit",
+      "outfit-only"
+    ],
+    "bytes": 218820,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "white-suit",
+    "label": "White Suit",
+    "rig": "men",
+    "file": "outfits/white-suit.glb",
+    "tags": [
+      "suit",
+      "outfit-only"
+    ],
+    "bytes": 164084,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "old-man-cardigan",
+    "label": "Brown Cardigan and Slacks",
+    "rig": "men",
+    "file": "outfits/old-man-cardigan.glb",
+    "tags": [
+      "cardigan",
+      "outfit-only"
+    ],
+    "bytes": 169308,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "old-woman-floral",
+    "label": "Floral Dress and Lilac Cardigan",
+    "rig": "women",
+    "file": "outfits/old-woman-floral.glb",
+    "tags": [
+      "floral",
+      "outfit-only"
+    ],
+    "bytes": 233868,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "bus-driver-uniform-men",
+    "label": "Bus Driver Uniform (men)",
+    "rig": "men",
+    "file": "outfits/bus-driver-uniform-men.glb",
+    "tags": [
+      "driver",
+      "outfit-only"
+    ],
+    "bytes": 163896,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "bus-driver-uniform-women",
+    "label": "Bus Driver Uniform (women)",
+    "rig": "women",
+    "file": "outfits/bus-driver-uniform-women.glb",
+    "tags": [
+      "driver",
+      "outfit-only"
+    ],
+    "bytes": 219664,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "barber-smock-men",
+    "label": "Barber Smock (men)",
+    "rig": "men",
+    "file": "outfits/barber-smock-men.glb",
+    "tags": [
+      "smock",
+      "outfit-only"
+    ],
+    "bytes": 163676,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "barber-smock-women",
+    "label": "Barber Smock (women)",
+    "rig": "women",
+    "file": "outfits/barber-smock-women.glb",
+    "tags": [
+      "smock",
+      "outfit-only"
+    ],
+    "bytes": 219444,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "yellow-raincoat-men",
+    "label": "Yellow Raincoat (men)",
+    "rig": "men",
+    "file": "outfits/yellow-raincoat-men.glb",
+    "tags": [
+      "raincoat",
+      "outfit-only"
+    ],
+    "bytes": 163656,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "Torso_00",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "Head_01",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_06",
+        "clothes": []
+      },
+      {
+        "name": "Left_Arm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "Left_Arm_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Right_Arm_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "Right_Arm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "Left_Leg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "Left_Leg_end_09",
+        "clothes": []
+      },
+      {
+        "name": "Right_Leg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "Right_Leg_end_010",
+        "clothes": []
+      }
+    ]
+  },
+  {
+    "id": "yellow-raincoat-women",
+    "label": "Yellow Raincoat (women)",
+    "rig": "women",
+    "file": "outfits/yellow-raincoat-women.glb",
+    "tags": [
+      "raincoat",
+      "outfit-only"
+    ],
+    "bytes": 219424,
+    "bones": [
+      {
+        "name": "_rootJoint",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_00",
+        "clothes": []
+      },
+      {
+        "name": "RootBone_end_07",
+        "clothes": []
+      },
+      {
+        "name": "Torso_01",
+        "clothes": [
+          "outfittorso"
+        ]
+      },
+      {
+        "name": "LeftArm_02",
+        "clothes": [
+          "outfitsleeveleft"
+        ]
+      },
+      {
+        "name": "LeftArm_end_08",
+        "clothes": []
+      },
+      {
+        "name": "RightArm_2_03",
+        "clothes": [
+          "outfitsleeveright"
+        ]
+      },
+      {
+        "name": "RightArm_2_end_09",
+        "clothes": []
+      },
+      {
+        "name": "LeftLeg_04",
+        "clothes": [
+          "outfitlegleft"
+        ]
+      },
+      {
+        "name": "LeftLeg_end_010",
+        "clothes": []
+      },
+      {
+        "name": "RightLeg_05",
+        "clothes": [
+          "outfitlegright"
+        ]
+      },
+      {
+        "name": "RightLeg_end_011",
+        "clothes": []
+      },
+      {
+        "name": "Head_06",
+        "clothes": []
+      },
+      {
+        "name": "Head_end_012",
+        "clothes": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "name": "Hospital",
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Daylight",
+  "notes": "Single-patient room with a separately placeable hospital bed, an IV stand, a vital-sign monitor and a privacy curtain.",
+  "bounds": {
+    "min": [
+      -3.385,
+      -0.18,
+      -2.985
+    ],
+    "max": [
+      3.385,
+      3.43,
+      2.985
+    ]
+  },
+  "cameras": [
+    [
+      "Room wide",
+      [
+        -2.86,
+        1.91,
+        2.42
+      ],
+      [
+        -0.2,
+        1.23,
+        -0.9
+      ],
+      22
+    ],
+    [
+      "Bedside",
+      [
+        1.13,
+        1.45,
+        0.67
+      ],
+      [
+        -0.54,
+        1.04,
+        -0.75
+      ],
+      28
+    ],
+    [
+      "Patient pillow",
+      [
+        0.86,
+        1.5,
+        -1.42
+      ],
+      [
+        -0.52,
+        1.06,
+        -0.97
+      ],
+      36
+    ],
+    [
+      "Bed foot",
+      [
+        -0.4,
+        1.42,
+        2.4
+      ],
+      [
+        -0.48,
+        1.05,
+        -1.09
+      ],
+      32
+    ]
+  ],
+  "spots": {
+    "patientPillow": [
+      -0.5,
+      1.09,
+      -1.15
+    ],
+    "visitor": [
+      0.56,
+      0,
+      0.18
+    ],
+    "bedFoot": [
+      -0.47,
+      0,
+      1.54
+    ]
+  },
+  "props": [
+    {
+      "name": "Hospital bed",
+      "file": "HospitalBed.gltf",
+      "at": [
+        -0.5,
+        0.015,
+        -0.36
+      ],
+      "rotationY": 0,
+      "hidden": false,
+      "notes": "Move independently for patient and visitor shots."
+    }
+  ],
+  "lights": 2,
+  "sha256": "04b3d0fbb1dccffa7f37b1fd892435366b169b2da79c05f04f1e059613a9456f",
+  "bytes": 943880,
+  "textureCredits": [
+    "Rough Plaster 03 normal map by Poly Haven (CC0), https://polyhaven.com/a/rough_plaster_03.",
+    "Procedural vinyl, fabric and oak laminate textures."
+  ]
+}

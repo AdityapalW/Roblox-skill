@@ -1,0 +1,155 @@
+{
+  "name": "Apartment Block",
+  "characterHeight": 2,
+  "bounds": {
+    "min": [
+      -9,
+      -0.21,
+      -1.7
+    ],
+    "max": [
+      9,
+      13.02,
+      8.4
+    ],
+    "center": [
+      0,
+      6.404999999999999,
+      3.35
+    ],
+    "size": [
+      18,
+      13.23,
+      10.1
+    ]
+  },
+  "cameras": [
+    [
+      "Facade establish",
+      [
+        5,
+        6.8,
+        17
+      ],
+      [
+        -0.4,
+        6.3,
+        0
+      ],
+      26
+    ],
+    [
+      "AC ledge danger",
+      [
+        -4.8,
+        8.5,
+        5.8
+      ],
+      [
+        -4.8,
+        7.58,
+        0.35
+      ],
+      21
+    ],
+    [
+      "Sidewalk near miss",
+      [
+        -4.4,
+        1.5,
+        7.1
+      ],
+      [
+        -4.8,
+        1.1,
+        0.9
+      ],
+      23
+    ],
+    [
+      "Entrance reaction",
+      [
+        3.4,
+        2.1,
+        8
+      ],
+      [
+        0,
+        1.4,
+        0.5
+      ],
+      24
+    ]
+  ],
+  "spots": {
+    "acLedge": [
+      -4.8,
+      7.39,
+      0.29
+    ],
+    "fallLanding": [
+      -4.8,
+      0,
+      1
+    ],
+    "entrance": [
+      0,
+      0,
+      0.8
+    ],
+    "sidewalk": [
+      -3.2,
+      0,
+      1.8
+    ]
+  },
+  "lighting": "Roblox Day",
+  "sha256": "8d9ba0fdd41bcffc36a11fba79ee23760b312e4ed652fa8459d65fd14ee236ce",
+  "bytes": 795400,
+  "nodes": [
+    "Apartment Block",
+    "Brick facade",
+    "window.floor1.1",
+    "window.pane",
+    "window.floor1.2",
+    "window.pane",
+    "window.floor1.3",
+    "window.pane",
+    "window.floor1.4",
+    "window.pane",
+    "window.floor2.1",
+    "window.pane",
+    "window.floor2.2",
+    "window.pane",
+    "window.floor2.3",
+    "window.pane",
+    "window.floor2.4",
+    "window.pane",
+    "window.floor3.1",
+    "window.hero.open",
+    "window.floor3.2",
+    "window.pane",
+    "window.floor3.3",
+    "window.pane",
+    "window.floor3.4",
+    "window.pane",
+    "window.floor4.1",
+    "window.pane",
+    "window.floor4.2",
+    "window.pane",
+    "window.floor4.3",
+    "window.pane",
+    "window.floor4.4",
+    "window.pane",
+    "door.entrance",
+    "art.apartment-plaque",
+    "Street lamp"
+  ],
+  "artSlots": [
+    {
+      "node": "art.apartment-plaque",
+      "artSource": "studio/public/art/apartment-plaque.png",
+      "placeholder": false
+    }
+  ]
+}

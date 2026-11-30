@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pets · Look review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#e8e5dd;color:#222b33;font:16px system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:22px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+h1{font-size:28px;margin:0}
+button{font:inherit;color:inherit;background:#f6f3eb;border:1px solid #a6a39a;border-radius:7px;padding:6px 13px;cursor:pointer}
+button[aria-pressed=true]{background:#404c55;color:#fff}
+#pets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+figure{margin:0;background:#cdd3d3;border-radius:12px;overflow:hidden}
+canvas{width:100%;height:auto;display:block}
+figcaption{border-top:1px solid #00000010;padding:9px 13px 11px}
+strong,small{display:block}
+small{font-size:14px;margin-top:3px}
+@media(max-width:570px){#pets{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>Town pets</h1><div aria-label="View angle"><button type="button" data-view="look" aria-pressed="true">Three-quarter</button> <button type="button" data-view="side" aria-pressed="false">Side</button> <button type="button" data-view="face" aria-pressed="false">Close-up</button></div></header>
+<section id="pets" aria-label="Cat and dog character lineup"></section>
+</main>
+<script type="module" src="./preview.ts"></script>
+</body>
+</html>

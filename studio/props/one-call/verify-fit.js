@@ -1,0 +1,13 @@
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {Rig} from '../../src/rig.ts';
+import {restyle} from '../../src/wardrobe.ts';
+import actorURL from '../../public/cast/liam.glb';
+import {assets} from './models.js';
+const scene=new T.Scene();scene.background=new T.Color('#b7c7d0');scene.add(new T.HemisphereLight('#fff1df','#8094a9',2.1));const key=new T.DirectionalLight('#fff1dc',2.8);key.position.set(3,5,5);scene.add(key);
+const actor=(await new GLTFLoader().loadAsync(actorURL)).scene;const original=new T.Box3().setFromObject(actor);const unit=2/original.getSize(new T.Vector3()).y;const wrapper=new T.Group();actor.scale.setScalar(unit);actor.position.set(-original.getCenter(new T.Vector3()).x*unit,-original.min.y*unit,-original.getCenter(new T.Vector3()).z*unit);wrapper.add(actor);scene.add(wrapper);wrapper.updateMatrixWorld(true);
+const rig=new Rig(wrapper,wrapper);restyle(wrapper,{hidden:true});const anchor=rig.anchor('head');if(!anchor)throw Error('No head anchor');
+const hair=assets.find(a=>a.id==='bowl-cut-hair').root.clone(true);const offset=.035;const transform=anchor.clone().multiply(new T.Matrix4().makeTranslation(0,offset,0));transform.decompose(hair.position,hair.quaternion,hair.scale);scene.add(hair);scene.updateMatrixWorld(true);
+let head;actor.traverse(o=>{if(!head&&o.isSkinnedMesh)head=o;});const hb=new T.Box3().setFromObject(head,true);const hairBounds=new T.Box3().setFromObject(hair);const report={attachment:'Studio Rig.anchor(head)',offsetY:offset,actorHeight:2,headBounds:{min:hb.min.toArray(),max:hb.max.toArray()},hairBounds:{min:hairBounds.min.toArray(),max:hairBounds.max.toArray()},widthClearance:.47-(hb.max.x-hb.min.x),depthClearance:.46-(hb.max.z-hb.min.z)};
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});renderer.setSize(1000,600);renderer.toneMapping=T.ACESFilmicToneMapping;document.body.style.margin='0';document.body.append(renderer.domElement);
+const camera=new T.OrthographicCamera(-.80,.80,.48,-.48,.01,30);const center=hb.getCenter(new T.Vector3());camera.position.copy(center).add(new T.Vector3(.9,.15,3));camera.lookAt(center);renderer.render(scene,camera);window.fit={report,png:renderer.domElement.toDataURL()};renderer.dispose();renderer.forceContextLoss();

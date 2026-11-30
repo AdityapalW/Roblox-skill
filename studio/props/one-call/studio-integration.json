@@ -1,0 +1,29 @@
+{
+  "server": "http://localhost:5210",
+  "isolatedContext": true,
+  "set": "corner-store",
+  "outfits": [
+    "pyjamas-blue-stars-men",
+    "old-woman-floral"
+  ],
+  "world": [
+    {
+      "id": "6dfd54c3-e5cd-4559-93f1-d24b3a3578dc",
+      "p": [
+        -0.9,
+        0,
+        0.65
+      ]
+    },
+    {
+      "id": "a417bf9c-3434-4768-97c4-a6c772b30c35",
+      "p": [
+        1,
+        0,
+        0.65
+      ]
+    }
+  ],
+  "errors": [],
+  "badResponses": []
+}

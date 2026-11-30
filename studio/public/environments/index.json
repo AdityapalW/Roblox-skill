@@ -1,0 +1,154 @@
+[
+ {
+  "name": "Apartment Block",
+  "dir": "apartment-block",
+  "project": "apartment-block/ApartmentBlock.blockfilm",
+  "model": "apartment-block/ApartmentBlock.gltf",
+  "files": {
+   "apartment-block-model": "ApartmentBlock.gltf"
+  }
+ },
+ {
+  "name": "Barber Corner",
+  "dir": "barber-corner",
+  "project": "barber-corner/BarberCorner.blockfilm",
+  "model": "barber-corner/BarberCorner.gltf",
+  "files": {
+   "barber-corner-model": "BarberCorner.gltf"
+  }
+ },
+ {
+  "name": "Barbershop",
+  "dir": "barbershop",
+  "project": "barbershop/Barbershop.blockfilm",
+  "model": "barbershop/Barbershop.gltf",
+  "files": {
+   "barbershop-model": "Barbershop.gltf",
+   "barbershop-prop-0": "WestBarberChair.gltf",
+   "barbershop-prop-1": "EastBarberChair.gltf",
+   "barbershop-prop-2": "FarWestBarberChair.gltf",
+   "barbershop-prop-3": "FarEastBarberChair.gltf"
+  }
+ },
+ {
+  "name": "Beach",
+  "dir": "beach",
+  "project": "beach/Beach.blockfilm",
+  "model": "beach/Beach.gltf",
+  "files": {
+   "beach-environment-v1-model": "Beach.gltf"
+  }
+ },
+ {
+  "name": "Bedroom",
+  "dir": "bedroom",
+  "project": "bedroom/Bedroom.blockfilm",
+  "model": "bedroom/Bedroom.gltf",
+  "files": {
+   "bedroom-model": "Bedroom.gltf",
+   "bedroom-prop-0": "KidDecor.gltf",
+   "bedroom-prop-1": "OldDecor.gltf",
+   "bedroom-prop-2": "Door.gltf"
+  }
+ },
+ {
+  "name": "Corner Store",
+  "dir": "corner-store",
+  "project": "corner-store/CornerStore.blockfilm",
+  "model": "corner-store/CornerStore.gltf",
+  "files": {
+   "corner-store-model": "CornerStore.gltf"
+  }
+ },
+ {
+  "name": "Gag Rooms",
+  "dir": "gag-rooms",
+  "project": "gag-rooms/GagRooms.blockfilm",
+  "model": "gag-rooms/GagRooms.gltf",
+  "files": {
+   "gag-rooms-model": "GagRooms.gltf"
+  }
+ },
+ {
+  "name": "Itlay",
+  "dir": "itlay",
+  "project": "itlay/Itlay.blockfilm",
+  "model": "itlay/Itlay.gltf",
+  "files": {
+   "itlay-model": "Itlay.gltf"
+  }
+ },
+ {
+  "name": "Hospital",
+  "dir": "hospital",
+  "project": "hospital/Hospital.blockfilm",
+  "model": "hospital/Hospital.gltf",
+  "files": {
+   "hospital-model": "Hospital.gltf",
+   "hospital-prop-0": "HospitalBed.gltf"
+  }
+ },
+ {
+  "name": "Jail",
+  "dir": "jail",
+  "project": "jail/Jail.blockfilm",
+  "model": "jail/Jail.gltf",
+  "files": {
+   "jail-model": "Jail.gltf",
+   "jail-prop-0": "PhoneHandset.gltf",
+   "jail-prop-1": "PhoneTether.gltf"
+  }
+ },
+ {
+  "name": "Mountain",
+  "dir": "mountain",
+  "project": "mountain/Mountain.blockfilm",
+  "model": "mountain/Mountain.gltf",
+  "files": {
+   "mountain-environment-v1-model": "Mountain.gltf"
+  }
+ },
+ {
+  "name": "River Bridge",
+  "dir": "river-bridge",
+  "project": "river-bridge/RiverBridge.blockfilm",
+  "model": "river-bridge/RiverBridge.gltf",
+  "files": {
+   "river-bridge-model": "RiverBridge.gltf",
+   "river-bridge-prop-0": "RailingIntact.gltf",
+   "river-bridge-prop-1": "RailingBroken.gltf"
+  }
+ },
+ {
+  "name": "School",
+  "dir": "school",
+  "project": "school/School.blockfilm",
+  "model": "school/School.gltf",
+  "files": {
+   "school-model": "School.gltf",
+   "school-prop-0": "HeroLockerDoor.gltf",
+   "school-prop-1": "FrontDoorLeft.gltf",
+   "school-prop-2": "FrontDoorRight.gltf"
+  }
+ },
+ {
+  "name": "Suburban",
+  "dir": "suburban",
+  "project": "suburban/Suburban.blockfilm",
+  "model": "suburban/Suburban.gltf",
+  "files": {
+   "suburban-model": "Suburban.gltf",
+   "suburban-lamplight": "Suburban-lamplight.gltf",
+   "suburban-hero-lamp": "Streetlight-hero.gltf"
+  }
+ },
+ {
+  "name": "Waterfront Balcony",
+  "dir": "waterfront-balcony",
+  "project": "waterfront-balcony/WaterfrontBalcony.blockfilm",
+  "model": "waterfront-balcony/WaterfrontBalcony.gltf",
+  "files": {
+   "waterfront-balcony-model": "WaterfrontBalcony.gltf"
+  }
+ }
+]

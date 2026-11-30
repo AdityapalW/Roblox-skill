@@ -1,0 +1,229 @@
+{
+  "name": "River Bridge",
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Roblox Storm",
+  "notes": "Water surface y = 0 (double-sided, see-through), riverbed y = −6, deck top y = 6. Swap the railing props for the crash. Underwater shots: put the camera below y = 0 and use the editor's underwater look.",
+  "bounds": {
+    "min": [
+      -236,
+      -7.0767,
+      -130
+    ],
+    "max": [
+      236,
+      17.8278,
+      130
+    ]
+  },
+  "cameras": [
+    [
+      "Establishing downstream",
+      [
+        0,
+        4,
+        62
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      22
+    ],
+    [
+      "On the sidewalk",
+      [
+        -22,
+        7.6,
+        5
+      ],
+      [
+        0,
+        7.2,
+        5
+      ],
+      24
+    ],
+    [
+      "Over the rail, down",
+      [
+        9,
+        9,
+        6.3
+      ],
+      [
+        7,
+        0,
+        14
+      ],
+      20
+    ],
+    [
+      "Break point from the water",
+      [
+        12,
+        1,
+        24
+      ],
+      [
+        7,
+        5.5,
+        5.9
+      ],
+      20
+    ],
+    [
+      "Underwater toward the sunk spot",
+      [
+        2,
+        -3.2,
+        24
+      ],
+      [
+        7,
+        -4.4,
+        13
+      ],
+      22
+    ],
+    [
+      "Top-down on the water",
+      [
+        7,
+        16,
+        13.2
+      ],
+      [
+        7,
+        0,
+        13
+      ],
+      24
+    ],
+    [
+      "Rescue bank",
+      [
+        -12,
+        1.8,
+        16
+      ],
+      [
+        -19.5,
+        0.6,
+        10
+      ],
+      24
+    ],
+    [
+      "Bridge from below (crowd at the rail)",
+      [
+        5,
+        0.8,
+        16
+      ],
+      [
+        3,
+        7.3,
+        5.6
+      ],
+      22
+    ]
+  ],
+  "spots": {
+    "deckLane": [
+      0,
+      6,
+      2
+    ],
+    "sidewalkNorth": [
+      -10,
+      6.2,
+      5
+    ],
+    "sidewalkSouth": [
+      -10,
+      6.2,
+      -5
+    ],
+    "railGap": [
+      7,
+      6.2,
+      5.9
+    ],
+    "busSink": [
+      7,
+      -6,
+      13
+    ],
+    "waterSurfaceAtSink": [
+      7,
+      0,
+      13
+    ],
+    "rescueBank": [
+      -19.5,
+      0.25,
+      10
+    ],
+    "crowdAtRail": [
+      2,
+      6.2,
+      5.2
+    ],
+    "phoneToss": [
+      -6,
+      6.2,
+      5.5
+    ],
+    "westEnd": [
+      -40,
+      6,
+      3
+    ],
+    "eastEnd": [
+      40,
+      6,
+      3
+    ]
+  },
+  "props": [
+    {
+      "name": "Railing section (intact)",
+      "file": "RailingIntact.gltf",
+      "at": [
+        7,
+        6.2,
+        5.9
+      ],
+      "rotationY": 0,
+      "hidden": false,
+      "notes": "Hide when the vehicle goes through."
+    },
+    {
+      "name": "Railing section (broken)",
+      "file": "RailingBroken.gltf",
+      "at": [
+        4.8993,
+        6,
+        2.9483
+      ],
+      "rotationY": 0,
+      "hidden": true,
+      "notes": "Show after the vehicle goes through (skid marks + bent rails)."
+    }
+  ],
+  "lights": 1,
+  "sha256": "43dd1bcee6976fea554c313ac7be43c7912c5c4795dda5ef48f28cff889746a4",
+  "bytes": 6701024,
+  "water": {
+    "surface": 0,
+    "bed": -6,
+    "halfWidth": 18
+  },
+  "deckTop": 6,
+  "railGap": [
+    3,
+    11
+  ]
+}

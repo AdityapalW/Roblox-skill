@@ -1,0 +1,189 @@
+{
+  "name": "Barbershop",
+  "cast": false,
+  "characterHeight": 2,
+  "lighting": "Night",
+  "notes": "Two styling stations on each opposing side wall. All four hydraulic chairs are independent props. Mirrors are static surfaces in the Studio export.",
+  "bounds": {
+    "min": [
+      -4.16,
+      -0.155,
+      -3.374
+    ],
+    "max": [
+      4.16,
+      3.32,
+      5.295
+    ]
+  },
+  "cameras": [
+    [
+      "Shop wide",
+      [
+        0,
+        1.92,
+        4.85
+      ],
+      [
+        0,
+        1.38,
+        -1.63
+      ],
+      13
+    ],
+    [
+      "Chair detail",
+      [
+        -0.95,
+        1.4,
+        -0.04
+      ],
+      [
+        -1.95,
+        0.76,
+        1.1
+      ],
+      29
+    ],
+    [
+      "Clippers insert",
+      [
+        -3.06,
+        1.49,
+        1.15
+      ],
+      [
+        -3.51,
+        0.99,
+        0.6
+      ],
+      44
+    ],
+    [
+      "Left stations",
+      [
+        0.85,
+        1.65,
+        2.97
+      ],
+      [
+        -3.28,
+        1.29,
+        -0.32
+      ],
+      20
+    ],
+    [
+      "Right stations",
+      [
+        -0.85,
+        1.65,
+        2.97
+      ],
+      [
+        3.28,
+        1.29,
+        -0.32
+      ],
+      20
+    ]
+  ],
+  "spots": {
+    "West customer": [
+      -1.9500000000000002,
+      0.59,
+      1.1
+    ],
+    "West barber": [
+      -1.17,
+      0,
+      1.1
+    ],
+    "East customer": [
+      1.9500000000000002,
+      0.59,
+      1.1
+    ],
+    "East barber": [
+      1.17,
+      0,
+      1.1
+    ],
+    "Far west customer": [
+      -1.9500000000000002,
+      0.59,
+      -1.73
+    ],
+    "Far west barber": [
+      -1.17,
+      0,
+      -1.73
+    ],
+    "Far east customer": [
+      1.9500000000000002,
+      0.59,
+      -1.73
+    ],
+    "Far east barber": [
+      1.17,
+      0,
+      -1.73
+    ]
+  },
+  "props": [
+    {
+      "name": "West barber chair",
+      "file": "WestBarberChair.gltf",
+      "at": [
+        -1.95,
+        0.0145,
+        0.9676
+      ],
+      "rotationY": 1.5707963267948966,
+      "hidden": false,
+      "notes": ""
+    },
+    {
+      "name": "East barber chair",
+      "file": "EastBarberChair.gltf",
+      "at": [
+        1.95,
+        0.0145,
+        0.9676
+      ],
+      "rotationY": -1.5707963267948966,
+      "hidden": false,
+      "notes": ""
+    },
+    {
+      "name": "Far west barber chair",
+      "file": "FarWestBarberChair.gltf",
+      "at": [
+        -1.95,
+        0.0145,
+        -1.8624
+      ],
+      "rotationY": 1.5707963267948966,
+      "hidden": false,
+      "notes": ""
+    },
+    {
+      "name": "Far east barber chair",
+      "file": "FarEastBarberChair.gltf",
+      "at": [
+        1.95,
+        0.0145,
+        -1.8624
+      ],
+      "rotationY": -1.5707963267948966,
+      "hidden": false,
+      "notes": ""
+    }
+  ],
+  "lights": 9,
+  "sha256": "49f0739bf02cc2482707b0c19a8508199d9b3d07976a225c174260942d205390",
+  "bytes": 5796231,
+  "textureCredits": [
+    "Brown Planks 04 by Poly Haven (CC0)."
+  ]
+}

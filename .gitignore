@@ -1,0 +1,11 @@
+**/.DS_Store
+**/.env
+**/.env.*
+**/node_modules/
+/studio/dist/
+/studio/renders/
+/studio/edit-notes/
+/studio/productions/
+/studio/public/episodes/
+/episodes/
+/research/

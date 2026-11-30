@@ -1,0 +1,58 @@
+import type { LineupLook } from '../npcs/lineup';
+
+export type JobLook = LineupLook & {
+  job: 'mayor'|'baker'|'teacher'|'custodian'|'doctor'|'nurse'|'mechanic'|'construction'|'mail'|'grocer'|'lifeguard'|'ranger';
+  role: string;
+  reference: {title:string; url:string};
+};
+
+export const roster = [
+  {job:'mayor',role:'Mayor',name:'Helena',rig:'women',hair:'bob',skinColor:'#b88164',hairColor:'#352629',
+   top:'overshirt',topColor:'#2b417a',layerColor:'#e8e5dc',pantsColor:'#293d6f',shoeColor:'#242534',expression:'smile',
+   outfit:'Navy suit · ivory civic sash · red pocket square',
+   reference:{title:'Ceremonial sash · French local government',url:'https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/elus-locaux/le-maire/les-signes-distinctifs-de-la-fonction'}},
+  {job:'baker',role:'Baker',name:'Theo',rig:'men',hair:'crew',skinColor:'#c48961',hairColor:'#312823',
+   top:'tee',topColor:'#2a292d',layerColor:'#f2ede2',pantsColor:'#39343a',shoeColor:'#29252c',expression:'smile',
+   outfit:'White toque and apron · black tee',
+   reference:{title:'Toque and apron · Chef Works',url:'https://www.chefworks.com/media/cms/pdf/Culinary_Education_Uniforms.pdf'}},
+  {job:'teacher',role:'Teacher',name:'Priya',rig:'women',hair:'bun',skinColor:'#a46e4f',hairColor:'#30222a',
+   top:'cardigan',topColor:'#793d56',layerColor:'#f4e2c7',pantsColor:'#505267',shoeColor:'#705142',expression:'smile',
+   outfit:'Burgundy cardigan · staff lanyard · lesson book',
+   reference:{title:'Classroom staff · Northmont schools',url:'https://resources.finalsite.net/images/v1715024111/northmontschoolscom/gehsrzvrygumjoyj3leg/KELCMayNewsletter2024.pdf'}},
+  {job:'custodian',role:'Custodian',name:'Gus',rig:'men',hair:'crew',skinColor:'#d3a580',hairColor:'#746358',
+   top:'polo',topColor:'#375462',layerColor:'#456b76',pantsColor:'#3d4244',shoeColor:'#393738',expression:'smile',
+   outfit:'Work polo · utility pocket · key ring',
+   reference:{title:'School custodian · Bladen County Schools',url:'https://www.bladen.k12.nc.us/article/2655121/'}},
+  {job:'doctor',role:'Doctor',name:'Mina',rig:'women',hair:'bob',skinColor:'#d49b7b',hairColor:'#4c2927',
+   top:'overshirt',topColor:'#ededea',layerColor:'#608783',pantsColor:'#485666',shoeColor:'#c8c4bc',expression:'smile',
+   outfit:'White coat · stethoscope · teal top',
+   reference:{title:'White lab coat · FIGS',url:'https://www.wearfigs.com/en-GB/collections/lab-coats-womens'}},
+  {job:'nurse',role:'Nurse',name:'Jordan',rig:'men',hair:'curls',skinColor:'#946047',hairColor:'#2d251f',
+   top:'tee',topColor:'#28767e',layerColor:'#58a3a9',pantsColor:'#28767e',shoeColor:'#d8e4e1',expression:'smile',
+   outfit:'Teal scrubs · ID clip · white trainers',
+   reference:{title:'Teal scrubs · FIGS',url:'https://www.wearfigs.com/collections/all-scrubs-womens?filters=%7B%22color%22%3A%5B%22Teal%22%2C%22Ceil+Blue%22%5D%7D'}},
+  {job:'mechanic',role:'Mechanic',name:'Rosa',rig:'women',hair:'bun',skinColor:'#b47758',hairColor:'#342529',
+   top:'tee',topColor:'#333643',layerColor:'#ae3d3c',pantsColor:'#333643',shoeColor:'#473b32',expression:'smirk',
+   outfit:'Charcoal coveralls · red shoulders · work boots',
+   reference:{title:'Automotive workwear · Red Kap',url:'https://www.redkap.com/products/custom-workwear/automotive-uniforms'}},
+  {job:'construction',role:'Construction worker',name:'Ben',rig:'men',hair:'crew',skinColor:'#d4a077',hairColor:'#533522',
+   top:'tee',topColor:'#736b6a',layerColor:'#b9db45',pantsColor:'#53626d',shoeColor:'#916a3d',expression:'neutral',
+   outfit:'High-vis vest · yellow hard hat · tan boots',
+   reference:{title:'Reflective safety vest · Carhartt',url:'https://companygear.carhartt.com/high-vis/'}},
+  {job:'mail',role:'Mail carrier',name:'Ellis',rig:'women',hair:'bob',skinColor:'#dfa985',hairColor:'#7c4e38',
+   top:'polo',topColor:'#6d98bb',layerColor:'#4b6b99',pantsColor:'#3d506f',shoeColor:'#3d424d',expression:'smile',
+   outfit:'Light blue shirt · navy cap · mail satchel',
+   reference:{title:'Mail carrier photo · Postal Regulatory Commission',url:'https://www.prc.gov/sites/default/files/reports/Annual%20Report%20to%20the%20President%20and%20Congress%20Fiscal%20Year%202022_0.pdf'}},
+  {job:'grocer',role:'Grocery clerk',name:'Lina',rig:'women',hair:'bun',skinColor:'#cc976c',hairColor:'#493329',
+   top:'tee',topColor:'#d7d6cf',layerColor:'#3d6452',pantsColor:'#3b4443',shoeColor:'#43474a',expression:'smile',
+   outfit:'Forest green work apron · shop badge',
+   reference:{title:'Pocketed utility apron · Chef Works',url:'https://www.chefworks.com/utility-bib-apron-abn10'}},
+  {job:'lifeguard',role:'Lifeguard',name:'Sam',rig:'men',hair:'sweep',skinColor:'#c4956b',hairColor:'#ac773e',
+   top:'tee',topColor:'#be3435',layerColor:'#ede0d7',pantsColor:'#a72c32',shoeColor:'#dbd6ca',expression:'smile',shorts:true,
+   outfit:'Red guard tee and shorts · whistle · rescue float',
+   reference:{title:'Red guard shirt · Water Safety Products',url:'https://www.watersafety.com/product/808L-C/Lifeguard-T-Shirt-Red.html'}},
+  {job:'ranger',role:'Park ranger',name:'Robin',rig:'men',hair:'crew',skinColor:'#a67350',hairColor:'#513d31',
+   top:'polo',topColor:'#7e877f',layerColor:'#405d4c',pantsColor:'#4c5e48',shoeColor:'#534339',expression:'neutral',
+   outfit:'Gray-green uniform · flat-brim hat · parks patch',
+   reference:{title:'Ranger uniforms · National Park Service',url:'https://www.nps.gov/agfo/learn/news/youth-learn-about-park-ranger-careers.htm'}},
+] as const satisfies readonly JobLook[];

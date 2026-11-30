@@ -1,0 +1,162 @@
+[
+  {
+    "id": "pyjamas-blue-stars-men",
+    "label": "Blue Star Pyjamas (men)",
+    "rig": "men",
+    "file": "outfits/pyjamas-blue-stars-men.glb",
+    "tags": [
+      "stars",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "pyjamas-blue-stars-women",
+    "label": "Blue Star Pyjamas (women)",
+    "rig": "women",
+    "file": "outfits/pyjamas-blue-stars-women.glb",
+    "tags": [
+      "stars",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "pyjamas-striped-green-men",
+    "label": "Green Stripe Pyjamas (men)",
+    "rig": "men",
+    "file": "outfits/pyjamas-striped-green-men.glb",
+    "tags": [
+      "stripes",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "pyjamas-striped-green-women",
+    "label": "Green Stripe Pyjamas (women)",
+    "rig": "women",
+    "file": "outfits/pyjamas-striped-green-women.glb",
+    "tags": [
+      "stripes",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "pyjamas-pink-hearts",
+    "label": "Pink Heart Pyjamas",
+    "rig": "women",
+    "file": "outfits/pyjamas-pink-hearts.glb",
+    "tags": [
+      "hearts",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "prison-jumpsuit-orange-men",
+    "label": "Orange Prison Jumpsuit (men)",
+    "rig": "men",
+    "file": "outfits/prison-jumpsuit-orange-men.glb",
+    "tags": [
+      "jumpsuit",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "prison-jumpsuit-orange-women",
+    "label": "Orange Prison Jumpsuit (women)",
+    "rig": "women",
+    "file": "outfits/prison-jumpsuit-orange-women.glb",
+    "tags": [
+      "jumpsuit",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "white-suit",
+    "label": "White Suit",
+    "rig": "men",
+    "file": "outfits/white-suit.glb",
+    "tags": [
+      "suit",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "old-man-cardigan",
+    "label": "Brown Cardigan and Slacks",
+    "rig": "men",
+    "file": "outfits/old-man-cardigan.glb",
+    "tags": [
+      "cardigan",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "old-woman-floral",
+    "label": "Floral Dress and Lilac Cardigan",
+    "rig": "women",
+    "file": "outfits/old-woman-floral.glb",
+    "tags": [
+      "floral",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "bus-driver-uniform-men",
+    "label": "Bus Driver Uniform (men)",
+    "rig": "men",
+    "file": "outfits/bus-driver-uniform-men.glb",
+    "tags": [
+      "driver",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "bus-driver-uniform-women",
+    "label": "Bus Driver Uniform (women)",
+    "rig": "women",
+    "file": "outfits/bus-driver-uniform-women.glb",
+    "tags": [
+      "driver",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "barber-smock-men",
+    "label": "Barber Smock (men)",
+    "rig": "men",
+    "file": "outfits/barber-smock-men.glb",
+    "tags": [
+      "smock",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "barber-smock-women",
+    "label": "Barber Smock (women)",
+    "rig": "women",
+    "file": "outfits/barber-smock-women.glb",
+    "tags": [
+      "smock",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "yellow-raincoat-men",
+    "label": "Yellow Raincoat (men)",
+    "rig": "men",
+    "file": "outfits/yellow-raincoat-men.glb",
+    "tags": [
+      "raincoat",
+      "outfit-only"
+    ]
+  },
+  {
+    "id": "yellow-raincoat-women",
+    "label": "Yellow Raincoat (women)",
+    "rig": "women",
+    "file": "outfits/yellow-raincoat-women.glb",
+    "tags": [
+      "raincoat",
+      "outfit-only"
+    ]
+  }
+]

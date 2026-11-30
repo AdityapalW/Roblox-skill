@@ -1,0 +1,84 @@
+- banner:
+  - link "BlockFilm Studio home":
+    - /url: ./
+    - text: BlockFilm Studio
+  - button "Untitled Film"
+  - text: Saved locally
+  - navigation "Workspace":
+    - button "Build"
+    - button "Animate"
+    - button "Camera"
+    - button "Preview"
+  - button "Undo (Ctrl/⌘ Z)" [disabled]
+  - button "Redo (Ctrl/⌘ Shift Z)" [disabled]
+  - button "Export"
+- main:
+  - region "Scene hierarchy":
+    - text: Scene
+    - button "Add object"
+    - button "Scene options"
+    - searchbox "Search scene"
+    - text: Add a set or a prop from the asset library. 0 objects
+    - button "Focus selection (F)"
+  - separator "Resize scene panel"
+  - region "3D viewport":
+    - button "Film camera"
+    - text: SCENE VIEW
+    - strong: Untitled Film
+    - button "Rule of thirds"
+    - button "Safe areas"
+    - button "9:16"
+  - separator "Resize inspector"
+  - complementary "Inspector":
+    - text: Inspector
+    - button "Inspector options"
+    - button "Properties"
+    - button "Project"
+    - strong: No object selected
+    - paragraph: Select an object in the scene or a clip in the timeline to edit it here.
+  - separator "Resize lower panels"
+  - region "Asset library":
+    - text: Asset Library
+    - button "Import asset"
+    - button "Sets"
+    - button "Props"
+    - button "Characters"
+    - button "Lighting"
+    - button "Imports"
+    - searchbox "Search library"
+    - button "Beach Set"
+    - button "Bedroom Set"
+    - button "Corner Store Set"
+    - button "Itlay Set"
+    - button "Mountain Set"
+    - button "River Bridge Set"
+    - button "School Set"
+    - button "Suburban Set"
+    - button "Apartment Block Set"
+    - button "Barber Corner Set"
+    - button "Gag Rooms Set"
+    - button "Set block"
+  - separator "Resize asset library"
+  - region "Timeline":
+    - text: Timeline
+    - button "◆ Auto-key"
+    - button "Add timeline clip"
+    - button "Note"
+    - button "Go to beginning (Home)"
+    - button "Previous frame (←)"
+    - button "Play (Space)"
+    - button "Next frame (→)"
+    - button "Go to end (End)"
+    - button "Loop range"
+    - status: 00:00:00
+    - text: / 00:15:00
+    - button "Snap timeline to frames"
+    - button "Zoom out"
+    - slider "Timeline zoom": "1"
+    - button "Zoom in"
+    - text: TRACKS 30 FPS Notes for Claude Camera shots Transforms Expressions Lighting Captions 0:00 0:02 0:04 0:06 0:08 0:10 0:12 0:14 0:15
+- contentinfo:
+  - text: WebGL
+  - button "Balanced"
+  - text: Idle · 0.7 ms · 1 draws · 0.6k tris Film camera · View only
+  - button "Shortcuts"
