@@ -1,0 +1,28 @@
+{
+ "avery_bed": {
+  "p": [
+   -0.5,
+   0.78,
+   -0.75
+  ],
+  "source": "episodes/02-one-call/production/build.py:164",
+  "note": "sitting up, facing +z"
+ },
+ "lie": {
+  "p": [
+   -0.5,
+   1.0,
+   0.75
+  ],
+  "source": "episodes/03-last-ten-seconds/production/build.py:121",
+  "note": "lying actor feet; rx=-pi/2 puts the head toward -z"
+ },
+ "pillow_head": {
+  "p": [
+   -0.5,
+   1.25,
+   -1.05
+  ],
+  "source": "episodes/03-last-ten-seconds/production/build.py:122"
+ }
+}

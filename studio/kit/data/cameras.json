@@ -1,0 +1,16 @@
+{
+  "_doc": "distance = metres from subject in subject heights; height = target height as a fraction of subject height; cam_height = camera height fraction (default = height, i.e. level); side = sideways slide of the camera in subject heights; focal in mm; move = engine camera movement; strength 0..1",
+  "extreme_close": {"distance": 0.85, "height": 0.86, "focal": 38, "move": "Dolly in",       "strength": 0.3},
+  "close":         {"distance": 1.0,  "height": 0.86, "focal": 32, "move": "Dolly in",       "strength": 0.4},
+  "medium_close":  {"distance": 1.4,  "height": 0.80, "focal": 30, "move": "Dolly in",       "strength": 0.4},
+  "medium":        {"distance": 1.9,  "height": 0.65, "focal": 28, "move": "Dolly in",       "strength": 0.4},
+  "cowboy":        {"distance": 2.2,  "height": 0.55, "focal": 26, "move": "Dolly in",       "strength": 0.4},
+  "wide":          {"distance": 3.5,  "height": 0.50, "cam_height": 0.65, "focal": 22, "move": "Dolly in", "strength": 0.4},
+  "extreme_wide":  {"distance": 7.0,  "height": 0.40, "cam_height": 0.9,  "focal": 18, "move": "Crane fall", "strength": 0.4},
+  "overhead":      {"distance": 0.02, "height": 0.50, "cam_height": 3.5,  "focal": 20, "move": "Static", "strength": 0},
+  "low_angle":     {"distance": 1.6,  "height": 0.75, "cam_height": 0.15, "focal": 24, "move": "Crane rise", "strength": 0.4},
+  "high_angle":    {"distance": 1.6,  "height": 0.60, "cam_height": 1.3,  "focal": 26, "move": "Dolly in", "strength": 0.3},
+  "over_shoulder": {"distance": 1.2,  "height": 0.85, "cam_height": 0.95, "side": 0.35, "focal": 30, "move": "Over-the-shoulder", "strength": 0.3},
+  "two_shot":      {"distance": 2.0,  "height": 0.60, "focal": 26, "move": "Dolly in",       "strength": 0.3},
+  "insert":        {"distance": 0.5,  "height": 0.50, "focal": 40, "move": "Dolly in",       "strength": 0.5}
+}

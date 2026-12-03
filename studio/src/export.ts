@@ -103,17 +103,24 @@ export async function renderMovie(liveStage:Stage,liveSound:Sound,liveProject:Pr
     stage.quality(project.quality,true);
     await output.start();
     const chunk=fps;
+    // Per-stage timing (ms), read by scripts/render.mjs through window.__perf for the render log.
+    const gl=renderer.getContext(),dbg=gl.getExtension('WEBGL_debug_renderer_info');
+    const perf={gpu:String(dbg?gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL):gl.getParameter(gl.RENDERER)),frames:0,evaluate:0,draw:0,copy:0,encode:0,audio:0,wall:0};
+    (window as any).__perf=perf;const t0=performance.now();let m=0;
     for(let i=0;i<frames;i++){
       if(i%chunk===0){
         signal.throwIfAborted();
-        await audio.add(sound.mix(project,first+i,Math.min(chunk,frames-i),fps),i/fps);
+        m=performance.now();await audio.add(sound.mix(project,first+i,Math.min(chunk,frames-i),fps),i/fps);perf.audio+=performance.now()-m;
       }
       const time=(first+i)/fps;
-      stage.evaluate(time,false);stage.drawFilm(renderer,time,ratioNumber(project.ratio));
-      context.drawImage(renderer.domElement,0,0,width,height);
+      m=performance.now();stage.evaluate(time,false);perf.evaluate+=performance.now()-m;
+      m=performance.now();stage.drawFilm(renderer,time,ratioNumber(project.ratio));if((window as any).__syncProbe)gl.readPixels(0,0,1,1,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));perf.draw+=performance.now()-m;
+      m=performance.now();context.drawImage(renderer.domElement,0,0,width,height);
       const caption=stage.evaluation.caption(time);
       if(caption&&options.captions)paintCaption(context,caption,width,height,project.captionStyle,project.captionY);
-      await video.add(i/fps,1/fps,{keyFrame:i%(fps*2)===0});
+      perf.copy+=performance.now()-m;
+      m=performance.now();await video.add(i/fps,1/fps,{keyFrame:i%(fps*2)===0});perf.encode+=performance.now()-m;
+      perf.frames=i+1;perf.wall=performance.now()-t0;if(i===0||i===frames-1)(perf as any)[i?'heapEnd':'heapStart']=(performance as any).memory?.usedJSHeapSize;
       if(i%3===0||i===frames-1){
         progress(i+1,frames,'Rendering frames');
         await new Promise(r=>setTimeout(r,0));signal.throwIfAborted();

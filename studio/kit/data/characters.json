@@ -1,0 +1,21 @@
+{
+  "liam":    {"height": 2.0,  "notes": "hero; 18th birthday in 05, 10th in 02"},
+  "jessica": {"height": 1.95},
+  "rex":     {"height": 2.05},
+  "dot":     {"height": 1.95},
+  "noah":    {"height": 1.95},
+  "mateo":   {"height": 2.0},
+  "kai":     {"height": 1.9},
+  "owen":    {"height": 2.0},
+  "maya":    {"height": 1.95},
+  "avery":   {"height": 1.95},
+  "brock":   {"height": 2.1,  "notes": "01 uses 2.15; 02/03 use 2.1; 05 falls back to 2.7 when bruno is missing"},
+  "priya":   {"height": 2.0},
+  "gus":     {"height": 2.0},
+  "theo":    {"height": 2.0},
+  "lina":    {"height": 1.95},
+  "helena":  {"height": 2.0},
+  "mina":    {"height": 2.0,  "notes": "03 HEIGHT dict"},
+  "parker":  {"height": 2.0,  "notes": "default; not in any HEIGHT dict yet"},
+  "bruno":   {"height": 2.7,  "notes": "05 biker; giant on purpose"}
+}

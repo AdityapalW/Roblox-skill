@@ -37,6 +37,9 @@ function actionPose(action:Action|undefined,t:number,speed:number):Pose{
     case 'Stumble':return {lean:.35+s(w*3)*.1,leftArm:[-1,0,-.5],rightArm:[-1,0,.5]};
     case 'Dance':return {leftArm:[0,0,-1.8+s(w*2)*.5],rightArm:[0,0,1.8+s(w*2)*.5],torso:[0,s(w)*.3,0],bob:Math.abs(s(w*2))*.08};
     case 'Punch':{const p=smooth(clamp(t/.22,0,1))*(1-smooth(clamp((t-.5)/.4,0,1)));return {rightArm:[-1.55*p,0,0],leftArm:[-.6,0,-.2],torso:[0,-.45*p,0],lean:.12*p};}
+    case 'Kick':{const p=smooth(clamp(t/.18,0,1))*(1-smooth(clamp((t-.45)/.35,0,1)));return {rightLeg:[-1.7*p,0,0],leftArm:[.5*p,0,-.6*p],rightArm:[-.4*p,0,.6*p],lean:-.18*p};}
+    case 'Kneel':return {leftLeg:[1.5,0,0],rightLeg:[1.5,0,0],drop:.62,leftArm:[-.4,0,-.1],rightArm:[-.4,0,.1],head:[.25,0,0]};
+    case 'Grab':{const p=smooth(clamp(t/.15,0,1));return {rightArm:[-1.5*p,0,0],leftArm:[-.2,0,-.15],lean:.06*p};}
     case 'Lift':{const p=smooth(clamp(t/.35,0,1));return {leftArm:[-2.9*p,0,0],rightArm:[-2.9*p,0,0],lean:-.08*p};}
     case 'Cry':return {leftArm:[-2.2,0,.5],rightArm:[-2.2,0,-.5],head:[.35+s(w*3)*.04,0,0],bob:Math.abs(s(w*3))*.02};
     case 'Cheer':return {leftArm:[0,0,-2.6+s(w*2.5)*.25],rightArm:[0,0,2.6-s(w*2.5)*.25],bob:Math.abs(s(w*2.5))*.06};

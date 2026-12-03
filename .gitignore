@@ -9,3 +9,5 @@
 /studio/public/episodes/
 /episodes/
 /research/
+**/__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+{
+ "bus_at": {
+  "p": [
+   2.0,
+   0.02,
+   8.0
+  ],
+  "source": "episodes/05-soulmate-hand/production/build.py:135",
+  "note": "school bus parked on the street, front +z"
+ }
+}

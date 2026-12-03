@@ -14,6 +14,7 @@ const put = async (file: string, position: number, data: BlobPart) => {
   if (!r.ok) throw new Error('write failed ' + r.status);
 };
 async function main() {
+  if (q.has('syncprobe')) (window as any).__syncProbe = true; // timing experiment: force GPU sync after draw
   const project: Project = await (await fetch(q.get('project')!)).json();
   const out = q.get('out') || 'render';
   const res = Number(q.get('res') || 1080) as 720 | 1080;
@@ -35,8 +36,10 @@ async function main() {
     const renderer = Stage.exportRenderer(); renderer.setSize(width, height, false); stage.quality(project.quality, true);
     const canvas = document.createElement('canvas'); canvas.width = width; canvas.height = height;
     const ctx = canvas.getContext('2d')!;
+    const checks: Record<string, unknown>[] = [];
     for (const t of stills.split(',').map(Number)) {
       stage.evaluate(t, false); stage.drawFilm(renderer, t, ratioNumber(project.ratio));
+      checks.push({ t, ...await shotCheck(stage, project, t) });
       // Let textures that finished loading this frame show up.
       await new Promise(r => setTimeout(r, 50)); stage.evaluate(t, false); stage.drawFilm(renderer, t, ratioNumber(project.ratio));
       ctx.drawImage(renderer.domElement, 0, 0, width, height);
@@ -44,6 +47,7 @@ async function main() {
       const blob = await new Promise<Blob>(r => canvas.toBlob(b => r(b!), 'image/jpeg', .85));
       await put(`${out}-${t.toFixed(2)}.jpg`, 0, blob);
     }
+    await put(`${out}-checks.json`, 0, JSON.stringify(checks, null, 1));
     log('done'); return;
   }
   const writable = {
@@ -54,5 +58,38 @@ async function main() {
   await renderMovie(null as unknown as Stage, new Sound(), project, { start, end, resolution: res, captions: true, format: 'MP4', writable },
     new AbortController().signal, (n, total, stage) => log(`${stage} ${n}/${total}`));
   log('done');
+}
+/** Machine QC for one still (written to renders/<out>-checks.json in stills mode):
+ *  - blocked: the first non-actor surface on the line from the shot camera's target back to the camera (camera inside or
+ *    behind a wall/prop). Surfaces within .3 m of the target (the subject) and 5 cm of the camera are ignored.
+ *  - actorsVisible / actorsInFrame: visible actors, and how many have their head inside the 9:16 frame. */
+async function shotCheck(stage: Stage, project: Project, t: number) {
+  const T = await import('three');
+  const shot = stage.evaluation.shot(t), camE = project.entities.find(e => e.id === shot?.entity);
+  const cam = stage.getCamera(t, ratioNumber(project.ratio)); cam.updateMatrixWorld();
+  const out: Record<string, unknown> = { shot: shot?.name ?? null };
+  const actors = [...stage.parts.entries()].filter(([id]) => project.entities.find(e => e.id === id)?.kind === 'actor');
+  const isActor = (o: any) => actors.some(([, p]) => { let n = o; while (n) { if (n === p.node) return true; n = n.parent; } return false; });
+  const shown = (o: any) => { for (let n = o; n; n = n.parent) if (!n.visible) return false; return true; };   // raycasts ignore visibility
+  let inFrame = 0, visible = 0;
+  for (const [id, p] of actors) {
+    let v = true; for (let n: any = p.node; n; n = n.parent) if (!n.visible) v = false;
+    if (!v) continue; visible++;
+    const e = project.entities.find(x => x.id === id)!, head = p.node.getWorldPosition(new T.Vector3()); head.y += (e.modelHeight ?? 2) * .85;
+    const ndc = head.clone().project(cam);
+    if (Math.abs(ndc.x) <= 1 && Math.abs(ndc.y) <= 1 && ndc.z < 1) inFrame++;
+  }
+  out.actorsVisible = visible; out.actorsInFrame = inFrame;
+  if (camE?.target) {
+    const target = new T.Vector3(...camE.target), node = stage.parts.get(camE.id)?.node;
+    if (node?.parent) node.parent.localToWorld(target);
+    const toCam = cam.position.clone().sub(target), dist = toCam.length();
+    const hits = new T.Raycaster(target, toCam.normalize(), 0, dist - .05).intersectObjects(stage.scene.children, true)
+      .filter(h => h.distance > .3 && (h.object as any).isMesh && shown(h.object) && !isActor(h.object));   // >.3 m: skip the subject at the target itself
+    if (hits[0]) { let n: any = hits[0].object; while (n && !stage.parts.has(n.name) && ![...stage.parts.values()].some(p => p.node === n)) n = n.parent;
+      const owner = [...stage.parts.entries()].find(([, p]) => p.node === n)?.[0];
+      out.blocked = `${project.entities.find(e => e.id === owner)?.name ?? hits[0].object.name ?? 'mesh'} at ${(dist - hits[0].distance).toFixed(2)} m from camera`; }
+  }
+  return out;
 }
 main().catch(e => log('error: ' + (e?.stack || e)));

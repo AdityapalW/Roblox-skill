@@ -8,10 +8,14 @@ type Palette = {
   sunDisk: number; clouds: number; exposure: number; practical: number; position: V;
   /** 0..1 rain streak density drawn around the camera (src/stage.ts). */
   rain?: number;
-
+  /** soft, sun-shaded cumulus instead of the flat painted cloud layer (src/stage.ts). */
+  puffy?: number;
 };
 
 export const palettes: Record<Lighting, Palette> = {
+  // Blue Sky Day (user, 2026-12-02): the Roblox Day light with the gradient of the user's sky photo (deep blue zenith to a pale
+  // blue horizon) and soft sun-shaded cumulus clouds.
+  'Blue Sky Day': {top:'#4677d5',mid:'#5e93e5',horizon:'#8ab8ec',haze:'#a9c8ea',sun:'#fff4dc',fill:'#d9ecff',ground:'#8c836d',rim:'#bde0f4',cloud:'#ffffff',key:3.1,ambient:1.32,edge:.25,fog:.0024,sunDisk:.012,clouds:.85,exposure:.95,practical:0,position:[-10,16,12],puffy:1},
   'Roblox Day': {top:'#169db5',mid:'#60c6ce',horizon:'#b4dfe2',haze:'#b0cecb',sun:'#fff4dc',fill:'#d9f4ff',ground:'#8c836d',rim:'#bde9f4',cloud:'#fff9ed',key:3.1,ambient:1.32,edge:.25,fog:.0026,sunDisk:.012,clouds:.68,exposure:.95,practical:0,position:[-10,16,12]},
   Daylight: {
     top:'#5799df',mid:'#8bc4ea',horizon:'#ccdce7',haze:'#c2d3de',
@@ -44,6 +48,15 @@ export const palettes: Record<Lighting, Palette> = {
     sunDisk:.065,clouds:.72,exposure:1.04,practical:.34,position:[-15,10,9],
   },
   'Roblox Storm': {top:'#050d23',mid:'#142441',horizon:'#34465a',haze:'#253a4b',sun:'#b2c9f0',fill:'#c6dff3',ground:'#606578',rim:'#6da9e6',cloud:'#40597a',key:1.45,ambient:1.05,edge:.55,fog:.0048,sunDisk:0,clouds:.88,exposure:1.02,practical:1,position:[-10,16,12]},
+  // Blue Night (user-supplied reference look, 2026-12-02): a dark blue world, cool moon key upper-left, blue hemisphere fill,
+  // dense blue exp2 fog for depth, exposure .82 under ACES. Pair with the Night Glow grade so only glowing things bloom.
+  'Blue Night': {top:'#03081c',mid:'#06153d',horizon:'#0d2456',haze:'#102a64',sun:'#8aa7ff',fill:'#3958a8',ground:'#080914',rim:'#5f86ff',cloud:'#1a2c5c',key:1.4,ambient:.8,edge:.5,fog:.018,sunDisk:0,clouds:.45,exposure:.82,practical:.8,position:[-8,16,6]},
+  'Blue Night Storm': {top:'#03081c',mid:'#06153d',horizon:'#0d2456',haze:'#102a64',sun:'#8aa7ff',fill:'#3958a8',ground:'#080914',rim:'#5f86ff',cloud:'#1a2c5c',key:1.3,ambient:.75,edge:.5,fog:.02,sunDisk:0,clouds:.85,exposure:.82,practical:.8,position:[-8,16,6],rain:1},
+  // Horror close-ups in the storm (user, 2026-12-02): almost no fill, so one hard side/under key carves the face into light and shadow.
+  'Storm Horror': {top:'#040a1c',mid:'#0d1a33',horizon:'#1e2b3c',haze:'#141f2e',sun:'#9fb6e6',fill:'#4a5a78',ground:'#15161d',rim:'#6da9e6',cloud:'#2c3e58',key:.55,ambient:.36,edge:.7,fog:.006,sunDisk:0,clouds:.88,exposure:.95,practical:1,position:[-10,16,12],rain:1},
+  'Blue Night Storm Horror': {top:'#02061a',mid:'#050f30',horizon:'#0a1c46',haze:'#0c2152',sun:'#8aa7ff',fill:'#2a427e',ground:'#05060d',rim:'#5f86ff',cloud:'#16264f',key:.55,ambient:.36,edge:.7,fog:.02,sunDisk:0,clouds:.85,exposure:.85,practical:.8,position:[-8,16,6],rain:1},
+  // Night Storm: the Roblox Storm look with rain (47 Ghosts dam night).
+  'Night Storm': {top:'#050d23',mid:'#142441',horizon:'#34465a',haze:'#253a4b',sun:'#b2c9f0',fill:'#c6dff3',ground:'#606578',rim:'#6da9e6',cloud:'#40597a',key:1.45,ambient:1.05,edge:.55,fog:.0048,sunDisk:0,clouds:.88,exposure:1.02,practical:1,position:[-10,16,12],rain:1},
   Night: {
     top:'#030713',mid:'#101b30',horizon:'#27364a',haze:'#243340',
     sun:'#96b7ff',fill:'#b4cdff',ground:'#4c4e65',rim:'#658bff',cloud:'#475880',
@@ -57,6 +70,8 @@ export const palettes: Record<Lighting, Palette> = {
   // A one-or-two-frame lighting cue for a lightning strike (put a 0.1–0.2 s cue on the lighting track).
   'Lightning Flash': {top:'#dfe8ff',mid:'#eef3ff',horizon:'#ffffff',haze:'#c9d4ea',sun:'#ffffff',fill:'#eaf0ff',ground:'#9aa3b8',rim:'#ffffff',cloud:'#ffffff',key:5.5,ambient:2.6,edge:.8,fog:.01,sunDisk:0,clouds:.9,exposure:1.45,practical:.2,position:[4,30,-6],rain:1},
   // Night interior memory scene: cool lavender moonlight, very dark (the "70 years later" look).
+  // Hospital Dim: cold overcast daylight through the window, no ceiling glare (paralysis scenes).
+  'Hospital Dim': {top:'#6d7d86',mid:'#8a979d',horizon:'#aab4b6',haze:'#7f8c8f',sun:'#d8e6ee',fill:'#9fb7c0',ground:'#4e5a5c',rim:'#a9c9d4',cloud:'#9aa6ab',key:1.25,ambient:.78,edge:.35,fog:.01,sunDisk:0,clouds:.9,exposure:.9,practical:.6,position:[8,9,-12]},
   'Moonlit Memory': {top:'#0b0a1c',mid:'#1b1838',horizon:'#3a3560',haze:'#2b2747',sun:'#b9b2ff',fill:'#8e88c9',ground:'#2c2840',rim:'#a69cff',cloud:'#3c3866',key:1.0,ambient:.55,edge:.5,fog:.012,sunDisk:0,clouds:.4,exposure:.96,practical:1,position:[-6,9,-12]},
   'City Neon': {
     top:'#0a132c',mid:'#182744',horizon:'#403552',haze:'#524762',
@@ -68,6 +83,51 @@ export const palettes: Record<Lighting, Palette> = {
 
 export function applyGrade(renderer: WebGLRenderer, grade: Grade, light: Lighting) {
   // Neutral preserves clothing hues while rolling bright key lights off smoothly.
-  renderer.toneMapping = grade === 'Story' ? NeutralToneMapping : ACESFilmicToneMapping;
-  renderer.toneMappingExposure = palettes[light].exposure * (grade === 'Story' ? .91 : 1.06);
+  // Night Glow only changes the Blue Night scenes; day scenes keep the Hollywood exposure (user: "too bright, all white", 2026-12-02).
+  const blue = grade === 'Night Glow' && light.startsWith('Blue Night');
+  renderer.toneMapping = grade === 'Film' || blue ? ACESFilmicToneMapping : NeutralToneMapping;
+  renderer.toneMappingExposure = palettes[light].exposure * (grade === 'Story' ? .91 : grade === 'Hollywood' || grade === 'Night Glow' ? (blue ? .85 : .9) : 1.06);
 }
+
+/** Hollywood grade, applied after tone mapping (display space): S-curve contrast, teal shadows / warm highlights
+ *  with skin protected, slightly muted saturation, lifted blacks, lens vignette, edge chromatic aberration and fine
+ *  film grain. Grain is seeded by film time so exports match the editor. */
+// Vivid (Night Glow grade, user 2026-12-02 "more vivid and vibrant"): display-space vibrance that lifts dull colours more than
+// already-saturated ones (skin stays natural), a touch of saturation and a gentle contrast S-curve around mid grey.
+export const vividShader = {
+  uniforms: { tDiffuse: { value: null }, vibrance: { value: .45 }, saturation: { value: 1.12 }, contrast: { value: 1.08 } },
+  vertexShader: /* glsl */`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+  fragmentShader: /* glsl */`
+    uniform sampler2D tDiffuse;uniform float vibrance;uniform float saturation;uniform float contrast;varying vec2 vUv;
+    void main(){
+      vec4 c=texture2D(tDiffuse,vUv);vec3 col=c.rgb;
+      float l=dot(col,vec3(.2126,.7152,.0722));
+      float mx=max(col.r,max(col.g,col.b)),mn=min(col.r,min(col.g,col.b)),sat=mx-mn;
+      col=mix(vec3(l),col,saturation*(1.+vibrance*(1.-sat)));
+      col=(col-.5)*contrast+.5;
+      gl_FragColor=vec4(clamp(col,0.,1.),c.a);
+    }`,
+};
+export const hollywoodShader = {
+  uniforms: { tDiffuse: { value: null }, time: { value: 0 }, aspect: { value: 9 / 16 }, resolution: { value: 1080 } },
+  vertexShader: /* glsl */`varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+  fragmentShader: /* glsl */`
+    uniform sampler2D tDiffuse;uniform float time;uniform float aspect;uniform float resolution;varying vec2 vUv;
+    float hash(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+    void main(){
+      vec2 d=vUv-.5;d.x*=aspect;float r=length(d);
+      vec2 ca=(vUv-.5)*.0028*r*r*4.;
+      vec3 c=vec3(texture2D(tDiffuse,vUv+ca).r,texture2D(tDiffuse,vUv).g,texture2D(tDiffuse,vUv-ca).b);
+      float l=dot(c,vec3(.2126,.7152,.0722));
+      c=mix(c,c*c*(3.-2.*c),.55);
+      float skin=smoothstep(.12,0.,abs((c.r-c.g)-(c.g-c.b)-.08))*step(c.b,c.g)*step(c.g,c.r);
+      vec3 tone=vec3(-.05,.018,.06)*(1.-smoothstep(0.,.5,l))+vec3(.06,.022,-.045)*smoothstep(.45,1.,l);
+      c+=tone*(1.-.6*skin);
+      l=dot(c,vec3(.2126,.7152,.0722));c=mix(vec3(l),c,.96);
+      c=c*.975+.01;
+      c*=mix(.68,1.,smoothstep(.95,.28,r));
+      float g=hash(floor(vUv*resolution)/resolution+fract(time*7.31))-.5;
+      c+=g*.04*(1.-l*.6);
+      gl_FragColor=vec4(clamp(c,0.,1.),1.);
+    }`,
+};

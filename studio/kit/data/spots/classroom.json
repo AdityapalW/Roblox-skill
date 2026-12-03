@@ -1,0 +1,256 @@
+{
+  "desk_r1c1": {
+    "p": [
+      -4.290778262752574,
+      0.45,
+      -1.1408610705099997
+    ],
+    "rotationY": 3.2142115303424696,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r1c2": {
+    "p": [
+      -1.5437206664728003,
+      0.45,
+      -1.3012860008282585
+    ],
+    "rotationY": 3.1652856305805077,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r1c3": {
+    "p": [
+      1.0039308548974804,
+      0.45,
+      -1.286971488362178
+    ],
+    "rotationY": 3.1454100620227443,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r1c4": {
+    "p": [
+      3.6521495919581497,
+      0.45,
+      -1.142890018043108
+    ],
+    "rotationY": 3.1505706294467717,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r2c1": {
+    "p": [
+      -4.31323418505257,
+      0.45,
+      0.059857082664966865
+    ],
+    "rotationY": 3.132863989022332,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r2c2": {
+    "p": [
+      -1.5820491625135766,
+      0.45,
+      0.07496609664056478
+    ],
+    "rotationY": 3.250182241690815,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r2c3": {
+    "p": [
+      1.090459763051476,
+      0.45,
+      0.16983238085173097
+    ],
+    "rotationY": 3.151131866974062,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r2c4": {
+    "p": [
+      3.681426991093903,
+      0.45,
+      0.0015687820455062146
+    ],
+    "rotationY": 3.1143902547732036,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r3c1": {
+    "p": [
+      -4.202506142116618,
+      0.45,
+      1.4019093645177785
+    ],
+    "rotationY": 3.1463120671750553,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r3c2": {
+    "p": [
+      -1.6002795062446968,
+      0.45,
+      1.5827360636414964
+    ],
+    "rotationY": 3.1250594657198567,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r3c3": {
+    "p": [
+      1.093596168688964,
+      0.45,
+      1.3856737187970434
+    ],
+    "rotationY": 3.225305748464777,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r3c4": {
+    "p": [
+      3.681635776134207,
+      0.45,
+      1.360737406755798
+    ],
+    "rotationY": 3.1171654987642583,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r4c1": {
+    "p": [
+      -4.301768918128219,
+      0.45,
+      2.8717242027446632
+    ],
+    "rotationY": 3.142791849977108,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r4c2": {
+    "p": [
+      -1.6228083007736132,
+      0.45,
+      2.6775720292562624
+    ],
+    "rotationY": 3.1171751707191624,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r4c3": {
+    "p": [
+      1.090911003721412,
+      0.45,
+      2.720121707869694
+    ],
+    "rotationY": 3.119261883086762,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r4c4": {
+    "p": [
+      3.669774245247244,
+      0.45,
+      2.820968466675841
+    ],
+    "rotationY": 3.24742287380435,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r5c1": {
+    "p": [
+      -4.308414025481325,
+      0.45,
+      4.0007111804373565
+    ],
+    "rotationY": 3.142266011807839,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r5c2": {
+    "p": [
+      -1.624648871314712,
+      0.45,
+      4.033972088997253
+    ],
+    "rotationY": 3.149867375344508,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r5c3": {
+    "p": [
+      1.0717750123771836,
+      0.45,
+      4.233204591134564
+    ],
+    "rotationY": 3.13920843433985,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "desk_r5c4": {
+    "p": [
+      3.7010322630684818,
+      0.45,
+      4.0572099245665605
+    ],
+    "rotationY": 3.126905425938782,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "liam_desk": {
+    "p": [
+      -1.6002795062446968,
+      0.45,
+      1.5827360636414964
+    ],
+    "rotationY": 3.1250594657198567,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "noah_desk": {
+    "p": [
+      1.093596168688964,
+      0.45,
+      1.3856737187970434
+    ],
+    "rotationY": 3.225305748464777,
+    "note": "Actor root/feet for Sit: rig drops .42m; chair seat .80m, torso/hip .~1.06m before drop. Desk top 1.205m."
+  },
+  "teacher_front": {
+    "p": [
+      0,
+      0,
+      -3.1
+    ]
+  },
+  "teacher_desk": {
+    "p": [
+      -0.7,
+      0,
+      -4.8
+    ]
+  },
+  "doorway": {
+    "p": [
+      6.6,
+      0,
+      -4.35
+    ]
+  },
+  "fish_tank_front": {
+    "p": [
+      -5.45,
+      0,
+      -2.1
+    ]
+  },
+  "art_easel_1": {
+    "p": [
+      5.6,
+      0,
+      -0.6
+    ]
+  },
+  "art_easel_2": {
+    "p": [
+      5.6,
+      0,
+      1
+    ]
+  },
+  "aisle_mid": {
+    "p": [
+      -0.3,
+      0,
+      0.6
+    ]
+  },
+  "floor_front": {
+    "p": [
+      2.7,
+      0,
+      -3.6
+    ]
+  }
+}

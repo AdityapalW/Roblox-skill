@@ -1,0 +1,11 @@
+{
+ "desk_seat": {
+  "p": [
+   -10,
+   0.8,
+   -15.15
+  ],
+  "source": "episodes/02-one-call/production/build.py:285 (also episodes/05-soulmate-hand/production/build.py:127)",
+  "note": "chair of the desk at (-10, z -16.2); faces the board (-z), ry=pi"
+ }
+}

@@ -10,8 +10,11 @@ const pub = new URL('../public/', import.meta.url).pathname;
 const read = async p => { try { return JSON.parse(await readFile(p, 'utf8')); } catch { return undefined; } };
 
 const envRoot = join(pub, 'environments'), oldEnv = await read(join(envRoot, 'index.json')) ?? [];
+// Retired from the Sets library by the user (2026-12-02, "low quality"). Files stay: old episodes load them by URL.
+const RETIRED = new Set(['apartment-block', 'barber-corner', 'corner-store', 'gag-rooms', 'school-shower']);
 const sets = [];
 for (const dir of (await readdir(envRoot)).sort()) {
+  if (RETIRED.has(dir)) continue;
   const path = join(envRoot, dir);
   if (!(await stat(path)).isDirectory()) continue;
   const names = await readdir(path), project = names.find(n => n.endsWith('.blockfilm'));

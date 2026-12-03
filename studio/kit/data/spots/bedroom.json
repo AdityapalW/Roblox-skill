@@ -1,0 +1,45 @@
+{
+ "bed_sit": {
+  "p": [
+   -2.05,
+   0.62,
+   -1.6
+  ],
+  "source": "episodes/02-one-call/production/build.py:194 (also episodes/03-last-ten-seconds/production/build.py:84, episodes/05-soulmate-hand/production/build.py:118)",
+  "note": "sitting on the bed edge, facing +x (ry=pi/2)"
+ },
+ "liam_front": {
+  "p": [
+   -0.2,
+   0,
+   -1.2
+  ],
+  "source": "episodes/02-one-call/production/build.py:217"
+ },
+ "old_chair": {
+  "p": [
+   1.6,
+   0.55,
+   1.4
+  ],
+  "source": "episodes/02-one-call/production/build.py:388",
+  "note": "armchair, old-age scenes"
+ },
+ "old_cam": {
+  "p": [
+   -0.1,
+   1.55,
+   -1.4
+  ],
+  "source": "episodes/02-one-call/production/build.py:388"
+ },
+ "jess": {
+  "p": [
+   -0.6,
+   0,
+   0.4
+  ],
+  "source": "episodes/02-one-call/production/build.py:429",
+  "note": "old Jessica standing, used in the jess bedroom set"
+ }
+}

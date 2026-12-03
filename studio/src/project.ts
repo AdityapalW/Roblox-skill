@@ -1,6 +1,6 @@
 export type V = [number, number, number];
 export type Kind = 'set'|'prop'|'actor'|'camera'|'light'|'group'|'model';
-export const actions = ['Idle','Dance','Walk','Run','Stop','Sit','Stand Up','Point','Wave','Turn','Surprised','Stumble','Fall','Punch','Lift','Cry','Lie','Cheer'] as const;
+export const actions = ['Idle','Dance','Walk','Run','Stop','Sit','Stand Up','Point','Wave','Turn','Surprised','Stumble','Fall','Punch','Lift','Cry','Lie','Cheer','Kick','Kneel','Grab'] as const;
 export const faces = ['Neutral','Happy','Angry','Worried','Surprised','Sad','Confused','Scared','Serious','Laughing','Crying','Confident','Eyes Closed','Undead','Nerd Smile','Smirk','Grin','Annoyed','Rage','Yell','Shocked','Flat','Smug Glasses','Glasses Smile','Soft Smile'] as const;
 export const cameraMoves = ['Static','Establishing','Close-up','Medium','Over-the-shoulder','Dolly in','Dolly out','Side tracking','Follow','Orbit','Crane rise','Crane fall','Pan','Tilt','Handheld','Whip Pan','Dolly Zoom','Dutch Orbit','FPV Dive'] as const;
 export const joints = ['head','leftArm','rightArm','leftElbow','rightElbow','leftHand','rightHand','leftLeg','rightLeg','leftKnee','rightKnee','leftFoot','rightFoot'] as const;
@@ -8,7 +8,7 @@ export type Action = typeof actions[number];
 export type Face = typeof faces[number];
 export const outfits = ['Solid','Windbreaker','Stripe Knit','Varsity','Hoodie','Plaid'] as const;
 export const accessories = ['None','Backpack','Cap','Beanie'] as const;
-export const grades = ['Story','Film'] as const;
+export const grades = ['Story','Film','Hollywood','Night Glow'] as const;
 export const bodyStyles = ['Studio','R6'] as const;
 export const hairShapes = ['Crop','Sweep','Bob','Spikes','Ponytail','Messy','Long','Twintails','Pigtails','Emo'] as const;
 export const personalities = ['Default','Bubbly','Stoic','Curious','Cool','Nervous'] as const;
@@ -19,6 +19,8 @@ export type Character = {
   skin:string; shirt:string; pants:string; hair:string; style:typeof hairShapes[number]; accessory:typeof accessories[number]; face:Face;
 };
 export type Entity = {id:string; name:string; kind:Kind; asset:string; p:V; r:V; s:V; color?:string; power?:number; modelHeight?:number; modelPart?:string; effect?:{start:number;duration:number;offset?:number}; hidden?:boolean; locked?:boolean; parent?:string; character?:Character; target?:V; look?:string; focal?:number; focus?:number; aperture?:number; movement?:typeof cameraMoves[number]; strength?:number; ease?:number; pose?:Partial<Record<typeof joints[number], V>>; attach?:string; attachJoint?:'leftHand'|'rightHand'|'head'|'leftFoot'|'rightFoot'; wet?:number;
+  /** Ghost look 0..1: see-through, pale blue, soft glow, no shadow (47 Ghosts). */
+  ghost?:number;
   /** Library actors: asset id of the cast GLB whose outfit this actor wears (src/wardrobe.ts). Unset = the character's own look. */
   outfit?:string;
   /** Library actors: tint the character's own hair (e.g. grey for an old self), hide it (hats, wig props) or give it an
@@ -29,9 +31,9 @@ export type Clip = {id:string; track:'shot'|'action'|'face'|'audio'|'caption'|'l
   /** Shot clips: split-screen phone-call framing. The shot's camera fills the top half; the bottom half shows this camera
    *  (an entity id) or 'black' (nobody on the line). */
   split?:string};
-export const lightingPresets = ['Daylight','Roblox Day','Roblox Storm','Clear Day','Mountain Day','Riverside Sunset','Sunset','Night','City Neon','Overcast Rain','Underwater','Lightning Flash','Moonlit Memory'] as const;
+export const lightingPresets = ['Daylight','Roblox Day','Roblox Storm','Clear Day','Mountain Day','Riverside Sunset','Sunset','Night','City Neon','Overcast Rain','Underwater','Lightning Flash','Moonlit Memory','Hospital Dim','Night Storm','Blue Night','Blue Night Storm','Storm Horror','Blue Night Storm Horror','Blue Sky Day'] as const;
 export type Lighting = typeof lightingPresets[number];
-export type Project = {version:1; id:string; name:string; duration:number; animationOffset?:number; entities:Entity[]; keys:Key[]; clips:Clip[]; assets:Record<string,{name:string; data:string; type:'model'|'audio'}>; lighting:Lighting; grade?:Grade; ratio:'9:16'|'16:9'|'1:1'; quality:'Eco'|'Balanced'|'Cinematic'; guides:boolean; safe:boolean; safeMargin:number; captionStyle?:typeof captionStyles[number]; markers?:Marker[];
+export type Project = {version:1; id:string; name:string; duration:number; animationOffset?:number; entities:Entity[]; keys:Key[]; clips:Clip[]; assets:Record<string,{name:string; data:string; type:'model'|'audio'}>; lighting:Lighting; grade?:Grade; skyImage?:string; ratio:'9:16'|'16:9'|'1:1'; quality:'Eco'|'Balanced'|'Cinematic'; guides:boolean; safe:boolean; safeMargin:number; captionStyle?:typeof captionStyles[number]; markers?:Marker[];
   /** Caption centre as a fraction of frame height (default 0.67; the One Call reference sits at about 0.2). */
   captionY?:number};
 // Timeline edit notes: the user marks a moment and describes a change; an agent reads them from productions/<id>/edit-notes.json.

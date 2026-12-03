@@ -1,0 +1,97 @@
+{
+  "cafeteria": {
+    "Cafeteria wide 16:9": {
+      "cam": [
+        3.8,
+        2.75,
+        8.25
+      ],
+      "target": [
+        -2,
+        1.25,
+        -2.5
+      ],
+      "focal": 24
+    },
+    "Hero table two-shot 16:9": {
+      "cam": [
+        -7,
+        2.1,
+        4.8
+      ],
+      "target": [
+        -7,
+        1.3,
+        1.5
+      ],
+      "focal": 28
+    },
+    "Hero table group 16:9": {
+      "cam": [
+        -3.5,
+        2.6,
+        5.5
+      ],
+      "target": [
+        -7,
+        1.25,
+        1.5
+      ],
+      "focal": 25
+    },
+    "Aisle chase 16:9": {
+      "cam": [
+        3.8,
+        1.1,
+        4.4
+      ],
+      "target": [
+        3.8,
+        1.3,
+        8.9
+      ],
+      "focal": 25
+    },
+    "Overhead table 16:9": {
+      "cam": [
+        -7,
+        4.3,
+        1.55
+      ],
+      "target": [
+        -7,
+        1.12,
+        1.5
+      ],
+      "focal": 17
+    }
+  },
+  "suburban": {
+    "Porch two-shot 16:9": {
+      "cam": [
+        6.5,
+        1.9,
+        44.5
+      ],
+      "target": [
+        11.5,
+        1.3,
+        44.5
+      ],
+      "focal": 30
+    },
+    "Driveway wide 16:9": {
+      "cam": [
+        -1.3,
+        2.7,
+        35.4
+      ],
+      "target": [
+        14.0,
+        1.65,
+        40.95
+      ],
+      "focal": 27
+    }
+  }
+}

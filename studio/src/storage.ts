@@ -20,7 +20,7 @@ const character=(x:unknown)=>isObject(x)&&['skin','shirt','pants','hair'].every(
   opt(x.hairDetail,bool)&&opt(x.faceStyle,value=>member(value,['Classic','Reference']))&&opt(x.beard,bool)&&opt(x.bodyStyle,value=>member(value,bodyStyles))&&opt(x.personality,value=>member(value,personalities));
 export function validate(input:unknown):Project {
   if(!isObject(input)||input.version!==1||!validId(input.id)||!string(input.name)||!number(input.duration,1/30,600)||!opt(input.animationOffset,x=>number(x,0,600))||
-    !member(input.lighting,lighting)||!opt(input.grade,x=>member(x,grades))||!member(input.ratio,['9:16','16:9','1:1'])||!member(input.quality,['Eco','Balanced','Cinematic'])||
+    !member(input.lighting,lighting)||!opt(input.grade,x=>member(x,grades))||!opt(input.skyImage,x=>string(x,500))||!member(input.ratio,['9:16','16:9','1:1'])||!member(input.quality,['Eco','Balanced','Cinematic'])||
     !bool(input.guides)||!bool(input.safe)||!number(input.safeMargin,0,45)||!opt(input.captionStyle,x=>member(x,captionStyles))||!opt(input.captionY,x=>number(x,.05,.95))||!opt(input.markers,x=>Array.isArray(x)&&x.length<=500&&x.every(m=>isObject(m)&&validId(m.id)&&number(m.time,0,600)&&string(m.text,4000)&&opt(m.done,bool)&&opt(m.reply,y=>string(y,4000))))||!Array.isArray(input.entities)||input.entities.length>2500||
     !Array.isArray(input.keys)||input.keys.length>15000||!Array.isArray(input.clips)||input.clips.length>5000||!isObject(input.assets))
     throw new Error('Open a valid BlockFilm Studio project (version 1).');
@@ -34,7 +34,7 @@ export function validate(input:unknown):Project {
       !opt(e.color,color)||!opt(e.power,x=>number(x,0,500))||!opt(e.modelHeight,x=>number(x,.001,25))||!opt(e.modelPart,x=>string(x,100))||!opt(e.effect,x=>isObject(x)&&number(x.start,0,600)&&number(x.duration,.033,600)&&opt(x.offset,y=>number(y,0,600)))||!opt(e.hidden,bool)||!opt(e.locked,bool)||!opt(e.parent,validId)||!opt(e.hair,x=>isObject(x)&&opt(x.color,color)&&opt(x.hidden,bool)&&opt(x.cut,bool))||!opt(e.outfit,x=>validId(x)&&isObject(input.assets)&&isObject(input.assets[x as string]))||!opt(e.character,character)||
       !opt(e.target,vector)||!opt(e.look,validId)||!opt(e.attach,validId)||!opt(e.attachJoint,x=>member(x,['leftHand','rightHand','head','leftFoot','rightFoot']))||!opt(e.pose,pose)||
       !opt(e.movement,x=>member(x,cameraMoves))||!opt(e.focal,x=>number(x,8,400))||!opt(e.focus,x=>number(x,.01,300))||!opt(e.aperture,x=>number(x,0,1))||
-      !opt(e.strength,x=>number(x,0,8))||!opt(e.ease,x=>number(x,0,1))||!opt(e.wet,x=>number(x,0,1)))throw new Error('A scene object has invalid properties.');
+      !opt(e.strength,x=>number(x,0,8))||!opt(e.ease,x=>number(x,0,1))||!opt(e.wet,x=>number(x,0,1))||!opt(e.ghost,x=>number(x,0,1)))throw new Error('A scene object has invalid properties.');
     ids.add(e.id);
   }
   const project=input as Project;

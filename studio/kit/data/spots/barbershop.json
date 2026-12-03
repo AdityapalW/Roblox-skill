@@ -1,0 +1,11 @@
+{
+ "maya_chair": {
+  "p": [
+   -1.95,
+   0.6,
+   1.1
+  ],
+  "source": "episodes/02-one-call/production/build.py:151",
+  "note": "west chair faces the aisle (+x)"
+ }
+}
