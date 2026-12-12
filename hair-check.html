@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Hair check</title></head><body style="margin:0;background:#222">
+<script type="module">
+// Every library hair (our assets/props/manifest.json, id hair-*) worn by Liam through engine/hair.js wearHair: front, side, back, 3/4.
+import * as T from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { wearHair } from './engine/hair.js';
+import { propLibrary } from './engine/props.js';
+const ours = (await (await fetch('/assets/props/manifest.json', { cache: 'no-store' })).json()).map(e => e.id), lib = await propLibrary();
+const ids = ours.filter(id => /^hair-/.test(id) && lib[id]).sort(), W = 300, V = [0, Math.PI / 2, Math.PI, 0.7], LABEL = 28;
+const r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, W); r.outputColorSpace = T.SRGBColorSpace;
+const scene = new T.Scene(); scene.background = new T.Color('#cfd6dd');
+scene.add(new T.HemisphereLight('#fff', '#667', 1.6)); const sun = new T.DirectionalLight('#fff', 2); sun.position.set(2, 4, 3); scene.add(sun);
+const body = (await new GLTFLoader().loadAsync('/cast/liam.glb')).scene; scene.add(body); body.updateWorldMatrix(true, true);
+let head; body.traverse(o => { if (o.isBone && /^head(_\d+)?$/i.test(o.name)) head ??= o; });
+const actor = { name: 'liam', rig: { bones: new Map([['head', { bone: head }]]) } }, at = new T.Vector3(0, 0.5, 0); head.localToWorld(at);
+const cam = new T.PerspectiveCamera(30, 1, 0.01, 100), cols = 2, tw = V.length * W, sheet = document.createElement('canvas');
+sheet.width = cols * tw; sheet.height = Math.ceil(ids.length / cols) * (W + LABEL); const g = sheet.getContext('2d'); g.fillStyle = '#222'; g.fillRect(0, 0, sheet.width, sheet.height);
+for (const [i, id] of ids.entries()) {
+  await wearHair(actor, id); const x = (i % cols) * tw, y = Math.floor(i / cols) * (W + LABEL);
+  for (const [k, yaw] of V.entries()) { const mid = at.clone().add(new T.Vector3(0, -0.6, 0)); cam.position.set(mid.x + Math.sin(yaw) * 7.5, mid.y + 0.9, mid.z + Math.cos(yaw) * 7.5); cam.lookAt(mid); r.render(scene, cam); g.drawImage(r.domElement, x + k * W, y + LABEL); }
+  g.fillStyle = '#fff'; g.font = 'bold 18px system-ui'; g.fillText(id, x + 8, y + 20);
+}
+document.body.append(sheet); window.hairCheck = { ids, png: sheet.toDataURL('image/png') };
+</script></body></html>

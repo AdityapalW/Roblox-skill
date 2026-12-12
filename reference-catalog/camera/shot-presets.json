@@ -1,0 +1,19 @@
+{
+ "_doc": "Framing presets for a 9:16 frame (reference-catalog/camera/camera.md). Each is a set of fields a shot in episode.json already accepts (engine/kit/cam.js): dist in metres at the default 40-degree lens with the head 40% down the frame (frame: 'center'). dist is geometry for our 2 m cast (head 0.45 m wide: head share of frame width = 1.10 / dist), checked on the character page at 4.6, 6.9 and 9.2 m. 'share' is the size mix from the 300 hand-labelled reference shots and sums to 1. Nothing reads this file yet.",
+ "sizes": {
+  "close":        { "dist": 1.2, "frame": "center", "shows": "the head fills the width", "share": 0.09, "move": ["locked", "push"] },
+  "medium-close": { "dist": 1.6, "frame": "center", "shows": "head and chest", "share": 0.10, "move": ["locked", "push"] },
+  "medium":       { "dist": 2.3, "frame": "center", "shows": "head to waist", "share": 0.16, "move": ["locked", "push"] },
+  "medium-full":  { "dist": 3.3, "frame": "center", "shows": "head to knees", "share": 0.23, "move": ["push", "locked"] },
+  "full":         { "dist": 4.6, "frame": "center", "shows": "head to feet, feet near the bottom edge", "share": 0.06, "move": ["locked", "push"] },
+  "wide":         { "dist": 9,   "frame": "center", "shows": "the place; the figure is a third of the frame height or less (7 to 16 m)", "share": 0.21, "move": ["push", "locked", "slideL"] },
+  "insert":       { "dist": null, "frame": [0.5, 0.5], "shows": "an object or sign, no character: aim `at` the thing; distance depends on its size (not measured)", "share": 0.15, "move": ["locked", "push"] }
+ },
+ "with_two_characters": { "share_of_all_shots": 0.25, "heads_at_x": [0.27, 0.72], "note": "an attribute of a shot, not a size: aim at the midpoint and pick the size that keeps both heads in frame (usually medium-full or full)" },
+ "rules": {
+  "subject_x": "centred in 5 to 6 shots of 10, left in about 2, right in about 1. Centre is the default, not thirds with lead room.",
+  "head_y": "head centre 40% down the frame (middle half of shots: 32% to 45%).",
+  "angle": "eye level 74%, low 14%, high 11%.",
+  "characters": "one character 43%, two 25%, none 22%, three or more 10%."
+ }
+}

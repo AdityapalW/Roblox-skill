@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Look comparison</title>
+<style>
+  @font-face{font-family:Poppins;font-weight:700;src:url(/fonts/Poppins-Bold.ttf)}
+  html,body{margin:0;background:#15161a;color:#e8e8ec;font:13px system-ui}
+  header{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px 16px;position:sticky;top:0;background:#15161a;z-index:2}
+  header b{font-size:14px} header a{color:#9a9ba6} label{display:flex;align-items:center;gap:6px;color:#9a9ba6}
+  select,input,button{font:inherit;padding:4px 8px;background:#26272e;color:#e8e8ec;border:1px solid #3a3b44;border-radius:5px}
+  button{cursor:pointer} #status{color:#9a9ba6;margin-left:auto}
+  #rows{display:flex;flex-wrap:wrap;gap:18px;padding:0 16px 24px}
+  .pair{background:#1d1e24;border-radius:8px;padding:10px} .pair h3{margin:0 0 8px;font-size:12px;font-weight:600}
+  .pair h3 span{color:#9a9ba6;font-weight:400} .two{display:flex;gap:8px}
+  figure{margin:0} canvas{display:block;width:var(--w,270px);aspect-ratio:9/16;border-radius:6px;background:#000}
+  figcaption{margin-top:6px;color:#9a9ba6;font-size:11px;line-height:1.5;max-width:var(--w,270px)} figcaption b{color:#e8e8ec}
+  #refs{padding:0 16px 20px;color:#9a9ba6;font-size:12px;line-height:1.6} #refs b{color:#e8e8ec}
+</style></head>
+<body>
+<header><b>Look comparison</b>
+  <label>Left <select id="a"></select></label><label>Right <select id="b"></select></label>
+  <label>Frames <select id="frame"></select></label><label>Size <select id="w"><option value="270">small</option><option value="405">medium</option><option value="540">full</option></select></label>
+  <button id="go">Compare</button><button id="bench" title="Play both looks for 90 frames each and time them">Time both</button>
+  <span id="status"></span><a href="/">editor</a></header>
+<div id="refs"></div>
+<div id="rows"></div>
+<script type="module" src="/src/compare-page.js"></script>
+</body></html>

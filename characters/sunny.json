@@ -1,0 +1,10 @@
+{
+  "id": "liam",
+  "hair": "hair-shag-swept",
+  "hairColor": "#F0DC2E",
+  "face": {
+    "scale": 1,
+    "y": 0
+  },
+  "name": "sunny"
+}

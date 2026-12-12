@@ -1,0 +1,134 @@
+{
+ "video": "R20",
+ "shots": 95,
+ "location_labels": [
+  [
+   "attic",
+   20
+  ],
+  [
+   "hallway",
+   15
+  ],
+  [
+   "nursery room",
+   7
+  ],
+  [
+   "living room",
+   7
+  ],
+  [
+   "bedroom",
+   4
+  ],
+  [
+   "room",
+   4
+  ],
+  [
+   "dining room",
+   4
+  ],
+  [
+   "suburban street",
+   3
+  ],
+  [
+   "suburban yard",
+   2
+  ],
+  [
+   "suburban house",
+   2
+  ],
+  [
+   "laundry room",
+   2
+  ],
+  [
+   "nursery",
+   2
+  ],
+  [
+   "room with window",
+   2
+  ],
+  [
+   "rooftop",
+   2
+  ],
+  [
+   "staircase",
+   2
+  ],
+  [
+   "indoor basketball court",
+   1
+  ],
+  [
+   "indoor gym",
+   1
+  ],
+  [
+   "interior room",
+   1
+  ],
+  [
+   "suburban house doorway",
+   1
+  ],
+  [
+   "front porch",
+   1
+  ],
+  [
+   "indoor room",
+   1
+  ],
+  [
+   "indoor staircase",
+   1
+  ],
+  [
+   "staircase hall",
+   1
+  ],
+  [
+   "kitchen",
+   1
+  ],
+  [
+   "bathroom hallway",
+   1
+  ],
+  [
+   "blue wall room",
+   1
+  ],
+  [
+   "hallway stairs",
+   1
+  ],
+  [
+   "porch",
+   1
+  ],
+  [
+   "painting close-up",
+   1
+  ],
+  [
+   "attic window",
+   1
+  ],
+  [
+   "sky, sunrise",
+   1
+  ],
+  [
+   "end card",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Hair review</title>
+<style>body{margin:0;background:#222;color:#eee;font:14px system-ui}#msg{padding:8px}img{display:block;max-width:100%}</style></head>
+<body><div id="msg">loading…</div><div id="out"></div>
+<script type="module">
+// Every downloaded hair found in the skill folders, worn by Liam: auto-fitted (stretched to the head) + hand tweaks from
+// .cache/hair-review/fits.json. Review only: nothing is imported. ?only=7,16a renders just those.
+import * as T from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+const BAKE = new URLSearchParams(location.search).has('bake'), baked = {};
+const YRS = '/props', KIT = '/Verison 2/Assets_V2', ME = '/';
+const F = `${KIT}/Anime female Hair`, M = `${KIT}/Anime male hair`, PACK = `${M}/hair styles.glb`, CAST = `${ME}.cache/hair-review`;
+// [id, label, url, keep: mesh/parent name regex (optional)]
+const HAIRS = [
+  ['1', 'YRS roblox-hair: brown', `${YRS}/roblox-hair/hair-brown.glb`], ['2', 'YRS roblox-hair: brown dark', `${YRS}/roblox-hair/hair-brown-dark.glb`],
+  ['3', 'YRS roblox-hair: blond', `${YRS}/roblox-hair/hair-blond.glb`], ['4', 'YRS roblox-hair: blond short', `${YRS}/roblox-hair/hair-blond-short.glb`],
+  ['5', 'YRS roblox-hair: red', `${YRS}/roblox-hair/hair-red.glb`], ['6', 'YRS roblox-hair: blue', `${YRS}/roblox-hair/hair-blue.glb`],
+  ['7', 'YRS roblox-hair: bacon boy', `${YRS}/roblox-hair/hair-bacon-boy.glb`], ['8', 'YRS roblox-hair: bacon girl', `${YRS}/roblox-hair/hair-bacon-girl.glb`],
+  ['9', 'YRS cap: roblox', `${YRS}/roblox-hair/cap-roblox.glb`], ['10', 'YRS cap: green', `${YRS}/roblox-hair/cap-green.glb`],
+  ['11', 'YRS cafeteria: hair poof', `${YRS}/cafeteria-chaos/hair-poof.glb`], ['12', 'YRS cafeteria: hairnet', `${YRS}/cafeteria-chaos/hairnet.glb`],
+  ['13', 'YRS one-call: bowl cut', `${YRS}/one-call/bowl-cut-hair.glb`], ['14', 'YRS one-call: bowl cut brown', `${YRS}/one-call/bowl-cut-hair-brown.glb`],
+  ['15', 'YRS Cast: hair rex', `${CAST}/hair_rex.glb`],
+  ['16a', 'YRS Cast: girl hair (yellow/blue file)', `${CAST}/roblox_girl_hair_and_boy_hair_yellow_and_blue.glb`, /girl_hair/],
+  ['16b', 'YRS Cast: boy hair (yellow/blue file)', `${CAST}/roblox_girl_hair_and_boy_hair_yellow_and_blue.glb`, /boy_hair/],
+  ['17', 'shorts F: blond ponytail', `${F}/blond_poney_tail_hair.glb`], ['18', 'shorts F: deep red ponytail', `${F}/deep_red_poney_tail.glb`],
+  ['19', 'shorts F: blond + black w/ ribbon', `${F}/blond_and_black_hair_with_ribbon.glb`], ['20', 'shorts F: pink brown blue', `${F}/beautifule_pink_brown_and_blue_hair.glb`],
+  ['21', 'shorts F: white + pink', `${F}/white_and_pink_hair.glb`], ['22', 'shorts F: pink cyberpunk', `${F}/pink_cyberpunk_hair.glb`],
+  ['23a', 'shorts F: pink k-pop star (top only)', `${F}/pink_k-_pop_star_hair.glb`, /^Object_3$/], ['23b', 'shorts F: pink k-pop star (all)', `${F}/pink_k-_pop_star_hair.glb`],
+  ['24', 'shorts F: blue long', `${F}/Blue long.glb`], ['25', 'shorts F: black long red highlight', `${F}/Black long with red highlight.glb`],
+  ['26', 'shorts M: anime male', `${M}/anime_male_hair.glb`], ['27', 'shorts M: anime short', `${M}/anime_style_short_hair.glb`],
+  ['28', 'shorts M: blue', `${M}/blue_hair_for_blue_individuals.glb`], ['29', 'shorts M: free roblox hair', `${M}/free_roblox_hair.glb`, /^Hair_/],
+  ['30', 'shorts M: boy blue + green', `${M}/boy_blue_and_green_hair.glb`],
+  ['31a', 'pack: bacon hair boy', PACK, /^Bacon_Hair_Boy/], ['31b', 'pack: blond hair 1', PACK, /^BlondHair1/], ['31c', 'pack: bacon hair 2', PACK, /^BaconHair2/],
+  ['31d', 'pack: red hair', PACK, /^RedHair/], ['31e', 'pack: blue hair', PACK, /^Blue_Hair/], ['31f', 'pack: green cap', PACK, /^green_Cap/],
+  ['31g', 'pack: brown hair 1', PACK, /^BrownHair1/], ['31h', 'pack: blond hair 2', PACK, /^BlondHair2/], ['31i', 'pack: roblox cap', PACK, /^Roblox_Cap/],
+  ['32a', 'shorts People: bacon hair girl (top only)', '/assets/People/bacon-hair-girl.glb', /^Object_2$/],
+  ['33', 'Roblox repo: shag swept (code-built)', '/assets/props/hair-shag-swept.glb'],
+];
+const only = new URLSearchParams(location.search).get('only')?.split(','), LIST = only ? HAIRS.filter(h => only.includes(h[0])) : HAIRS;
+const FITS = await fetch(`${CAST}/fits.json`, { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).catch(() => ({}));
+
+const W = 360, r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(W, W); r.outputColorSpace = T.SRGBColorSpace;
+const scene = new T.Scene(); scene.background = new T.Color('#cfd6dd');
+scene.add(new T.HemisphereLight('#ffffff', '#667', 1.6)); const sun = new T.DirectionalLight('#fff', 2); sun.position.set(2, 4, 3); scene.add(sun);
+const cam = new T.PerspectiveCamera(30, 1, 0.01, 1000), loader = new GLTFLoader(), LABEL = 44, VIEWS = [['front', 0], ['side', Math.PI / 2], ['back', Math.PI], ['3/4', 0.7]];
+// the cast head (engine/hair.js units): cube 1.2 wide in the head bone's space, centre 0.5 above the neck pivot
+const HEAD = 1.2, CY = 0.5, body = (await loader.loadAsync('/cast/liam.glb')).scene; scene.add(body); body.updateWorldMatrix(true, true);
+let head; body.traverse(o => { if (o.isBone && /^head(_\d+)?$/i.test(o.name)) head ??= o; });
+head.traverse(o => { if (o.isMesh && o.name !== 'face' && !o.material?.transparent && !/glass|lens|eye|mouth|brow/i.test(o.name + ' ' + (o.parent?.name || ''))) o.visible = false; });
+const headAt = new T.Vector3(0, CY, 0); head.localToWorld(headAt);
+
+// Auto fit: the top 30% of the hair (where it hugs the skull) is stretched to the head's width and depth (×1.1),
+// centred over the head, its top just above the head top. fits.json then nudges: p (head units), s (multipliers), r (radians).
+function seat(m, fit = {}) {
+  const inner = new T.Group(); inner.add(m);
+  if (fit.r) m.rotation.set(...fit.r);   // turn first, so the fit measures the hair the way it will face
+  inner.updateWorldMatrix(true, true); const pts = [], v = new T.Vector3();
+  m.traverse(o => { if (!o.isMesh || !o.visible) return; const a = o.geometry.attributes.position; for (let i = 0; i < a.count; i += Math.max(1, a.count / 6000 | 0)) pts.push(v.fromBufferAttribute(a, i).applyMatrix4(o.matrixWorld).clone()); });
+  const box = new T.Box3().setFromPoints(pts), cut = box.max.y - (fit.slice ?? 0.3) * (box.max.y - box.min.y);
+  const top = new T.Box3().setFromPoints(pts.filter(p => p.y >= cut)), c = top.getCenter(new T.Vector3());
+  const sx = HEAD * 1.1 / Math.max(1e-6, top.max.x - top.min.x), sz = HEAD * 1.1 / Math.max(1e-6, top.max.z - top.min.z), sy = (sx + sz) / 2;
+  const s = fit.s || [1, 1, 1], p = fit.p || [0, 0, 0];
+  const g = new T.Group(); g.add(inner); inner.position.set(-c.x, -box.max.y, -c.z);
+  g.scale.set(sx * s[0], sy * s[1], sz * s[2]); g.position.set(p[0] * HEAD, CY + HEAD / 2 + 0.06 * HEAD + p[1] * HEAD, p[2] * HEAD);
+  head.add(g); return g;
+}
+// ?bake: the worn hair flattened into plain meshes in HEAD units, head centre at the origin, then based at y = 0
+// (engine/hair.js convention: grip.at = where the head centre ends up).
+async function bake(worn) {
+  const inv = head.matrixWorld.clone().invert(), out = new T.Group(), k = new T.Matrix4().makeScale(1 / HEAD, 1 / HEAD, 1 / HEAD).multiply(new T.Matrix4().makeTranslation(0, -CY, 0));
+  let skinned = 0;
+  worn.traverse(o => { if (!o.isMesh || !o.visible) return; if (o.isSkinnedMesh) skinned++;
+    const geo = o.geometry.clone(); for (const n of Object.keys(geo.attributes)) if (/^(skin|_)/.test(n)) geo.deleteAttribute(n);
+    geo.applyMatrix4(k.clone().multiply(inv).multiply(o.matrixWorld)); const m = new T.Mesh(geo, o.material); m.name = o.name; out.add(m); });
+  const b = new T.Box3().setFromObject(out), c = b.getCenter(new T.Vector3()), at = [-c.x, -b.min.y, -c.z];
+  out.children.forEach(m => m.geometry.translate(...at)); const size = new T.Box3().setFromObject(out).getSize(new T.Vector3());
+  let tris = 0; out.children.forEach(m => tris += (m.geometry.index ? m.geometry.index.count : m.geometry.attributes.position.count) / 3);
+  const buf = await new GLTFExporter().parseAsync(out, { binary: true });
+  let bin = ''; const u = new Uint8Array(buf); for (let i = 0; i < u.length; i += 0x8000) bin += String.fromCharCode(...u.subarray(i, i + 0x8000));
+  return { glb: btoa(bin), at: at.map(x => +x.toFixed(4)), size: size.toArray().map(x => +x.toFixed(4)), triangles: tris | 0, skinned };
+}
+const tiles = [];
+for (const [id, name, url, keep] of LIST) {
+  const c = document.createElement('canvas'); c.width = VIEWS.length * W; c.height = W + LABEL; const g = c.getContext('2d');
+  g.fillStyle = '#222'; g.fillRect(0, 0, c.width, c.height);
+  let note = '';
+  try {
+    const m = (await loader.loadAsync(encodeURI(url))).scene; let meshes = 0;
+    if (keep) m.traverse(o => { if (o.isMesh) o.visible = keep.test(o.name) || keep.test(o.parent?.name || ''); });
+    m.traverse(o => { if (o.isMesh && o.visible) meshes++; });
+    const fit = FITS[id] || {}, worn = seat(m, fit); worn.updateWorldMatrix(true, true);
+    const hb = new T.Box3(); worn.traverse(o => { if (o.isMesh && o.visible) hb.expandByObject(o); });
+    const lo = Math.max(hb.min.y, headAt.y - 2.4), mid = new T.Vector3(headAt.x, (Math.min(lo, headAt.y - 0.9) + Math.max(hb.max.y, headAt.y + 0.9)) / 2, headAt.z);
+    const R = Math.max(1.5, (Math.max(hb.max.y, headAt.y + 0.9) - Math.min(lo, headAt.y - 0.9)) * 0.6);
+    note = `${meshes} mesh${fit.note ? ' · ' + fit.note : ''}${Object.keys(fit).length ? ' · tweaked' : ' · auto fit'}`;
+    for (const [k, [label, yaw]] of VIEWS.entries()) {
+      cam.position.set(mid.x + Math.sin(yaw) * R * 3.1, mid.y + R * 0.35, mid.z + Math.cos(yaw) * R * 3.1); cam.lookAt(mid); r.render(scene, cam);
+      g.drawImage(r.domElement, k * W, LABEL); g.fillStyle = '#333'; g.font = '13px system-ui'; g.fillText(label, k * W + 8, LABEL + 18);
+    }
+    if (BAKE) baked[id] = await bake(worn);
+    worn.removeFromParent();
+  } catch (e) { note = 'FAILED: ' + e.message; }
+  g.fillStyle = '#fff'; g.font = 'bold 20px system-ui'; g.fillText(`${id}. ${name}`, 10, 22);
+  g.fillStyle = '#aaa'; g.font = '14px system-ui'; g.fillText(note, 10, 40);
+  tiles.push({ id, name, note, png: c.toDataURL('image/png'), canvas: c });
+}
+// sheets for the user: 2 hairs per row (each tile = 4 views), 6 rows per sheet
+const sheets = [];
+for (let i = 0; i < tiles.length; i += 12) {
+  const part = tiles.slice(i, i + 12), s = document.createElement('canvas'), tw = VIEWS.length * W / 2, th = (W + LABEL) / 2;
+  s.width = 2 * tw; s.height = Math.ceil(part.length / 2) * th; const g = s.getContext('2d');
+  part.forEach((t, j) => g.drawImage(t.canvas, (j % 2) * tw, Math.floor(j / 2) * th, tw, th)); sheets.push(s.toDataURL('image/png'));
+}
+for (const t of tiles) { const img = new Image(); img.src = t.png; document.getElementById('out').append(img); delete t.canvas; }
+window.hairReview = { baked, tiles, sheets, info: tiles.map(({ id, name, note }) => ({ id, name, note })) };
+document.getElementById('msg').textContent = `${tiles.length} hairs worn by Liam · front, side, back, 3/4`;
+</script></body></html>

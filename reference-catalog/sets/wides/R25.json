@@ -1,0 +1,114 @@
+{
+ "video": "R25",
+ "shots": 68,
+ "location_labels": [
+  [
+   "forest",
+   16
+  ],
+  [
+   "foggy forest",
+   10
+  ],
+  [
+   "living room",
+   4
+  ],
+  [
+   "foggy graveyard",
+   3
+  ],
+  [
+   "suburban street",
+   3
+  ],
+  [
+   "bedroom",
+   3
+  ],
+  [
+   "house porch",
+   3
+  ],
+  [
+   "glowing blue street",
+   2
+  ],
+  [
+   "tudor street",
+   2
+  ],
+  [
+   "park path with lamp posts",
+   2
+  ],
+  [
+   "living room, lamp-lit",
+   2
+  ],
+  [
+   "staircase hall",
+   2
+  ],
+  [
+   "forest clearing",
+   2
+  ],
+  [
+   "tudor street with lamp posts",
+   1
+  ],
+  [
+   "red-lit back alley",
+   1
+  ],
+  [
+   "narrow alley",
+   1
+  ],
+  [
+   "red-lit street",
+   1
+  ],
+  [
+   "narrow brick alley",
+   1
+  ],
+  [
+   "brick alley",
+   1
+  ],
+  [
+   "hallway with staircase, interior",
+   1
+  ],
+  [
+   "hallway wall",
+   1
+  ],
+  [
+   "suburban house exterior",
+   1
+  ],
+  [
+   "staircase",
+   1
+  ],
+  [
+   "room",
+   1
+  ],
+  [
+   "field edge",
+   1
+  ],
+  [
+   "foggy forest clearing",
+   1
+  ],
+  [
+   "end card",
+   1
+  ]
+ ]
+}

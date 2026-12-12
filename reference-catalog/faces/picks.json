@@ -1,0 +1,1639 @@
+{
+ "sad": [
+  {
+   "shot": "R02-S002",
+   "t": 2.3,
+   "expr": "downcast half-closed eyes, sombre closed mouth",
+   "who": "giant grey statue, bald head with halo",
+   "extras": []
+  },
+  {
+   "shot": "R02-S005",
+   "t": 4.3,
+   "expr": "heavy downcast eyes, sad tired look",
+   "who": "giant grey statue, bald head with halo",
+   "extras": []
+  },
+  {
+   "shot": "R03-S031",
+   "t": 38.47,
+   "expr": "brows raised, eyes dot-like, mouth turned down, frowning",
+   "who": "brown hair, multicolour striped jacket, on swing",
+   "extras": []
+  },
+  {
+   "shot": "R03-S036",
+   "t": 44.27,
+   "expr": "brows raised in the middle, frown, sad",
+   "who": "spiky blond hair, yellow-black striped shirt, black trousers",
+   "extras": []
+  },
+  {
+   "shot": "R04-S070",
+   "t": 97.67,
+   "expr": "brows down, mouth turned down, sad",
+   "who": "spiky blond hair, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R04-S079",
+   "t": 107.73,
+   "expr": "red glowing eyes, mouth turned down, sad",
+   "who": "pale monster, front left, red eyes",
+   "extras": [
+    "glowing red eyes"
+   ]
+  },
+  {
+   "shot": "R05-S021",
+   "t": 27.93,
+   "expr": "brows angled, flat frown",
+   "who": "boy, brown hair, red shirt, blue overalls",
+   "extras": []
+  },
+  {
+   "shot": "R05-S072",
+   "t": 89.0,
+   "expr": "brows down, frown",
+   "who": "man, brown hair, red diamond sweater",
+   "extras": []
+  },
+  {
+   "shot": "R06-S005",
+   "t": 5.67,
+   "expr": "brows down, frown",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S048",
+   "t": 60.67,
+   "expr": "brows raised, frown",
+   "who": "man, black top hat, black coat",
+   "extras": []
+  }
+ ],
+ "smile": [
+  {
+   "shot": "R01-S001",
+   "t": 0.37,
+   "expr": "eyes squinted almost shut, content look, mouth hidden",
+   "who": "old man, white messy hair, grey beard, brown vest",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R01-S016",
+   "t": 18.57,
+   "expr": "dot eyes, closed smile",
+   "who": "teal kid, curly teal hair, teal shirt",
+   "extras": []
+  },
+  {
+   "shot": "R02-S051",
+   "t": 54.93,
+   "expr": "small closed smile, calm eyes",
+   "who": "woman, long ginger hair, teal jacket",
+   "extras": []
+  },
+  {
+   "shot": "R02-S056",
+   "t": 60.47,
+   "expr": "small smile, dot eyes",
+   "who": "woman, long ginger hair, green jacket",
+   "extras": []
+  },
+  {
+   "shot": "R05-S032",
+   "t": 42.2,
+   "expr": "dot eyes, small closed smile",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R05-S063",
+   "t": 79.0,
+   "expr": "dot eyes, small closed smile",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S078",
+   "t": 98.1,
+   "expr": "dot eyes, closed smile, one eye winking",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S103",
+   "t": 131.07,
+   "expr": "dot eyes, small open mouth",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R08-S031",
+   "t": 41.73,
+   "expr": "small smile, eyes open, calm",
+   "who": "brown-hair man, tan jacket",
+   "extras": []
+  },
+  {
+   "shot": "R09-S103",
+   "t": 106.3,
+   "expr": "one eye closed in a wink, small smile",
+   "who": "curly dark hair, cream shirt, gold belt",
+   "extras": []
+  }
+ ],
+ "grin": [
+  {
+   "shot": "R04-S040",
+   "t": 53.47,
+   "expr": "wide open mouth, big grin, eyes wide",
+   "who": "spiky blond hair, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R05-S004",
+   "t": 4.2,
+   "expr": "huge white oval eyes, wide toothy grin with yellow teeth",
+   "who": "black shadow figure, black head",
+   "extras": []
+  },
+  {
+   "shot": "R05-S020",
+   "t": 26.77,
+   "expr": "large white eyes, wide toothy grin",
+   "who": "black shadow figure, dark head",
+   "extras": []
+  },
+  {
+   "shot": "R07-S018",
+   "t": 19.77,
+   "expr": "eyes closed in happy arcs, wide open grin with teeth",
+   "who": "pale blocky man, red bowtie, gold collar",
+   "extras": []
+  },
+  {
+   "shot": "R07-S053",
+   "t": 60.97,
+   "expr": "huge wide grin with long stitched-line mouth, dark eyes",
+   "who": "large pale creature face at window",
+   "extras": []
+  },
+  {
+   "shot": "R08-S001",
+   "t": 0.7,
+   "expr": "white mask with dark eyes and a wide toothy grin",
+   "who": "masked man, dark coat with pockets",
+   "extras": [
+    "mask"
+   ]
+  },
+  {
+   "shot": "R08-S003",
+   "t": 2.93,
+   "expr": "white mask with dark eyes and a wide grin",
+   "who": "masked man, dark coat",
+   "extras": [
+    "mask"
+   ]
+  },
+  {
+   "shot": "R09-S050",
+   "t": 51.4,
+   "expr": "wide open-mouth grin under sunglasses",
+   "who": "long blond hair, cream robe, gold tiara with teal gem",
+   "extras": [
+    "sunglasses"
+   ]
+  },
+  {
+   "shot": "R09-S055",
+   "t": 58.73,
+   "expr": "eyes squinted, big toothy grin",
+   "who": "curly dark hair, white shirt, gold belt",
+   "extras": []
+  },
+  {
+   "shot": "R10-S017",
+   "t": 22.83,
+   "expr": "heart-shaped eyes, open smile",
+   "who": "long dark hair, dark coat, orange scarf, centre",
+   "extras": [
+    "heart-eyes"
+   ]
+  }
+ ],
+ "worried": [
+  {
+   "shot": "R01-S061",
+   "t": 72.07,
+   "expr": "raised inner brows, wavy worried mouth",
+   "who": "orange kid, spiky orange hair, orange body",
+   "extras": [
+    "sweat-drop"
+   ]
+  },
+  {
+   "shot": "R02-S079",
+   "t": 82.8,
+   "expr": "raised brows, wide worried eyes, small wavy mouth",
+   "who": "kid, brown hair, lavender pyjamas",
+   "extras": []
+  },
+  {
+   "shot": "R02-S085",
+   "t": 89.3,
+   "expr": "wide eyes, small wavy mouth, worried",
+   "who": "red-haired kid, lying in bed",
+   "extras": []
+  },
+  {
+   "shot": "R03-S093",
+   "t": 115.63,
+   "expr": "brows raised, frown, worried",
+   "who": "spiky blond hair, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S021",
+   "t": 24.8,
+   "expr": "brows raised, open mouth, worried",
+   "who": "boy, brown hair, blue coat with gold trim",
+   "extras": []
+  },
+  {
+   "shot": "R07-S001",
+   "t": 0.57,
+   "expr": "brows raised in the middle, mouth turned down, looks worried or sad",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R07-S073",
+   "t": 86.67,
+   "expr": "brows raised, eyes wide, mouth open, worried or shocked",
+   "who": "blond boy, striped shirt, at table",
+   "extras": []
+  },
+  {
+   "shot": "R08-S036",
+   "t": 49.03,
+   "expr": "brows raised, mouth small, worried or shy",
+   "who": "ginger-haired boy, green hoodie",
+   "extras": []
+  },
+  {
+   "shot": "R09-S067",
+   "t": 70.17,
+   "expr": "brows raised and tilted, mouth wavy, nervous",
+   "who": "orange hair, white shirt",
+   "extras": [
+    "sweat-drop"
+   ]
+  },
+  {
+   "shot": "R09-S136",
+   "t": 142.7,
+   "expr": "wide eyes, mouth open in a wavy frown, shocked",
+   "who": "curly dark hair, cream shirt, gold belt",
+   "extras": []
+  }
+ ],
+ "happy": [
+  {
+   "shot": "R01-S008",
+   "t": 10.0,
+   "expr": "eyes closed in a content arc, small smile under beard",
+   "who": "old man, white hair, grey beard, cream sweater, brown vest",
+   "extras": [
+    "glasses",
+    "beard"
+   ]
+  },
+  {
+   "shot": "R01-S104",
+   "t": 128.73,
+   "expr": "closed happy arc eyes, small smile",
+   "who": "blue kid, curly blue hair, right",
+   "extras": []
+  },
+  {
+   "shot": "R02-S042",
+   "t": 44.47,
+   "expr": "closed happy eyes, wide smile",
+   "who": "red-haired kid, red and black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R02-S043",
+   "t": 45.3,
+   "expr": "closed happy eyes, wide smile",
+   "who": "red-haired kid, red and black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R03-S122",
+   "t": 155.47,
+   "expr": "eyes arched shut, open smile, happy",
+   "who": "spiky blond hair, cream top with green collar",
+   "extras": []
+  },
+  {
+   "shot": "R04-S014",
+   "t": 19.2,
+   "expr": "closed-eye arcs and open smile, happy",
+   "who": "white wide-brim hat, orange shirt, sunglasses",
+   "extras": [
+    "sunglasses"
+   ]
+  },
+  {
+   "shot": "R05-S015",
+   "t": 20.03,
+   "expr": "closed happy eyes, open smile",
+   "who": "boy, black beanie, tan plaid jacket",
+   "extras": []
+  },
+  {
+   "shot": "R05-S104",
+   "t": 137.53,
+   "expr": "closed happy eyes, open smile",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S076",
+   "t": 95.9,
+   "expr": "closed eyes, small smile",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R07-S011",
+   "t": 11.13,
+   "expr": "eyes closed in happy arcs, wide open smiling mouth",
+   "who": "pale blocky character, red bowtie, gold collar",
+   "extras": []
+  }
+ ],
+ "determined": [
+  {
+   "shot": "R03-S100",
+   "t": 128.3,
+   "expr": "blue eyes, brows heavy, mouth down, stern",
+   "who": "grey-green stone giant head, close",
+   "extras": [
+    "beard"
+   ]
+  },
+  {
+   "shot": "R07-S063",
+   "t": 73.73,
+   "expr": "eyes narrowed, mouth flat, suspicious",
+   "who": "orange-haired man, white shirt, brown vest",
+   "extras": []
+  },
+  {
+   "shot": "R08-S067",
+   "t": 88.8,
+   "expr": "eyes narrowed, small firm mouth, determined",
+   "who": "blond boy, striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R08-S072",
+   "t": 95.83,
+   "expr": "eyes narrowed, small flat mouth, stern",
+   "who": "man, top hat, tan coat with red sash",
+   "extras": []
+  },
+  {
+   "shot": "R09-S065",
+   "t": 67.87,
+   "expr": "eyes narrowed, flat mouth, stern",
+   "who": "pale blue-grey hair, fringe over forehead",
+   "extras": []
+  },
+  {
+   "shot": "R09-S070",
+   "t": 73.07,
+   "expr": "eyes narrowed, mouth flat, stern",
+   "who": "orange hair, white shirt",
+   "extras": []
+  },
+  {
+   "shot": "R11-S050",
+   "t": 66.23,
+   "expr": "brows furrowed, eyes narrowed, flat firm mouth",
+   "who": "boy, messy brown hair, tan blazer, red tie",
+   "extras": []
+  },
+  {
+   "shot": "R12-S101",
+   "t": 126.47,
+   "expr": "small eyes, brows angled, flat mouth",
+   "who": "blond boy, yellow-black striped shirt, black trousers",
+   "extras": []
+  },
+  {
+   "shot": "R16-S033",
+   "t": 35.67,
+   "expr": "brows low, eyes narrowed, small flat mouth, determined",
+   "who": "blond hair, cream outfit, gold halo",
+   "extras": []
+  },
+  {
+   "shot": "R16-S043",
+   "t": 45.57,
+   "expr": "dot eyes, brows low, flat mouth, unimpressed",
+   "who": "orange hair, red devil horns, white sweater",
+   "extras": []
+  }
+ ],
+ "o": [
+  {
+   "shot": "R01-S012",
+   "t": 13.4,
+   "expr": "eyes wide, round open mouth, startled",
+   "who": "blond spiky-haired kid, orange shirt",
+   "extras": []
+  },
+  {
+   "shot": "R01-S026",
+   "t": 30.03,
+   "expr": "dot eyes, small round red open mouth, surprised",
+   "who": "teal kid, teal curly hair",
+   "extras": []
+  },
+  {
+   "shot": "R03-S004",
+   "t": 3.7,
+   "expr": "wide eyes, mouth open in a small round O, surprised",
+   "who": "tan hair, beige patterned robe",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R07-S061",
+   "t": 70.6,
+   "expr": "eyes wide, brows raised, mouth open small, startled",
+   "who": "ginger-haired girl, light blue sweater",
+   "extras": []
+  },
+  {
+   "shot": "R07-S065",
+   "t": 75.73,
+   "expr": "brows raised, eyes wide, mouth open in a small O, worried",
+   "who": "blond boy, striped shirt, at table",
+   "extras": []
+  },
+  {
+   "shot": "R08-S030",
+   "t": 40.73,
+   "expr": "eyes wide open, small O mouth, surprised",
+   "who": "blond boy, striped shirt, on platform",
+   "extras": []
+  },
+  {
+   "shot": "R09-S060",
+   "t": 62.9,
+   "expr": "wide eyes, small open mouth, looking aside",
+   "who": "orange hair, white shirt",
+   "extras": []
+  },
+  {
+   "shot": "R09-S097",
+   "t": 100.47,
+   "expr": "dot eyes, small red open mouth, surprised",
+   "who": "curly dark hair, cream shirt, gold belt",
+   "extras": []
+  },
+  {
+   "shot": "R10-S076",
+   "t": 90.23,
+   "expr": "wide eyes, mouth open in an O, surprised",
+   "who": "yellow-faced figure, blue sweater, centre",
+   "extras": []
+  },
+  {
+   "shot": "R12-S086",
+   "t": 111.03,
+   "expr": "eyes wide, mouth open in an O, brows raised",
+   "who": "woman, orange-red hair, black green-trimmed top",
+   "extras": []
+  }
+ ],
+ "angry": [
+  {
+   "shot": "R01-S044",
+   "t": 51.0,
+   "expr": "brows angled down, mouth downturned, annoyed",
+   "who": "orange kid, spiky orange hair, right",
+   "extras": []
+  },
+  {
+   "shot": "R01-S089",
+   "t": 108.8,
+   "expr": "brows slanted, teeth showing in a grimace, eyes narrowed",
+   "who": "old man, white hair, grey beard, brown vest",
+   "extras": [
+    "glasses",
+    "beard"
+   ]
+  },
+  {
+   "shot": "R03-S015",
+   "t": 18.27,
+   "expr": "heavy brows pulled down, mouth turned down, grumpy stare",
+   "who": "stone giant statue head",
+   "extras": []
+  },
+  {
+   "shot": "R03-S038",
+   "t": 46.97,
+   "expr": "black slanted eyes, brows set down, angry look",
+   "who": "spiky yellow hair, large egg-shaped face (close-up)",
+   "extras": []
+  },
+  {
+   "shot": "R09-S008",
+   "t": 9.67,
+   "expr": "brows pressed down, mouth flat and turned down",
+   "who": "long red wavy hair, cream blouse",
+   "extras": []
+  },
+  {
+   "shot": "R09-S011",
+   "t": 13.1,
+   "expr": "brows low, mouth turned down, angry scowl",
+   "who": "brown hair, orange shirt",
+   "extras": []
+  },
+  {
+   "shot": "R12-S089",
+   "t": 113.87,
+   "expr": "brows angled down, frown",
+   "who": "blond boy, yellow-black striped shirt, black trousers",
+   "extras": []
+  },
+  {
+   "shot": "R16-S107",
+   "t": 121.27,
+   "expr": "brows slanted, eyes narrowed, mouth flat, angry",
+   "who": "orange hair, red devil horns, cream sweater",
+   "extras": []
+  },
+  {
+   "shot": "R16-S122",
+   "t": 138.17,
+   "expr": "brows angled down, eyes narrowed, flat mouth, scowl",
+   "who": "orange hair, red devil horns, white sweater",
+   "extras": []
+  },
+  {
+   "shot": "R18-S080",
+   "t": 98.1,
+   "expr": "brows drawn down hard, glaring, mouth flat, angry",
+   "who": "man, black hair, thin moustache, red and white armour with emblem",
+   "extras": [
+    "moustache"
+   ]
+  }
+ ],
+ "shock": [
+  {
+   "shot": "R03-S057",
+   "t": 70.0,
+   "expr": "eyes wide, mouth wide open, yelling or shocked",
+   "who": "dark hair, white shirt, brown suspenders",
+   "extras": []
+  },
+  {
+   "shot": "R03-S096",
+   "t": 121.67,
+   "expr": "eyes wide, mouth wide open in a scream",
+   "who": "white hair, purple robe, dark trousers",
+   "extras": []
+  },
+  {
+   "shot": "R04-S083",
+   "t": 114.27,
+   "expr": "red glowing eyes, mouth open in an O, shocked",
+   "who": "pale monster, front centre, red eyes",
+   "extras": [
+    "glowing red eyes"
+   ]
+  },
+  {
+   "shot": "R06-S033",
+   "t": 40.9,
+   "expr": "wide eyes, mouth open, shocked",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S082",
+   "t": 104.23,
+   "expr": "wide eyes, open mouth, shocked",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R07-S066",
+   "t": 77.47,
+   "expr": "eyes behind glasses wide, mouth open downturned, shocked or sad",
+   "who": "older man, glasses, brown cardigan, white shirt",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R07-S121",
+   "t": 143.83,
+   "expr": "eyes wide, mouth wide open, shouting or shocked",
+   "who": "brown-hair girl, cream shirt, brown pants",
+   "extras": []
+  },
+  {
+   "shot": "R08-S059",
+   "t": 79.53,
+   "expr": "eyes wide, mouth open in O, shocked",
+   "who": "blond boy, striped shirt, red sleeves",
+   "extras": []
+  },
+  {
+   "shot": "R09-S062",
+   "t": 64.53,
+   "expr": "wide eyes, mouth wide open in an O, shocked",
+   "who": "spiky blond hair, white shirt",
+   "extras": []
+  },
+  {
+   "shot": "R09-S094",
+   "t": 98.07,
+   "expr": "eyes wide, mouth wide open, alarmed",
+   "who": "orange hair, white sweater, lying down",
+   "extras": []
+  }
+ ],
+ "cry": [
+  {
+   "shot": "R01-S047",
+   "t": 54.2,
+   "expr": "crying, mouth wide open, eyes squeezed, tears falling",
+   "who": "orange kid, spiky orange hair",
+   "extras": [
+    "tears-stream"
+   ]
+  },
+  {
+   "shot": "R02-S008",
+   "t": 7.77,
+   "expr": "eyes drooping and wet, mouth downturned, weeping",
+   "who": "giant grey statue, bald head",
+   "extras": [
+    "tear"
+   ]
+  },
+  {
+   "shot": "R02-S012",
+   "t": 11.63,
+   "expr": "eyes squeezed shut, lips downturned, weeping",
+   "who": "giant grey statue, bald head",
+   "extras": [
+    "tears-stream"
+   ]
+  },
+  {
+   "shot": "R03-S064",
+   "t": 78.43,
+   "expr": "eyes shut, tears running, mouth turned down, crying",
+   "who": "long orange hair, brown dress, white apron",
+   "extras": [
+    "tears-stream"
+   ]
+  },
+  {
+   "shot": "R03-S066",
+   "t": 80.63,
+   "expr": "eyes shut, tears streaming, mouth turned down, crying",
+   "who": "long orange hair, brown dress, white apron",
+   "extras": [
+    "tears-stream"
+   ]
+  },
+  {
+   "shot": "R04-S089",
+   "t": 123.3,
+   "expr": "eyes shut, tears streaming, mouth open, crying",
+   "who": "long blond hair, light blue cardigan with buttons",
+   "extras": [
+    "tears-stream"
+   ]
+  },
+  {
+   "shot": "R04-S090",
+   "t": 124.8,
+   "expr": "eyes shut, tears streaming, mouth wide open, shouting",
+   "who": "long blond hair, light blue cardigan with buttons",
+   "extras": [
+    "tears-stream"
+   ]
+  },
+  {
+   "shot": "R05-S056",
+   "t": 71.03,
+   "expr": "big round eyes, frown, tears streaming",
+   "who": "boy, black hair, yellow collar, navy coat",
+   "extras": [
+    "tear"
+   ]
+  },
+  {
+   "shot": "R06-S112",
+   "t": 141.33,
+   "expr": "tears, open mouth, crying",
+   "who": "girl, orange hair, purple coat, white shirt",
+   "extras": [
+    "tear"
+   ]
+  },
+  {
+   "shot": "R06-S120",
+   "t": 151.53,
+   "expr": "tears, frown",
+   "who": "man, white hair, black leather bag",
+   "extras": [
+    "tear"
+   ]
+  }
+ ],
+ "yell": [
+  {
+   "shot": "R05-S084",
+   "t": 109.83,
+   "expr": "eyes wide, mouth wide open, screaming",
+   "who": "man, brown hair, red coat, white shirt",
+   "extras": []
+  },
+  {
+   "shot": "R05-S097",
+   "t": 127.97,
+   "expr": "brows angled, mouth open shouting",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R06-S067",
+   "t": 83.43,
+   "expr": "brows down, mouth wide open, yelling",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R07-S069",
+   "t": 81.63,
+   "expr": "eyes squinted, brows down, mouth open wide, yelling or grimacing",
+   "who": "red-haired man, red plaid shirt",
+   "extras": []
+  },
+  {
+   "shot": "R07-S077",
+   "t": 91.3,
+   "expr": "brows raised, eyes wide, mouth wide open yelling",
+   "who": "blond boy, striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R11-S083",
+   "t": 108.43,
+   "expr": "fanged open mouth, fierce",
+   "who": "monster figure, navy vest, flaming face, fanged mouth",
+   "extras": []
+  },
+  {
+   "shot": "R11-S091",
+   "t": 114.4,
+   "expr": "fanged open mouth, fierce",
+   "who": "monster figure, yellow head, fanged mouth",
+   "extras": []
+  },
+  {
+   "shot": "R12-S033",
+   "t": 44.73,
+   "expr": "wide fanged open mouth, fierce",
+   "who": "red monster, fanged open mouth, orange plate eyes",
+   "extras": []
+  },
+  {
+   "shot": "R12-S034",
+   "t": 45.83,
+   "expr": "wide fanged open mouth, fierce",
+   "who": "red monster, orange hex plates, wide fanged mouth",
+   "extras": []
+  },
+  {
+   "shot": "R13-S074",
+   "t": 102.3,
+   "expr": "angled brows, wide open mouth, yelling",
+   "who": "blond boy, striped shirt, face to camera",
+   "extras": []
+  }
+ ],
+ "smug": [
+  {
+   "shot": "R01-S005",
+   "t": 6.07,
+   "expr": "eyes narrowed sideways, one brow angled, mouth hidden",
+   "who": "old man, white hair, grey beard, brown vest",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R01-S097",
+   "t": 119.5,
+   "expr": "eyes narrowed sideways, smug look under the glasses",
+   "who": "old man, white hair, grey beard, brown vest",
+   "extras": [
+    "glasses",
+    "beard"
+   ]
+  },
+  {
+   "shot": "R06-S077",
+   "t": 96.93,
+   "expr": "half-closed eyes, smug flat smile",
+   "who": "blond boy, yellow-black striped shirt",
+   "extras": []
+  },
+  {
+   "shot": "R08-S108",
+   "t": 139.47,
+   "expr": "small dark eyes, wide smirk, smug",
+   "who": "man, black top hat, green hoodie",
+   "extras": []
+  },
+  {
+   "shot": "R09-S057",
+   "t": 60.43,
+   "expr": "half-lidded eyes, flat mouth, unimpressed",
+   "who": "orange hair, cream top",
+   "extras": []
+  },
+  {
+   "shot": "R10-S065",
+   "t": 81.13,
+   "expr": "half-lidded eyes, flat mouth, unimpressed",
+   "who": "grey hair, brown coat, cream shirt",
+   "extras": []
+  },
+  {
+   "shot": "R11-S010",
+   "t": 15.53,
+   "expr": "half-lidded eyes glancing sideways, one-sided smirk",
+   "who": "man, black bowl-cut hair, pale face, dark red jacket, white collar",
+   "extras": []
+  },
+  {
+   "shot": "R11-S081",
+   "t": 106.03,
+   "expr": "narrowed eyes, sly smirk with teeth showing",
+   "who": "boy, messy brown hair, tan blazer, red tie",
+   "extras": []
+  },
+  {
+   "shot": "R16-S124",
+   "t": 140.67,
+   "expr": "one eye winking, flat smirk",
+   "who": "blond hair, cream outfit, gold halo (right)",
+   "extras": []
+  },
+  {
+   "shot": "R16-S128",
+   "t": 146.37,
+   "expr": "one eye closed in a wink, lopsided mouth, smug",
+   "who": "orange hair, red devil horns, white sweater",
+   "extras": []
+  }
+ ],
+ "pain": [
+  {
+   "shot": "R01-S087",
+   "t": 106.3,
+   "expr": "eyes squeezed, teeth clenched, strained grimace",
+   "who": "orange kid, spiky orange hair",
+   "extras": []
+  },
+  {
+   "shot": "R15-S074",
+   "t": 88.03,
+   "expr": "squeezed eyes shut in > < shape, grimacing",
+   "who": "black spiky hair, gold crown, blue hoodie",
+   "extras": []
+  },
+  {
+   "shot": "R16-S081",
+   "t": 88.27,
+   "expr": "brows scrunched, teeth clenched in a grimace",
+   "who": "orange hair, red devil horns, cream sweater",
+   "extras": []
+  },
+  {
+   "shot": "R16-S098",
+   "t": 109.0,
+   "expr": "eyes squeezed shut, teeth gritted, pained",
+   "who": "orange hair, red devil horns, cream sweater",
+   "extras": []
+  },
+  {
+   "shot": "R18-S092",
+   "t": 114.5,
+   "expr": "eyes half-shut, grimacing, blood on face and mouth",
+   "who": "man, black spiky hair, dark top, blue-glowing eyes",
+   "extras": [
+    "scar"
+   ]
+  },
+  {
+   "shot": "R18-S130",
+   "t": 165.73,
+   "expr": "eyes glowing blue, mouth open in a grimace with blood, pained",
+   "who": "man, black spiky hair, dark top, blue-glowing eyes",
+   "extras": [
+    "scar"
+   ]
+  },
+  {
+   "shot": "R01-S039",
+   "t": 44.5,
+   "expr": "eyes squeezed shut, teeth-clenched grimace, brows down",
+   "who": "orange kid, spiky orange hair",
+   "extras": []
+  },
+  {
+   "shot": "R09-S146",
+   "t": 153.0,
+   "expr": "eyes squeezed shut, teeth clenched in a grimace",
+   "who": "orange hair, white sweater",
+   "extras": []
+  },
+  {
+   "shot": "R10-S087",
+   "t": 104.73,
+   "expr": "eyes squeezed shut in a grimace, teeth showing",
+   "who": "long blond-brown hair, dark knit top, red-framed glasses",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R11-S022",
+   "t": 32.53,
+   "expr": "tense grimace, eyes squinting, teeth gritted",
+   "who": "boy, dark hair, white hoodie, green plaid shorts",
+   "extras": []
+  }
+ ],
+ "talk": [
+  {
+   "shot": "R16-S102",
+   "t": 113.23,
+   "expr": "eyes behind glasses, mouth open wide in beard, talking",
+   "who": "white beard, red Santa hat, red glasses, red coat",
+   "extras": [
+    "glasses",
+    "beard"
+   ]
+  },
+  {
+   "shot": "R01-S027",
+   "t": 31.33,
+   "expr": "dot eyes, open mouth, talking or shouting",
+   "who": "teal kid, teal hair",
+   "extras": []
+  },
+  {
+   "shot": "R05-S018",
+   "t": 24.27,
+   "expr": "eyes looking sideways, small mouth, maybe unsure",
+   "who": "girl, long dark hair, mint top",
+   "extras": []
+  },
+  {
+   "shot": "R06-S105",
+   "t": 133.3,
+   "expr": "eyes open, mouth open, talking",
+   "who": "boy, red-blue beanie, yellow coat",
+   "extras": []
+  },
+  {
+   "shot": "R09-S102",
+   "t": 105.37,
+   "expr": "eyes dot, small mouth, slight talk",
+   "who": "orange-red hair, cream sweater",
+   "extras": []
+  },
+  {
+   "shot": "R14-S069",
+   "t": 84.5,
+   "expr": "dot eyes, small open mouth, moustache",
+   "who": "man in black top hat, black coat with gold trim",
+   "extras": [
+    "moustache"
+   ]
+  },
+  {
+   "shot": "R16-S063",
+   "t": 66.4,
+   "expr": "dot eyes, small open mouth, talking",
+   "who": "orange hair, red devil horns, cream sweater",
+   "extras": []
+  },
+  {
+   "shot": "R22-S102",
+   "t": 87.97,
+   "expr": "mouth open, talking",
+   "who": "blue-haired boy, black and blue striped shirt",
+   "extras": []
+  }
+ ],
+ "sneeze": [
+  {
+   "shot": "R01-S084",
+   "t": 101.6,
+   "expr": "eyes squeezed shut, small mouth open wide",
+   "who": "orange kid, spiky orange hair",
+   "extras": []
+  },
+  {
+   "shot": "R15-S017",
+   "t": 18.4,
+   "expr": "eyes squeezed shut, nose scrunched, mouth open in a sneeze",
+   "who": "black hair, red bow, pink top",
+   "extras": []
+  }
+ ],
+ "NEW unreadable": [
+  {
+   "shot": "R23-S040",
+   "t": 66.4,
+   "expr": "brows angled, eyes open, mouth hidden or flat",
+   "who": "woman, blonde-brown long hair, grey striped top",
+   "extras": []
+  },
+  {
+   "shot": "R01-S055",
+   "t": 64.0,
+   "expr": "face mostly behind camera, eyes hidden",
+   "who": "old man, long white hair, red glasses",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R01-S078",
+   "t": 93.43,
+   "expr": "one large glowing red eye, other eye hidden, brows angled",
+   "who": "orange kid, spiky orange hair",
+   "extras": []
+  },
+  {
+   "shot": "R02-S016",
+   "t": 16.0,
+   "expr": "calm eyes behind glasses, mouth not clear",
+   "who": "man, white head, blue plaid shirt, glasses",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R02-S097",
+   "t": 103.13,
+   "expr": "head turned, eyes downcast, mouth hidden",
+   "who": "long-haired girl, brown hair, green shirt",
+   "extras": []
+  },
+  {
+   "shot": "R03-S103",
+   "t": 132.53,
+   "expr": "small face turned, eyes down or closed, mouth unclear",
+   "who": "dark hair, teal coat",
+   "extras": []
+  },
+  {
+   "shot": "R04-S010",
+   "t": 13.67,
+   "expr": "face mostly hidden behind sunglasses, mouth small",
+   "who": "baby in pram, wearing round sunglasses",
+   "extras": [
+    "sunglasses"
+   ]
+  },
+  {
+   "shot": "R04-S086",
+   "t": 119.7,
+   "expr": "face partly turned, mouth hard to read",
+   "who": "brown hair, brown plaid vest",
+   "extras": [
+    "tear"
+   ]
+  },
+  {
+   "shot": "R06-S017",
+   "t": 19.33,
+   "expr": "face turned away, brows tilted",
+   "who": "man, black top hat, black coat",
+   "extras": []
+  },
+  {
+   "shot": "R07-S004",
+   "t": 4.13,
+   "expr": "head tilted down, eyes looking down, mouth hidden",
+   "who": "blond boy, striped shirt",
+   "extras": []
+  }
+ ],
+ "NEW other": [
+  {
+   "shot": "R07-S021",
+   "t": 23.63,
+   "expr": "face small, looking forward, mouth small",
+   "who": "ginger-haired character, orange shirt, centre",
+   "extras": []
+  },
+  {
+   "shot": "R07-S081",
+   "t": 96.3,
+   "expr": "eyes looking aside, small open mouth, nervous",
+   "who": "ginger-haired girl, brown coat",
+   "extras": []
+  },
+  {
+   "shot": "R08-S026",
+   "t": 35.47,
+   "expr": "face small, eyes down, mouth open",
+   "who": "ginger-haired boy, blue jacket",
+   "extras": []
+  },
+  {
+   "shot": "R21-S080",
+   "t": 100.57,
+   "expr": "downturned eyes, unhappy, red dot nose",
+   "who": "pink-blond haired figure, white top",
+   "extras": [
+    "makeup"
+   ]
+  },
+  {
+   "shot": "R24-S052",
+   "t": 57.53,
+   "expr": "tiny, looking up at the child, mouth small",
+   "who": "girl, brown hair, pink top, in doorway",
+   "extras": []
+  },
+  {
+   "shot": "R24-S111",
+   "t": 136.7,
+   "expr": "tiny, face forward",
+   "who": "girl, brown hair, white top, held on the rope",
+   "extras": []
+  }
+ ],
+ "NEW neutral": [
+  {
+   "shot": "R12-S011",
+   "t": 15.97,
+   "expr": "blank dot eyes, small flat mouth",
+   "who": "hooded figure, blue hood, pale face, tan tunic",
+   "extras": []
+  },
+  {
+   "shot": "R05-S039",
+   "t": 50.3,
+   "expr": "dot eyes, neutral small mouth",
+   "who": "man, white head, brown apron",
+   "extras": [
+    "moustache"
+   ]
+  },
+  {
+   "shot": "R05-S041",
+   "t": 52.73,
+   "expr": "neutral, small mouth, eyes forward",
+   "who": "man, black top hat, navy suit",
+   "extras": [
+    "moustache"
+   ]
+  },
+  {
+   "shot": "R06-S105",
+   "t": 133.3,
+   "expr": "flat mouth, dot eyes, neutral",
+   "who": "man, white chef hat, yellow coat",
+   "extras": []
+  },
+  {
+   "shot": "R07-S006",
+   "t": 6.2,
+   "expr": "face mostly under hat brim, flat neutral, small dark eyes",
+   "who": "man, black wide-brim hat, blue denim jacket",
+   "extras": []
+  },
+  {
+   "shot": "R07-S044",
+   "t": 50.13,
+   "expr": "blank pale head, no visible features",
+   "who": "tall pale creature",
+   "extras": []
+  },
+  {
+   "shot": "R08-S012",
+   "t": 16.63,
+   "expr": "small face, eyes and mouth small, neutral",
+   "who": "man, black top hat, cream shirt",
+   "extras": []
+  },
+  {
+   "shot": "R08-S087",
+   "t": 114.2,
+   "expr": "small eyes, mouth flat, neutral",
+   "who": "man, top hat, tan coat with red sash",
+   "extras": []
+  },
+  {
+   "shot": "R09-S028",
+   "t": 29.67,
+   "expr": "eyes open, mouth closed, neutral",
+   "who": "bearded man, dark hair, white robe with gold belt",
+   "extras": [
+    "beard"
+   ]
+  },
+  {
+   "shot": "R09-S096",
+   "t": 99.5,
+   "expr": "eyes dot, mouth flat, neutral",
+   "who": "curly dark hair, cream shirt, seated left",
+   "extras": []
+  }
+ ],
+ "NEW asleep": [
+  {
+   "shot": "R01-S007",
+   "t": 8.93,
+   "expr": "one eye squeezed shut in a wink, other eye open",
+   "who": "old man, white hair, brown vest",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R10-S048",
+   "t": 61.13,
+   "expr": "eyes shut, mouth closed, calm",
+   "who": "orange-red hair, cream sweater, holding red book",
+   "extras": []
+  },
+  {
+   "shot": "R23-S031",
+   "t": 53.7,
+   "expr": "heavy half-closed eyes, flat line mouth, sleepy",
+   "who": "girl, long black hair, dark top, lying down",
+   "extras": []
+  },
+  {
+   "shot": "R23-S061",
+   "t": 92.63,
+   "expr": "eyes shut in downward arcs, small open oval mouth",
+   "who": "woman, long blue-tinted hair, blue skin tone",
+   "extras": []
+  },
+  {
+   "shot": "R02-S049",
+   "t": 51.83,
+   "expr": "eyes closed, asleep, small mouth",
+   "who": "red-haired kid, lying in bed",
+   "extras": []
+  },
+  {
+   "shot": "R02-S070",
+   "t": 73.47,
+   "expr": "eyes closed, asleep, small mouth",
+   "who": "kid, brown hair, lying in blue bed",
+   "extras": []
+  },
+  {
+   "shot": "R04-S011",
+   "t": 15.17,
+   "expr": "eyes closed, mouth small, asleep",
+   "who": "brown hair, lying in bed under striped blanket",
+   "extras": []
+  },
+  {
+   "shot": "R05-S057",
+   "t": 71.73,
+   "expr": "eyes closed, lying in bed, asleep",
+   "who": "blond boy, in bed",
+   "extras": []
+  },
+  {
+   "shot": "R05-S058",
+   "t": 72.8,
+   "expr": "eyes closed, lying in bed",
+   "who": "blond boy, in bed",
+   "extras": []
+  },
+  {
+   "shot": "R06-S037",
+   "t": 47.4,
+   "expr": "eyes closed, asleep",
+   "who": "blond boy, in bed",
+   "extras": []
+  }
+ ],
+ "NEW unimpressed": [
+  {
+   "shot": "R03-S123",
+   "t": 156.97,
+   "expr": "heavy half-closed lids, flat mouth, weary",
+   "who": "stone face, heavy lids, close-up, blond hair on top",
+   "extras": []
+  },
+  {
+   "shot": "R23-S005",
+   "t": 8.8,
+   "expr": "half-lidded flat eyes, flat line mouth, bored",
+   "who": "girl, long black hair, black hoodie",
+   "extras": []
+  },
+  {
+   "shot": "R23-S020",
+   "t": 35.5,
+   "expr": "eyes half-lidded, flat straight mouth, bored",
+   "who": "woman, dark wavy hair, grey top",
+   "extras": []
+  },
+  {
+   "shot": "R03-S048",
+   "t": 58.0,
+   "expr": "small eyes behind glasses, mouth small, calm or tired",
+   "who": "brown hair, orange top, glasses, sitting up in bed",
+   "extras": [
+    "glasses"
+   ]
+  },
+  {
+   "shot": "R08-S119",
+   "t": 154.23,
+   "expr": "face partly under hat, eyes narrowed, mouth flat",
+   "who": "man, tan coat, black top hat",
+   "extras": []
+  },
+  {
+   "shot": "R09-S111",
+   "t": 115.17,
+   "expr": "eyes narrowed, lips pressed",
+   "who": "long brown hair, cream robe, right",
+   "extras": []
+  },
+  {
+   "shot": "R09-S116",
+   "t": 120.97,
+   "expr": "brows low, eyes half-lidded, mouth flat",
+   "who": "bearded man, dark hair, teal-gem tiara, on throne",
+   "extras": [
+    "beard"
+   ]
+  },
+  {
+   "shot": "R10-S053",
+   "t": 68.13,
+   "expr": "eyes narrowed, small mouth, mildly concerned",
+   "who": "grey-haired old man, white shirt, left",
+   "extras": []
+  },
+  {
+   "shot": "R10-S102",
+   "t": 125.27,
+   "expr": "eyes half-closed, mouth flat",
+   "who": "brown hair, plaid top, right",
+   "extras": []
+  },
+  {
+   "shot": "R11-S082",
+   "t": 107.1,
+   "expr": "brows raised, flat mouth, unimpressed look",
+   "who": "boy, messy brown hair, tan blazer, red tie",
+   "extras": []
+  }
+ ],
+ "NEW creature": [
+  {
+   "shot": "R12-S024",
+   "t": 33.67,
+   "expr": "several big yellow eyes, open beak",
+   "who": "white owl, multiple yellow eyes",
+   "extras": []
+  },
+  {
+   "shot": "R12-S025",
+   "t": 34.93,
+   "expr": "several big yellow eyes, open beak",
+   "who": "white owl with many yellow eyes (on bed)",
+   "extras": []
+  },
+  {
+   "shot": "R04-S042",
+   "t": 55.63,
+   "expr": "two glowing blue eyes, no other features",
+   "who": "shadowy box-shaped figure with blue glowing eyes",
+   "extras": [
+    "glowing eyes"
+   ]
+  },
+  {
+   "shot": "R04-S045",
+   "t": 61.2,
+   "expr": "two glowing blue eyes, no other features",
+   "who": "shadowy box-shaped figure with blue glowing eyes, centre",
+   "extras": [
+    "glowing eyes"
+   ]
+  },
+  {
+   "shot": "R14-S020",
+   "t": 24.63,
+   "expr": "dot eyes, small mouth, cat face",
+   "who": "white cat-like head, navy polka-dot shirt, suspenders",
+   "extras": []
+  },
+  {
+   "shot": "R21-S008",
+   "t": 7.63,
+   "expr": "wide eyes, teeth clenched in a grimace, shivering",
+   "who": "white figure, pale blue",
+   "extras": []
+  },
+  {
+   "shot": "R21-S013",
+   "t": 13.77,
+   "expr": "small eyes, teeth clenched in a grimace",
+   "who": "yellow-haired figure, plaid jacket",
+   "extras": []
+  }
+ ],
+ "NEW side-eye": [
+  {
+   "shot": "R10-S049",
+   "t": 62.93,
+   "expr": "dot eyes looking sideways, small mouth, intent",
+   "who": "orange-red hair, cream sweater",
+   "extras": []
+  },
+  {
+   "shot": "R25-S048",
+   "t": 91.87,
+   "expr": "dot eyes glancing to the side, brows slightly angled, small flat mouth",
+   "who": "figure, brown hair, pink face, purple top (centre-right, close)",
+   "extras": []
+  },
+  {
+   "shot": "R08-S026",
+   "t": 35.47,
+   "expr": "face small, mouth open, looking sideways",
+   "who": "ginger-haired boy, orange shirt",
+   "extras": []
+  },
+  {
+   "shot": "R08-S035",
+   "t": 48.03,
+   "expr": "small face, looking at blond boy, mouth closed",
+   "who": "ginger-haired boy, green hoodie",
+   "extras": []
+  },
+  {
+   "shot": "R20-S115",
+   "t": 150.57,
+   "expr": "looking sideways, pursed mouth, uncertain",
+   "who": "spiky blond hair, yellow-black striped sweater",
+   "extras": []
+  },
+  {
+   "shot": "R23-S022",
+   "t": 38.17,
+   "expr": "eyes glancing sideways, small flat mouth",
+   "who": "woman, dark wavy hair, grey top",
+   "extras": []
+  },
+  {
+   "shot": "R23-S062",
+   "t": 94.83,
+   "expr": "head turned to the side, looking down, small mouth, neutral",
+   "who": "boy, black hair, red jacket, standing",
+   "extras": []
+  },
+  {
+   "shot": "R24-S033",
+   "t": 33.37,
+   "expr": "neutral, looking at the child",
+   "who": "man, brown hair, white jacket, grey pants",
+   "extras": []
+  },
+  {
+   "shot": "R24-S064",
+   "t": 71.77,
+   "expr": "wide round white eyes with black pupils, looking to the side",
+   "who": "unknown, peeking eyes through a wooden board",
+   "extras": []
+  }
+ ],
+ "NEW mask": [
+  {
+   "shot": "R07-S101",
+   "t": 121.17,
+   "expr": "blank oval face with two dark eyes, no mouth visible",
+   "who": "pale oval creature face, close",
+   "extras": []
+  },
+  {
+   "shot": "R07-S106",
+   "t": 126.63,
+   "expr": "pale oval face, wide dark eyes, thin smile",
+   "who": "pale oval creature face, hanging",
+   "extras": []
+  },
+  {
+   "shot": "R08-S019",
+   "t": 27.23,
+   "expr": "pale mask with dark eyes, mouth flat",
+   "who": "masked figure, dark coat, left",
+   "extras": [
+    "mask"
+   ]
+  },
+  {
+   "shot": "R08-S019",
+   "t": 27.23,
+   "expr": "pale mask with dark eyes",
+   "who": "masked figure, dark coat, right",
+   "extras": [
+    "mask"
+   ]
+  }
+ ],
+ "NEW wide-stare": [
+  {
+   "shot": "R03-S089",
+   "t": 110.87,
+   "expr": "wide staring eyes, flat mouth, stony",
+   "who": "grey-green stone giant head, close-up",
+   "extras": []
+  },
+  {
+   "shot": "R03-S118",
+   "t": 150.37,
+   "expr": "big dark eyes, blank stare, mouth flat",
+   "who": "stone giant head with blond hair, close-up",
+   "extras": []
+  },
+  {
+   "shot": "R11-S079",
+   "t": 103.3,
+   "expr": "large black round eyes, small flat mouth",
+   "who": "yellow-skinned chef, tall white chef hat, white jacket",
+   "extras": []
+  },
+  {
+   "shot": "R11-S095",
+   "t": 120.3,
+   "expr": "large black round eyes, flat small mouth",
+   "who": "yellow-skinned chef, tall white chef hat, white jacket",
+   "extras": []
+  },
+  {
+   "shot": "R24-S097",
+   "t": 116.1,
+   "expr": "wide round eyes with black pupils, looking forward, neutral",
+   "who": "unknown, peeking eyes through a wooden board",
+   "extras": []
+  }
+ ],
+ "NEW puffed": [],
+ "NEW tongue": [
+  {
+   "shot": "R13-S036",
+   "t": 50.53,
+   "expr": "tongue out, dot eyes, mouth wide open",
+   "who": "blond boy, striped shirt, seated at table",
+   "extras": [
+    "tongue out"
+   ]
+  }
+ ]
+}

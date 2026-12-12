@@ -1,0 +1,251 @@
+{
+ "dir": "toy-factory",
+ "name": "Tick and Tune toy factory",
+ "tags": [
+  "factory",
+  "toys",
+  "interior",
+  "horror",
+  "night",
+  "warehouse",
+  "music boxes",
+  "teddy bears",
+  "marionettes"
+ ],
+ "notes": "Door in the +Z wall, open. Conveyor belts with seated teddy bears at x ±6.6, shelves of music boxes on three walls, marionettes hanging over the aisle. Weathered concrete, roof panels, partially lit pendants and worn conveyor machinery. The centre (0,0,0) is empty for the music-box-giant prop.",
+ "lighting": "Blue Night",
+ "models": [
+  {
+   "file": "toy-factory.glb",
+   "bounds": {
+    "min": [
+     -60,
+     -0.5,
+     -50
+    ],
+    "max": [
+     60,
+     8.18,
+     70
+    ]
+   }
+  }
+ ],
+ "marks": {
+  "outside": {
+   "p": [
+    0,
+    0,
+    22
+   ],
+   "note": "on the street facing the door (ry = pi)"
+  },
+  "door": {
+   "p": [
+    0,
+    0.03,
+    12.5
+   ],
+   "note": "just inside the door"
+  },
+  "aisle": {
+   "p": [
+    0,
+    0.03,
+    8
+   ]
+  },
+  "box_front": {
+   "p": [
+    0,
+    0.03,
+    4.4
+   ],
+   "note": "in front of the giant music box"
+  },
+  "box_left": {
+   "p": [
+    -4.2,
+    0.03,
+    1.5
+   ]
+  },
+  "behind_box": {
+   "p": [
+    0.5,
+    0.03,
+    -5.2
+   ],
+   "note": "hidden behind the music box lid"
+  },
+  "corner": {
+   "p": [
+    4.4,
+    0.03,
+    -3.2
+   ],
+   "note": "where Lullaby comes round the box"
+  },
+  "floor": {
+   "p": [
+    -1.5,
+    0.03,
+    6
+   ]
+  }
+ },
+ "cameras": {
+  "Factory from the door": {
+   "p": [
+    0,
+    2.2,
+    13
+   ],
+   "target": [
+    0,
+    2.6,
+    0
+   ],
+   "focal": 16
+  },
+  "Factory front outside": {
+   "p": [
+    0,
+    1.8,
+    27
+   ],
+   "target": [
+    0,
+    4.2,
+    14
+   ],
+   "focal": 20
+  },
+  "Factory conveyor bears": {
+   "p": [
+    -4.6,
+    1.5,
+    9.5
+   ],
+   "target": [
+    -6.6,
+    1.3,
+    2
+   ],
+   "focal": 24
+  },
+  "Factory shelves": {
+   "p": [
+    -3,
+    2.2,
+    5
+   ],
+   "target": [
+    -10.6,
+    3.6,
+    -2
+   ],
+   "focal": 20
+  },
+  "Factory marionettes": {
+   "p": [
+    0,
+    1.4,
+    11.5
+   ],
+   "target": [
+    0,
+    5.2,
+    4
+   ],
+   "focal": 18
+  },
+  "Factory music box high": {
+   "p": [
+    0,
+    6.5,
+    7
+   ],
+   "target": [
+    0,
+    1.4,
+    0
+   ],
+   "focal": 20
+  }
+ },
+ "triangles": 143034,
+ "bytes": 14257896,
+ "lights": [
+  {
+   "name": "Cold door spill",
+   "p": [
+    0,
+    3.1,
+    12.5
+   ],
+   "color": "#97bdf8",
+   "power": 48
+  },
+  {
+   "name": "West conveyor pendant",
+   "p": [
+    -4,
+    5.35,
+    8
+   ],
+   "color": "#ffd3a2",
+   "power": 102
+  },
+  {
+   "name": "East aisle pendant",
+   "p": [
+    4,
+    5.35,
+    0
+   ],
+   "color": "#ffcc9b",
+   "power": 105
+  },
+  {
+   "name": "West rear pendant",
+   "p": [
+    -4,
+    5.35,
+    -8
+   ],
+   "color": "#ffe3b8",
+   "power": 85
+  },
+  {
+   "name": "Rear obscured glow",
+   "p": [
+    0,
+    5.3,
+    -11
+   ],
+   "color": "#e5bd8d",
+   "power": 62
+  },
+  {
+   "name": "Conveyor warning light",
+   "p": [
+    7.9,
+    1.25,
+    -6.3
+   ],
+   "color": "#ff492b",
+   "power": 8
+  },
+  {
+   "name": "Front sign light",
+   "p": [
+    0,
+    5.9,
+    15.7
+   ],
+   "color": "#ffd1a0",
+   "power": 24
+  }
+ ]
+}

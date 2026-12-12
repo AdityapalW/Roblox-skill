@@ -1,0 +1,40 @@
+{
+  "id": "props-test",
+  "title": "Props and graphics test",
+  "script": "In this town, everyone has a number. Mine is seven. Mia has a megaphone. Then I got ten dollars. And she handed it to me.",
+  "timing": {"mode": "draft", "wpm": 200},
+  "look": {"lighting": "Blue Sky Day", "grade": "Reference", "quality": "Balanced"},
+  "sets": {"street": {"dir": "suburban"}},
+  "cast": {
+    "hero": {"character": "hero", "at": [-0.8, 0.02, 10]},
+    "mia": {"character": "mia", "at": [0.9, 0.02, 10]}
+  },
+  "props": {
+    "megaphone": {"id": "megaphone", "h": 0.38, "hold": "mia", "hand": "right"},
+    "balloons": {"id": "birthday-balloons", "at": [2.4, 0.02, 9.2]}
+  },
+  "keys": [
+    {"at": "mia has a", "who": "mia", "pose": "point", "face": "grin"},
+    {"at": "then i got", "who": "hero", "pose": "cheer", "face": "happy"},
+    {"at": "and she handed", "prop": "megaphone", "hold": "hero", "hand": "right"},
+    {"at": "and she handed", "who": "hero", "pose": "point", "face": "grin"},
+    {"at": "and she handed", "who": "mia", "pose": "idle", "face": "happy"}
+  ],
+  "graphics": [
+    {"at": 0.2, "until": "mia has a", "type": "banner", "text": "★ NUMBER TOWN ★"},
+    {"at": "mine is seven", "until": "then i got", "type": "number", "over": "hero", "text": "7", "color": "gold"},
+    {"at": "then i got", "type": "pill", "over": "hero", "text": "+$10", "dur": 1.2},
+    {"at": "and she handed", "until": 9, "type": "title", "text": "DAY 2"}
+  ],
+  "shots": [
+    {"at": 0, "set": "street", "on": "hero", "off": [0.85, -0.7, 0], "dist": 7.5, "yaw": 0.15, "pitch": 0.06, "move": "push"},
+    {"at": "mine is seven", "set": "street", "on": "hero", "off": [0, -0.3, 0], "dist": 3.4, "yaw": 0.1, "move": "push"},
+    {"at": "mia has a", "set": "street", "on": "mia", "off": [0, -0.4, 0], "dist": 3.6, "yaw": -0.2, "move": "push"},
+    {"at": "then i got", "set": "street", "on": "hero", "off": [0, -0.3, 0], "dist": 3.4, "yaw": -0.1, "move": "push", "cut": "flash"},
+    {"at": "and she handed", "set": "street", "on": "hero", "off": [0.85, -0.6, 0], "dist": 6.5, "yaw": 0.2, "move": "push"}
+  ],
+  "sounds": [
+    {"at": "mine is seven", "sfx": "pop", "db": -6},
+    {"at": "then i got", "sfx": "ding", "db": -6}
+  ]
+}

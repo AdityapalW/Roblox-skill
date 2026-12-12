@@ -1,0 +1,162 @@
+{
+ "dir": "suburban-autumn-cottage-bedroom",
+ "name": "Suburban Autumn · Cottage Bedroom",
+ "tags": [
+  "suburban",
+  "autumn",
+  "bedroom",
+  "cottage",
+  "interior"
+ ],
+ "notes": "Alternate Suburban Autumn interior. Sloped cottage ceiling, botanical wallpaper, sash window and patterned quilt. Doorway on the +Z wall.",
+ "lighting": "Blue Sky Day",
+ "models": [
+  {
+   "file": "suburban-autumn-cottage-bedroom.glb",
+   "bounds": {
+    "min": [
+     -2.595,
+     -0.135,
+     -2.81
+    ],
+    "max": [
+     2.595,
+     3.28,
+     2.59
+    ]
+   }
+  }
+ ],
+ "marks": {
+  "doorway": {
+   "p": [
+    -1.35,
+    0,
+    2.49
+   ],
+   "note": "Inside the doorway; keep the exit clear."
+  },
+  "bedside": {
+   "p": [
+    -0.91,
+    0,
+    -0.21
+   ],
+   "note": "Clear floor near the foot of the bed."
+  },
+  "window": {
+   "p": [
+    1.36,
+    0,
+    -1.7
+   ],
+   "note": "Standing in front of the sash window."
+  },
+  "bed_edge": {
+   "p": [
+    0.78,
+    0.7,
+    1.19
+   ],
+   "note": "Mattress edge height for seated pose."
+  },
+  "pillow": {
+   "p": [
+    1.59,
+    0.77,
+    0.41
+   ],
+   "note": "Pillow height for a lying pose."
+  }
+ },
+ "cameras": {
+  "Doorway wide": {
+   "p": [
+    -2.23,
+    1.79,
+    2.22
+   ],
+   "target": [
+    0.31,
+    1.19,
+    -0.54
+   ],
+   "focal": 24
+  },
+  "Window and bed": {
+   "p": [
+    -1.93,
+    1.78,
+    2.22
+   ],
+   "target": [
+    0.46,
+    1.25,
+    -0.9
+   ],
+   "focal": 30
+  },
+  "Open window": {
+   "p": [
+    1.45,
+    1.69,
+    -0.2
+   ],
+   "target": [
+    1.9,
+    1.34,
+    -3.6
+   ],
+   "focal": 27
+  },
+  "Bedside dialogue": {
+   "p": [
+    -0.78,
+    1.61,
+    -1.2
+   ],
+   "target": [
+    1.18,
+    1.04,
+    0.44
+   ],
+   "focal": 36
+  },
+  "Quilt insert": {
+   "p": [
+    -0.85,
+    1.4,
+    1.2
+   ],
+   "target": [
+    0.17,
+    0.7,
+    0.46
+   ],
+   "focal": 42
+  }
+ },
+ "triangles": 23052,
+ "bytes": 2787568,
+ "placement": {
+  "dir": "suburban-autumn",
+  "origin": [
+   19.5,
+   3.31,
+   6.5
+  ],
+  "scale": [
+   1.16,
+   1.05,
+   1.1
+  ],
+  "cameraPrefix": "Cottage Bedroom · ",
+  "markPrefix": "cottage_",
+  "baseModel": {
+   "asset": "suburban-autumn-suburban-model",
+   "file": "SuburbanCottageWindow.gltf",
+   "sha256": "8929e95e4e12d7addb0f759494575326d5467dfca43b18941efc89bc2c38d5dc"
+  }
+ },
+ "sha256": "c33a816f6699a847dceb1188508f19cc185f1cb4cd8a45bb864243c3ec04fac3"
+}

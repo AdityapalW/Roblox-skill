@@ -1,0 +1,88 @@
+// Look test only: both existing engines are imported in place (nothing is copied), so each keeps its own three.js.
+import { defineConfig } from 'vite';
+import { createReadStream, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import { homedir } from 'node:os';
+import { extname, join, normalize } from 'node:path';
+import * as library from './tools/library.mjs';
+
+const STUDIO = join(homedir(), 'Documents/Youtube-Roblox-Skill/studio');
+const KIT_ROOT = join(homedir(), 'Documents/Higgsfield/roblox-shorts');
+const TYPES = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.json': 'application/json', '.glb': 'model/gltf-binary',
+  '.gltf': 'model/gltf+json', '.bin': 'application/octet-stream', '.ttf': 'font/ttf', '.woff2': 'font/woff2', '.blockfilm': 'application/json', '.wav': 'audio/wav', '.mp3': 'audio/mpeg' };
+
+// Asset URLs the engines ask for by absolute path: studio's public/ first, then the kit's /assets and /kit folders.
+const libraries = {
+  name: 'libraries',
+  configureServer(server) {
+    server.middlewares.use((req, res, next) => {
+      const path = normalize(decodeURIComponent((req.url || '').split('?')[0]));
+      if (path.includes('..') || path.startsWith('/@') || path.startsWith('/src/') || path.startsWith('/node_modules/')) return next();
+      const roots = []; if (/^\/(cast|props|environments|textures|fonts|art|episodes)\//.test(path)) roots.push(join(STUDIO, 'public'));
+      if (/^\/assets\/(props|sets|art)\//.test(path)) roots.push('.');   // our own library (assets/): read fresh, never cached
+      if (/^\/(assets|kit|Verison 2)\//.test(path)) roots.push(KIT_ROOT);   // look test only
+      for (const root of roots) {
+        const file = join(root, path);
+        if (existsSync(file) && statSync(file).isFile() && TYPES[extname(file).toLowerCase()]) {
+          res.setHeader('Content-Type', TYPES[extname(file).toLowerCase()]); res.setHeader('Content-Length', statSync(file).size); if (root === '.') res.setHeader('Cache-Control', 'no-store');
+          return createReadStream(file).pipe(res);
+        }
+      }
+      next();
+    });
+  },
+};
+
+const body = req => new Promise((ok, bad) => { const parts = []; req.on('data', c => parts.push(c)); req.on('end', () => ok(Buffer.concat(parts).toString())); req.on('error', bad); });
+// POST /world (sets + cast + look) → that world as a studio project, cached by content. Nobody edits the cache.
+// GET /api/episodes → ids. POST /api/episodes/<id> → writes episodes/<id>/episode.json (the editor's save).
+// GET /api/characters → every saved preset. POST /api/characters/<name> → writes characters/<name>.json.
+const api = {
+  name: 'library-api',
+  configureServer(server) {
+    server.middlewares.use(async (req, res, next) => {
+      const path = (req.url || '').split('?')[0], json = v => { res.setHeader('Content-Type', 'application/json'); res.end(JSON.stringify(v)); };
+      try {
+        if (req.method === 'POST' && path === '/world') {
+          const text = await body(req), spec = JSON.parse(text);
+          // Include local sets and placed rooms in the cache key so changes to their metadata are picked up.
+          const mine = Object.values(spec.sets || (spec.set ? {main:spec.set} : {}))
+            .flatMap(s => s.dir ? [library.ourSet(s.dir), ...library.placedSets(s.dir)].filter(Boolean) : []);
+          const dir = join('.cache/adhoc', createHash('sha1').update(text + JSON.stringify(mine)).digest('hex').slice(0, 16)), out = join(dir, '.cache/world.blockfilm');
+          if (!existsSync(out)) { mkdirSync(dir, { recursive: true }); writeFileSync(join(dir, 'episode.json'), text); execFileSync('python3', ['tools/build_world.py', dir], { stdio: 'pipe' }); }
+          res.setHeader('Content-Type', 'application/json'); return createReadStream(out).pipe(res);
+        }
+        if (req.method === 'GET' && path === '/api/characters')
+          return json(existsSync('characters') ? readdirSync('characters').filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(readFileSync(join('characters', f), 'utf8'))) : []);
+        if (req.method === 'GET' && path === '/api/episodes') return json(readdirSync('episodes').filter(d => existsSync(join('episodes', d, 'episode.json'))).sort());
+        const epi = /^\/api\/episodes\/([a-z0-9-]{1,60})$/.exec(path);
+        if (req.method === 'POST' && epi) { const text = await body(req); JSON.parse(text); mkdirSync(join('episodes', epi[1]), { recursive: true }); writeFileSync(join('episodes', epi[1], 'episode.json'), text.endsWith('\n') ? text : text + '\n'); return json({ saved: epi[1] }); }
+        // both libraries, ours (assets/) marked `ours: true`: see tools/library.mjs
+        if (req.method === 'GET' && path === '/api/props') return json(library.props());   // { id, pack, label, url, height, tags, notes, grip?, ours? }
+        if (req.method === 'GET' && path === '/api/sets') return json(library.sets());     // { dir, name, ours? }
+        const set = /^\/api\/sets\/([a-z0-9-]{1,60})$/.exec(path);
+        if (set) {
+          const own = join('sets', set[1] + '.json');
+          if (req.method === 'POST') {   // { name, p, note } → sets/<dir>.json (our marks; the studio's stay read-only)
+            const m = JSON.parse(await body(req)); if (!/^[a-z0-9_-]{1,40}$/.test(m.name)) throw new Error('mark names: a-z, 0-9, _ and -');
+            const mine = existsSync(own) ? JSON.parse(readFileSync(own, 'utf8')) : {}; mine[m.name] = { p: m.p.map(n => +n.toFixed(3)), ...(m.note ? { note: m.note } : {}) };
+            mkdirSync('sets', { recursive: true }); writeFileSync(own, JSON.stringify(mine, null, 2) + '\n'); return json({ saved: m.name });
+          }
+          const info = library.setInfo(set[1]); if (!info) { res.statusCode = 404; return res.end('no set ' + set[1]); }
+          return json(info);   // { dir, name, lighting, cameras, marks, ours? }
+        }
+        const m = /^\/api\/characters\/([a-z0-9-]{1,40})$/.exec(path);
+        if (req.method === 'POST' && m) { const preset = JSON.parse(await body(req)); mkdirSync('characters', { recursive: true }); writeFileSync(join('characters', m[1] + '.json'), JSON.stringify({ ...preset, name: m[1] }, null, 2) + '\n'); return json({ saved: m[1] }); }
+      } catch (e) { res.statusCode = 500; return res.end(String(e.stderr || e)); }
+      next();
+    });
+  },
+};
+
+export default defineConfig({
+  plugins: [api, libraries],
+  resolve: { alias: { '@studio-three': join(STUDIO, 'node_modules/three/build/three.module.js'), '@studio': join(STUDIO, 'src'), '@studio-jsm': join(STUDIO, 'node_modules/three/examples/jsm'), '@kit': join(KIT_ROOT, 'kit') } },
+  optimizeDeps: { noDiscovery: true, include: [] },   // two three.js versions: never pre-bundle
+  server: { host: '127.0.0.1', port: 5230, strictPort: true, fs: { allow: ['.', STUDIO, KIT_ROOT, join(homedir(), 'lemo-opuscar')] } },
+});

@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Characters</title>
+<style>
+  @font-face{font-family:Poppins;font-weight:700;src:url(/fonts/Poppins-Bold.ttf)}
+  html,body{margin:0;height:100%;background:#15161a;color:#e8e8ec;font:13px system-ui;overflow:hidden}
+  body{display:flex;flex-direction:column}
+  header{display:flex;align-items:baseline;gap:12px;padding:10px 16px} header b{font-size:14px} header span{color:#9a9ba6} header a{margin-left:auto;color:#9a9ba6}
+  main{flex:1;min-height:0;display:flex;gap:12px;padding:0 12px 12px}
+  #list,#panel{width:150px;overflow:auto;flex:none} #panel{width:210px}
+  #view{flex:1;min-width:0;display:flex;justify-content:center;align-items:center}
+  #view canvas{max-height:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}
+  h3{margin:12px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#9a9ba6;font-weight:600} h3:first-child{margin-top:0}
+  button{font:inherit;padding:4px 8px;margin:0 4px 4px 0;border-radius:5px;border:1px solid #3a3b44;background:#26272e;color:inherit;cursor:pointer}
+  button.on{background:#4f7fd0;border-color:#4f7fd0} #list button{display:block;width:100%;text-align:left}
+  select,input[type=text]{font:inherit;width:100%;box-sizing:border-box;padding:4px;background:#26272e;color:inherit;border:1px solid #3a3b44;border-radius:5px}
+  label{display:flex;align-items:center;gap:6px;margin-bottom:4px} label span{width:62px;color:#9a9ba6} label input[type=range]{flex:1;min-width:0}
+  #msg{color:#9a9ba6;min-height:1.2em;margin-top:6px} #msg.bad{color:#ff7b7b;white-space:pre-wrap}
+</style></head>
+<body>
+<header><b>Characters</b><span id="sub">loading…</span><a href="/">stage</a></header>
+<main>
+  <div id="list"><h3>Saved presets</h3><div id="presets"></div><h3>Cast</h3><div id="cast"></div></div>
+  <div id="view"></div>
+  <div id="panel">
+    <h3>Outfit</h3><select id="outfit"></select>
+    <h3>Face</h3><div id="faces"></div>
+    <h3>Face fit</h3>
+    <label><span>Size</span><input id="fitScale" type="range" min="0.6" max="1.8" step="0.01" value="1"></label>
+    <label><span>Up / down</span><input id="fitY" type="range" min="-0.5" max="0.5" step="0.01" value="0"></label>
+    <h3>Pose</h3><div id="poses"></div>
+    <label><span>Elbow</span><input id="elbow" type="range" min="0" max="2.4" step="0.01" value="0"></label>
+    <h3>View</h3>
+    <div><button id="full" class="on">Full body</button><button id="close">Close-up</button><button id="walk">Walk</button></div>
+    <label><span>Turn</span><input id="turn" type="range" min="-3.14" max="3.14" step="0.01" value="0.3"></label>
+    <h3>Save as preset</h3>
+    <input id="name" type="text" placeholder="preset name, e.g. mia">
+    <div style="margin-top:6px"><button id="save">Save</button></div>
+    <div id="msg"></div>
+  </div>
+</main>
+<script type="module" src="/src/characters-page.js"></script>
+</body></html>

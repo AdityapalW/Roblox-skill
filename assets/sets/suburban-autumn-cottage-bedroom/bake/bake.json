@@ -1,0 +1,46 @@
+{
+ "source": "suburban-autumn-cottage-bedroom.glb",
+ "glass": [
+  "Clear window glass"
+ ],
+ "model": "set.glb",
+ "maps": {
+  "day": {
+   "file": "day.png",
+   "scale": 3.247,
+   "gain": 8,
+   "agx": 1.5,
+   "lights": [],
+   "show": {}
+  },
+  "night": {
+   "file": "night.png",
+   "scale": 4.0,
+   "gain": 4,
+   "agx": 1.25,
+   "lights": [
+    {
+     "p": [
+      1.95,
+      1.12,
+      -0.95
+     ],
+     "color": "#ffb469",
+     "power": 5
+    }
+   ],
+   "show": {
+    "Ochre lampshade": "#ffd9a0"
+   }
+  }
+ },
+ "lighting": {
+  "Interior Warm": "night",
+  "Blue Night": "night",
+  "Blue Night Storm": "night",
+  "Night": "night",
+  "Moonlit Memory": "night",
+  "Night Storm": "night"
+ },
+ "default": "day"
+}

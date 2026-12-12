@@ -1,0 +1,45 @@
+{
+ "id": "bake-test",
+ "title": "Baked light test",
+ "script": "This is the cottage bedroom. Liam stands by the bed.",
+ "timing": {
+  "mode": "draft",
+  "wpm": 200
+ },
+ "look": {
+  "lighting": "Interior Day",
+  "grade": "Reference",
+  "quality": "Balanced",
+  "style": "plus"
+ },
+ "sets": {
+  "room": {
+   "dir": "suburban-autumn-cottage-bedroom"
+  }
+ },
+ "cast": {
+  "hero": {
+   "character": "hero",
+   "set": "room",
+   "at": [
+    0.9,
+    0,
+    -0.9
+   ],
+   "ry": 3.6
+  }
+ },
+ "keys": [],
+ "shots": [
+  {
+   "at": 0,
+   "set": "room",
+   "camera": "Window and bed"
+  },
+  {
+   "at": "liam stands",
+   "set": "room",
+   "camera": "Doorway wide"
+  }
+ ]
+}

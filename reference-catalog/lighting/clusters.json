@@ -1,0 +1,240 @@
+[
+ {
+  "n": 572,
+  "videos": 24,
+  "luma": 32.7,
+  "sat": 0.38,
+  "warm": 2.8,
+  "time": {
+   "day": 232,
+   "night": 225,
+   "dusk": 82,
+   "?": 33
+  },
+  "fx": {
+   "dark": 102,
+   "glow": 73,
+   "tint": 34,
+   "fog": 16,
+   "sparkle": 3
+  },
+  "sets": {
+   "street": 151,
+   "stone": 61,
+   "town": 61,
+   "room": 60,
+   "house": 53
+  },
+  "examples": [
+   "R02-S041",
+   "R12-S092",
+   "R06-S001",
+   "R13-S083",
+   "R07-S034"
+  ]
+ },
+ {
+  "n": 537,
+  "videos": 24,
+  "luma": 54.8,
+  "sat": 0.488,
+  "warm": 21.3,
+  "time": {
+   "day": 422,
+   "dusk": 56,
+   "night": 42,
+   "?": 17
+  },
+  "fx": {
+   "glow": 69,
+   "tint": 23,
+   "snow": 21,
+   "sparkle": 9,
+   "fog": 8
+  },
+  "sets": {
+   "street": 100,
+   "town": 92,
+   "room": 91,
+   "stone": 48,
+   "hall": 38
+  },
+  "examples": [
+   "R12-S071",
+   "R07-S016",
+   "R16-S038",
+   "R24-S049",
+   "R05-S045"
+  ]
+ },
+ {
+  "n": 529,
+  "videos": 23,
+  "luma": 54.5,
+  "sat": 0.304,
+  "warm": 3.4,
+  "time": {
+   "day": 434,
+   "dusk": 47,
+   "?": 30,
+   "night": 18
+  },
+  "fx": {
+   "fog": 39,
+   "snow": 33,
+   "glow": 28,
+   "tint": 9,
+   "sparkle": 7
+  },
+  "sets": {
+   "street": 136,
+   "town": 98,
+   "stone": 77,
+   "snow": 54,
+   "house": 47
+  },
+  "examples": [
+   "R01-S063",
+   "R24-S070",
+   "R05-S031",
+   "R06-S082",
+   "R02-S083"
+  ]
+ },
+ {
+  "n": 521,
+  "videos": 25,
+  "luma": 33.7,
+  "sat": 0.675,
+  "warm": 21.9,
+  "time": {
+   "day": 241,
+   "night": 144,
+   "dusk": 76,
+   "?": 60
+  },
+  "fx": {
+   "glow": 118,
+   "tint": 24,
+   "dark": 23,
+   "haze": 11,
+   "sparkle": 10
+  },
+  "sets": {
+   "room": 94,
+   "street": 76,
+   "stone": 45,
+   "hall": 33,
+   "house": 32
+  },
+  "examples": [
+   "R17-S108",
+   "R13-S021",
+   "R20-S072",
+   "R16-S061",
+   "R08-S040"
+  ]
+ },
+ {
+  "n": 332,
+  "videos": 25,
+  "luma": 18.2,
+  "sat": 0.623,
+  "warm": -3.5,
+  "time": {
+   "night": 212,
+   "?": 58,
+   "day": 36,
+   "dusk": 26
+  },
+  "fx": {
+   "tint": 87,
+   "dark": 78,
+   "glow": 76,
+   "rain": 13,
+   "sparkle": 9
+  },
+  "sets": {
+   "room": 57,
+   "forest": 41,
+   "street": 37,
+   "bedroom": 36,
+   "snow": 31
+  },
+  "examples": [
+   "R01-S076",
+   "R25-S011",
+   "R20-S018",
+   "R19-S115",
+   "R17-S085"
+  ]
+ },
+ {
+  "n": 326,
+  "videos": 19,
+  "luma": 40.5,
+  "sat": 0.678,
+  "warm": -12.8,
+  "time": {
+   "day": 153,
+   "night": 144,
+   "dusk": 28,
+   "?": 1
+  },
+  "fx": {
+   "tint": 88,
+   "glow": 71,
+   "fog": 21,
+   "snow": 20,
+   "rain": 14
+  },
+  "sets": {
+   "room": 72,
+   "futuristic": 72,
+   "hall": 60,
+   "snow": 57,
+   "stone": 51
+  },
+  "examples": [
+   "R22-S052",
+   "R17-S076",
+   "R18-S001",
+   "R19-S041",
+   "R15-S080"
+  ]
+ },
+ {
+  "n": 298,
+  "videos": 20,
+  "luma": 50.9,
+  "sat": 0.751,
+  "warm": 39.7,
+  "time": {
+   "day": 201,
+   "night": 52,
+   "dusk": 31,
+   "?": 14
+  },
+  "fx": {
+   "glow": 122,
+   "tint": 60,
+   "haze": 8,
+   "sparkle": 5,
+   "snow": 2
+  },
+  "sets": {
+   "street": 76,
+   "room": 74,
+   "town": 42,
+   "hall": 22,
+   "stone": 20
+  },
+  "examples": [
+   "R09-S157",
+   "R10-S073",
+   "R17-S061",
+   "R07-S072",
+   "R06-S125"
+  ]
+ }
+]

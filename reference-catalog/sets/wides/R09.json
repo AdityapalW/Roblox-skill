@@ -1,0 +1,166 @@
+{
+ "video": "R09",
+ "shots": 162,
+ "location_labels": [
+  [
+   "stone hall",
+   28
+  ],
+  [
+   "stone room",
+   18
+  ],
+  [
+   "market street",
+   12
+  ],
+  [
+   "palace hall",
+   12
+  ],
+  [
+   "street",
+   11
+  ],
+  [
+   "palace room",
+   8
+  ],
+  [
+   "red desert",
+   7
+  ],
+  [
+   "courtyard",
+   6
+  ],
+  [
+   "palace courtyard",
+   5
+  ],
+  [
+   "village street",
+   4
+  ],
+  [
+   "red-arched street",
+   4
+  ],
+  [
+   "banquet hall",
+   4
+  ],
+  [
+   "town street",
+   3
+  ],
+  [
+   "wooden room",
+   3
+  ],
+  [
+   "indoor room",
+   2
+  ],
+  [
+   "palace garden",
+   2
+  ],
+  [
+   "throne room",
+   2
+  ],
+  [
+   "flooded stone hall",
+   2
+  ],
+  [
+   "desert market street",
+   1
+  ],
+  [
+   "desert town street",
+   1
+  ],
+  [
+   "desert",
+   1
+  ],
+  [
+   "market arcade street",
+   1
+  ],
+  [
+   "village doorway with smoke",
+   1
+  ],
+  [
+   "indoor, lying on a rug",
+   1
+  ],
+  [
+   "arched doorway street",
+   1
+  ],
+  [
+   "street by brown wall",
+   1
+  ],
+  [
+   "street by green door",
+   1
+  ],
+  [
+   "palace throne room",
+   1
+  ],
+  [
+   "sandstone courtyard",
+   1
+  ],
+  [
+   "garden",
+   1
+  ],
+  [
+   "framed painting on yellow wall",
+   1
+  ],
+  [
+   "desert road",
+   1
+  ],
+  [
+   "sandy courtyard",
+   1
+  ],
+  [
+   "grassy alley",
+   1
+  ],
+  [
+   "desert city",
+   1
+  ],
+  [
+   "bedroom",
+   1
+  ],
+  [
+   "indoor, yellow wall",
+   1
+  ],
+  [
+   "palace exterior",
+   1
+  ],
+  [
+   "desert ruins",
+   1
+  ],
+  [
+   "garden doorway",
+   1
+  ]
+ ]
+}

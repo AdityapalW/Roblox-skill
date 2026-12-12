@@ -1,0 +1,122 @@
+{
+ "video": "R23",
+ "shots": 63,
+ "location_labels": [
+  [
+   "bedroom",
+   16
+  ],
+  [
+   "house exterior",
+   7
+  ],
+  [
+   "kitchen",
+   6
+  ],
+  [
+   "kitchen counter, marble",
+   5
+  ],
+  [
+   "living room",
+   2
+  ],
+  [
+   "kitchen with island",
+   2
+  ],
+  [
+   "hallway",
+   2
+  ],
+  [
+   "suburban street",
+   2
+  ],
+  [
+   "suburban street with houses",
+   1
+  ],
+  [
+   "bedroom wall",
+   1
+  ],
+  [
+   "room with blue light",
+   1
+  ],
+  [
+   "indoor room",
+   1
+  ],
+  [
+   "suburban front porch",
+   1
+  ],
+  [
+   "balcony by sea",
+   1
+  ],
+  [
+   "kitchen or dining room",
+   1
+  ],
+  [
+   "outdoor grass",
+   1
+  ],
+  [
+   "empty room with wood floor",
+   1
+  ],
+  [
+   "house interior",
+   1
+  ],
+  [
+   "kitchen with marble counter, morning",
+   1
+  ],
+  [
+   "bedroom, pink-purple wall",
+   1
+  ],
+  [
+   "unclear, pink surface",
+   1
+  ],
+  [
+   "living room, sea view window",
+   1
+  ],
+  [
+   "marble table",
+   1
+  ],
+  [
+   "house interior with curtains",
+   1
+  ],
+  [
+   "bedroom, blue light",
+   1
+  ],
+  [
+   "street",
+   1
+  ],
+  [
+   "room",
+   1
+  ],
+  [
+   "kitchen table",
+   1
+  ],
+  [
+   "end card, black background",
+   1
+  ]
+ ]
+}

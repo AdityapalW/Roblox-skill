@@ -1,0 +1,242 @@
+# Sets: R01-R08
+
+Based on the wide-frame contact sheets and the label counts. Where a frame does not show a scale reference, it says "no reference".
+
+## R01 (109 shots, toy/miniature world in a wood room)
+- **Locations**: about 6 after merging. (a) Hand-drawn storyboard pages on paper/wood wall, ~15%, reused. (b) Toy stone plaza with lit-window houses and a clock tower (many "plaza/wall/street/square" labels), ~40%, reused. (c) Wood-floor/wood-panel room, corridor and living room (shelves, hanging lamp, door), ~30%, reused. (d) Outdoor patio with bunting and string lights, ~3%, seen once or twice. (e) Garden/front yard with white fence and bushes, ~5%, reused. (f) The noisy labels "seaside boardwalk" and "desert town" are the same toy plaza under other light; not separate places.
+- **Toy plaza**
+  - **Kind**: exterior square, built as a tabletop miniature.
+  - **Scale against a character**: the character is about as tall as a house door arch; the lit-window house is only about 1.5 to 2 character heights tall. The clock tower is roughly 1.5 characters tall. The ground "stepping discs" are about 0.3 character wide. Everything reads as toys.
+  - **How much is built**: a few separate toy buildings on a flat base; the wall behind is dark and closed. Dark void beyond the toys. Reads as a backdrop with a few built objects, not a walk-around town.
+  - **Depth layers**: a foreground disc floor, a middle with one or two houses, and a dark or blurry background. No fog, but heavy depth-of-field blur.
+  - **Pieces and repetition**: the same round disc tile repeated across the floor; the same pale house with a tall arched door and two glowing rectangle windows; about 3 unique building designs (stone house, green-roofed house, clock tower).
+  - **Surfaces**: a lumpy "clay/plaster" bump texture on houses and characters; ground is clay discs. Detailed relief, not flat colour.
+  - **Dressing**: very sparse, 0 to 2 small items per frame (small bush, toy shrub, a stray disc).
+  - **Light sources in the set**: windows glowing yellow-white, with warm or coloured spot lighting on the characters (red, teal, magenta). Soft shadows visible.
+  - **Sky and horizon**: no sky; dark wall or void behind. In the brighter version it is a cream wall.
+- **Wood room / living room**
+  - **Kind**: room interior.
+  - **Scale against a character**: door is about 1.5 to 2 character heights; ceiling above about 3 heights (a giant-scale room, where the toy world sits on a table).
+  - **How much is built**: a three-walled room with wood-panelled walls and floor; one corner with a door. The camera never turns all the way around.
+  - **Depth layers**: foreground paper pages or table edge, middle floor, background wall or door; dark vignette falloff.
+  - **Pieces and repetition**: plank floor repeated; storyboard sheets repeated.
+  - **Surfaces**: wood planks with a real grain texture; paper pages are flat white with line art.
+  - **Dressing**: 2 to 4 items (storyboard pages, lamp, shelves, toys in the corner).
+  - **Light sources in the set**: dim hanging lamp, a hand torch with a visible beam, window light; moody shadows.
+  - **Sky and horizon**: none; closed room.
+- **Patio**
+  - **Kind**: exterior, built from the wooden room.
+  - **How much is built**: a ring of fence and wall, with sky visible only as a wooden roof; reads as a small enclosed set.
+  - **Dressing**: about 8 to 10 items (string lights, diamond bunting, round stools, stumps, barrels, tall grass).
+  - **Light sources in the set**: string lights, warm orange ambient light.
+- **Reuse tricks**: the same toy plaza reused in warm, cream (bright), and dark dusk grading, with different close-up angles on the same lit house; the floor discs are the unifying piece. The storyboard paper is reused as a cutaway device.
+
+## R02 (127 shots, town with a giant chained statue)
+- **Locations**: about 5. (a) Town square/plaza with the statue, shot from many sides (labels "town street", "plaza with houses", "town square", "stone plaza", "plaza"), ~65%, reused heavily. (b) Bedroom, ~8%, reused. (c) Wooden notice sign, ~5%, reused. (d) Building facades (clinic, brick houses, school), ~8%, reused as inserts. (e) Aerial town view, ~3%, seen a few times.
+- **Town square**
+  - **Kind**: exterior square.
+  - **Scale against a character**: street/plaza width about 15 to 25 character heights; houses are about 6 to 8 characters tall (2 to 3 storeys). The statue is giant: its ankle or hand is about 2 to 3 characters wide, and it towers well above the frame.
+  - **How much is built**: a full 3D town the camera can turn around in; houses on several sides, a church in the distance, an aerial shot shows rooftops in a ring.
+  - **Depth layers**: close foreground (statue plinth, wooden steps), middle (red-roofed houses, square paving), background (dark rounded pine trees and hills in a tree line, blue sky). Slight atmospheric haze, but no heavy fog.
+  - **Pieces and repetition**: the same house type (red roof, cream/white plank walls, green or red shutters, white window trim); brick houses and yellow houses; the same rounded dark pine tree repeated about 8 to 10 times; about 5 to 6 unique building designs (cream house, red brick, yellow with shutters, church, clinic, bank/school).
+  - **Surfaces**: mostly flat colour with simple clapboard lines; paving is a herringbone brick tile (fine texture); statue is a light grey, scratch-detailed stone.
+  - **Dressing**: 3 to 6 per frame (market stalls, trees, a wheelchair, hedges, small crowd in plaza, wooden steps, goblets, a bowl, flowers/coloured balls by the facade).
+  - **Light sources in the set**: daylight sun only, soft shadows; no lamps seen in the day frames.
+  - **Sky and horizon**: bright blue sky with a few clouds; treeline and low green hills close the distance.
+- **Bedroom**
+  - **Kind**: room interior.
+  - **Scale against a character**: close-up; bed about 1.5 characters wide. Other sizes: no reference.
+  - **How much is built**: a three-walled corner of plank wall plus a bed; cannot tell more.
+  - **Surfaces**: wood plank wall; patchwork quilt with polka dots (a detailed texture).
+  - **Dressing**: bed, quilt, cushion; 2 to 3 items.
+  - **Light sources in the set**: window/day fill; cannot tell.
+- **Facades**
+  - **Kind**: single facade row, face on, with boarded windows or doors.
+  - **How much is built**: a flat front with a small lawn and path, a mailbox and a few round balls on the grass.
+  - **Surfaces**: grey clapboard, blue doors, red brick for others.
+- **Reuse tricks**: one square shot from 8 or more angles (feet, hand, chain, wing, face) to feel like many places; the facade and sign close-ups are fast inserts; "aerial" is the same town from above.
+
+## R03 (122 shots, medieval walled town, giants)
+- **Locations**: about 7. (a) Timber-frame village street with cobbles, ~30%, reused. (b) Stone town square beside the castle wall and gate, ~25%, reused. (c) Cottage/tavern interiors (bedroom with beds, dining hall, staircase), ~12%, reused. (d) Castle courtyard/yard with grass and trees, ~10%. (e) Grey misty field with stone giants, ~8%. (f) Night square, ~5%. (g) Overhead view of the walled town, ~2%.
+- **Village street**
+  - **Kind**: exterior street.
+  - **Scale against a character**: street about 6 to 10 characters wide; houses about 3 to 5 characters tall (two storeys of half-timber); doors about 1.3 to 1.5 characters tall.
+  - **How much is built**: a full 3D place; buildings on both sides and a distance of houses with a hill visible beyond; seen from a high and a low angle.
+  - **Depth layers**: foreground cobbles and a barrel or cart wheel; middle half-timbered houses and a crowd of characters; background pale houses, hills, and a grey-blue sky blur. Mild haze when overcast.
+  - **Pieces and repetition**: the same cream plaster plus dark-timber house shape; same barrels, cart; around 4 to 5 unique buildings.
+  - **Surfaces**: detailed photo-like cobblestone texture on the ground, plaster and wood texture on houses (quite realistic, not flat).
+  - **Dressing**: 4 to 8 per frame (barrels, cart with wheel, ladder, hanging sign, lantern bracket, market stalls with striped awnings, crowd of 5 to 10 characters).
+  - **Light sources in the set**: overcast daylight; night frames have cool blue moonlight; no visible lamps in the day frames.
+  - **Sky and horizon**: grey/white overcast sky, or a blue sky with clouds on the sunny castle frame; low hills and building rows close the distance.
+- **Stone square and castle**
+  - **Kind**: square with a castle wall behind.
+  - **Scale against a character**: castle wall about 8 to 10 characters tall; the gate door is about 3 characters tall; crowd of mid-size characters.
+  - **How much is built**: a full walled enclosure, since an overhead shot shows the town with its wall; the wall and gate are a big block with crenellations.
+  - **Depth layers**: characters in front, market stalls and well in the middle, the wall and tower in the back, then sky.
+  - **Pieces and repetition**: same grey stone wall segment, red banner, wooden double door; stalls.
+  - **Surfaces**: stone with photo texture; wooden doors.
+  - **Dressing**: 3 to 5 (stalls, well, wagon, banners, crowd).
+  - **Light sources in the set**: sun or overcast sky only; night version is moon blue.
+  - **Sky and horizon**: overcast or blue; the wall and tower close the view.
+- **Cottage interior**
+  - **Kind**: room interior.
+  - **Scale against a character**: beds about 1.5 character long; ceiling about 3 characters, with exposed beams.
+  - **How much is built**: a three-walled room with a roof structure; camera looks down from a high corner.
+  - **Pieces and repetition**: the same bed with a patchwork quilt repeated about 4 times in a row.
+  - **Surfaces**: wood with a warm orange tone, plaster walls, red carpet.
+  - **Light sources in the set**: window light, warm orange fill.
+- **Reuse tricks**: one village set shown overcast, sunny, and as a blue night; the same square from ground, from above, and with a giant behind it; interior reused as bedroom, tavern hall, stairs.
+
+## R04 (84 shots, night field of eyes, then bright town under a giant eye)
+- **Locations**: about 6. (a) Dark field/path at night with rope-and-post fence, ~40%, reused. (b) Town square/street under a huge orange eye or sun, ~20%, reused. (c) Stone and dirt village path in daylight, ~15%. (d) Wooden porch / house exterior, ~5%. (e) Interior rooms (bedroom, dining), ~8%. (f) Aerial view of the village, ~3%.
+- **Night field/path**
+  - **Kind**: landscape.
+  - **Scale against a character**: character is about 1 unit; fence posts about 1.2 to 1.5 characters tall. Distance is a black void.
+  - **How much is built**: a ground plane with a fence line; nothing else built. It reads as a backdrop of black with a flat floor, with red eyes in the dark as dressing.
+  - **Depth layers**: foreground grass or stone path, middle a rope fence, background black with tiny red glowing eye pairs. No fog needed, because the black does the work.
+  - **Pieces and repetition**: the same wooden post plus rope with red/white tags repeated along the path; pairs of red eyes repeated dozens of times; the same dark silhouette figures.
+  - **Surfaces**: grass and sandy ground with a photo-like texture; path of irregular flagstones; some flat black.
+  - **Dressing**: 2 to 4 (posts, rope, tags, signs, a small red object on the fence).
+  - **Light sources in the set**: red glowing eyes; otherwise only a faint character rim light.
+  - **Sky and horizon**: black, no stars; no horizon.
+- **Town under the eye**
+  - **Kind**: exterior square / street.
+  - **Scale against a character**: street about 10 to 15 characters wide; buildings about 5 to 8 characters tall; the eye or sun is enormous, many times the buildings.
+  - **How much is built**: a full 3D town (aerial shot shows rows of houses, trees, fences and a long street); the eye is a giant flat texture in the sky.
+  - **Depth layers**: foreground characters or fence, middle bunting, buildings and trees, background the huge orange eye/sun; warm orange haze over the back.
+  - **Pieces and repetition**: same brick/timber building types, low-poly trees repeated about 8 or more times, string bunting repeated.
+  - **Surfaces**: cobbles, brick and plaster, quite detailed; trees are simple low-poly clumps.
+  - **Dressing**: 6 to 10 (bunting lines, trees, lamp posts, white picket fence, swing, crowd).
+  - **Light sources in the set**: the orange sun/eye gives all the light, with strong warm tint and long shadows; street lamps present but not the main light.
+  - **Sky and horizon**: sky filled by the eye; hills in the distance in other daytime frames.
+- **Daytime dirt path**
+  - **Kind**: landscape / path.
+  - **How much is built**: a path with fence and sign, with a painted-looking backdrop of hills, hay bales and fields; the hills look like a flat or far backdrop.
+  - **Dressing**: 3 to 5 (fence posts, ropes, wooden signs, a toy item).
+- **Reuse tricks**: the same path appears at night (black void, red eyes) and by day (blue sky, hills); the town is reused under different eye/sun grades; the porch and interiors are quick inserts.
+
+## R05 (123 shots, festival town with a carved monument)
+- **Locations**: about 8. (a) Town street with bunting, lamps, pumpkins and hay (also "festival street", "street with benches", "autumn", "snowy"), ~40%, reused. (b) Town square/plaza with brick town hall, ~15%, reused. (c) Bedroom, ~8%. (d) Carved stone monument (close-ups), ~6%. (e) Stone stairway/wood stair, ~3%. (f) Stage with red curtains/classroom, ~3%. (g) Park with autumn trees and picnic/chess tables, ~3%. (h) Other house interiors and porches, ~10%.
+- **Town street**
+  - **Kind**: exterior street.
+  - **Scale against a character**: street about 10 to 14 characters wide; shopfronts about 4 to 6 characters tall (2 to 3 storeys); lamp post about 3 characters tall; the monument is about 5 to 6 characters tall.
+  - **How much is built**: a full 3D street of shopfronts with sky visible between them and a long view down the road; also shot at snowy and autumn variants.
+  - **Depth layers**: foreground table, character or stone slab; middle lamp post, pumpkins, hay and shopfront; background brick and blue-grey houses, then blue sky. Light haze at the distance.
+  - **Pieces and repetition**: same lamp post, same pumpkin and hay bale, same bunting strings (coloured flags, repeated along the street); about 5 unique facades (red brick shop, cream shop, blue house, town hall with arches, yellow house with cornice).
+  - **Surfaces**: cobbled stone with a detailed texture; brick; plaster; mostly textured, not flat.
+  - **Dressing**: 6 to 10 per frame (bunting, pumpkins, hay, lamp, benches, small tables, red wagon, gold mirror, crowd).
+  - **Light sources in the set**: sun and sky; lamp posts present but not glowing in day frames.
+  - **Sky and horizon**: bright blue sky with clouds; buildings close the view.
+- **Town square**
+  - **Kind**: square.
+  - **Scale against a character**: arched door of the town hall about 3 characters tall; brick pattern about 0.2 character per brick.
+  - **How much is built**: built on one side (town hall) and open on the others; park shots show a wall of houses far away.
+  - **Surfaces**: cobbles with red brick border; strong texture.
+- **Bedroom / interiors**
+  - **Kind**: room interior.
+  - **Scale against a character**: bed about 1.5 characters long; ceiling about 3 characters.
+  - **How much is built**: a three-walled blue room with ceiling light, bed, side table, alarm clock; other rooms (study, living room) have a red or pink armchair.
+  - **Surfaces**: flat pale-blue wall, wood bed.
+  - **Dressing**: 3 to 6 (clock, lamp, trophies, pillow, armchair).
+  - **Light sources in the set**: ceiling lamp and window; soft.
+- **Reuse tricks**: the same street dressed for autumn (pumpkins, hay, orange trees), for festival (bunting and market stalls), and for snow; the monument is the anchor that tells the viewer it is the same place from any angle; the stage is a reused hall interior.
+
+## R06 (125 shots, medieval stone town, keys and iron gate)
+- **Locations**: about 7. (a) Medieval stone street/alley with lanterns, ~40%, reused (day, dusk, rain, fog). (b) Tavern (hall, table, fireplace), ~15%, reused. (c) Iron gate on a stone pillar, ~13%, reused. (d) Stone room/tunnel of hanging keys, ~7%. (e) Bedroom, ~3%. (f) Foggy harbour/field with crowd, ~5%. (g) Archway, tower, stairs, ~5%.
+- **Medieval street**
+  - **Kind**: exterior street.
+  - **Scale against a character**: street/alley about 4 to 6 characters wide; walls about 4 to 6 characters tall; barrels about 0.7 character; windows start at about 2 characters up.
+  - **How much is built**: a canyon of walls on both sides, with sky seen only as a narrow strip at the top, so it is a corridor facade pair rather than a walk-around town. Night frames show long rows of timber and stone houses receding into the dark.
+  - **Depth layers**: foreground cobbles and lantern, middle characters and barrels, background receding houses and dark; fog or rain veil in the night and fog frames.
+  - **Pieces and repetition**: same stone wall segment, same barrel, same lantern, same timber-and-plaster upper floor; about 3 to 4 unique designs.
+  - **Surfaces**: strong photo-style stone and cobble texture, wood beams; ground cobbles darker blue at dusk.
+  - **Dressing**: 4 to 8 (barrels, hanging lanterns, window shutters, a drain grate, ivy, characters in a crowd).
+  - **Light sources in the set**: yellow glowing windows, hand lanterns, wall lanterns; cool blue ambient dusk or night; visible rain streaks.
+  - **Sky and horizon**: dark navy at night, grey at day; walls close off the distance.
+- **Tavern**
+  - **Kind**: room interior.
+  - **Scale against a character**: ceiling about 3 to 4 characters with exposed dark beams; table about 0.8 character high.
+  - **How much is built**: a hall with stone fireplace wall, beams and plank floor; seen mostly from low angles in close-up.
+  - **Pieces and repetition**: wooden beams, tables, barrels, hanging keys.
+  - **Surfaces**: wood planks, stone fireplace wall, green tile; warm textures.
+  - **Dressing**: 5 to 8 (fireplace, barrels, bottles, plate, candle, picture frame, keys).
+  - **Light sources in the set**: fire glow and candle; warm amber.
+- **Iron gate**
+  - **Kind**: abstract-feeling close-up; a huge dark gate with a glowing keyhole.
+  - **Scale against a character**: gate is many characters tall (only a keyhole and door studs are shown); no reference.
+  - **How much is built**: one gate face and a patch of grass; a backdrop.
+  - **Light sources in the set**: the keyhole glows and small orbs; otherwise very dark navy.
+- **Reuse tricks**: one street shown day, dusk, rain and fog, with the rain particles and blue grade doing the work; the gate is the same model in rain, fog, and night; the key room reuses the stone wall texture with hanging keys as dressing.
+
+## R07 (123 shots, small town with a bell tower, trial and houses)
+- **Locations**: about 9. (a) Town street (day: stone paving with bunting and awnings; night: lamp-lined street), ~25%, reused. (b) Stone bell tower interior and stairwell, ~14%, reused. (c) Wood-panel room with red table / hall with red carpet, ~8%, reused. (d) Kitchen/dining with patterned wallpaper, ~12%, reused. (e) Town square with brick buildings and a white church, ~8%. (f) Suburban street with houses, ~5%. (g) House porches (yellow, green, white), ~8%. (h) Bedroom/room with window, ~8%. (i) Grassy field, ~2%.
+- **Town street**
+  - **Kind**: exterior street.
+  - **Scale against a character**: street about 6 to 8 characters wide; clapboard buildings about 5 to 7 characters tall; lamp post about 3 characters tall; awning at about 2.5 characters.
+  - **How much is built**: day street is a lane between two wall rows with sky at the end; the night street is a long, straight lane with a lamp row on each side and house rows, so a corridor facade pair; suburban shots show a wider street with houses and a fence.
+  - **Depth layers**: foreground character, middle building walls and awnings, background a distant tree line and sky. At night a vanishing row of lamps and blue haze.
+  - **Pieces and repetition**: the same lamp post repeated about 10 or more in a line; the same white clapboard house and picket fence repeated down the street; striped awning; about 4 unique building designs (white clapboard, brick, yellow house, church).
+  - **Surfaces**: flat colour with clapboard lines for houses; cobbles with detailed texture on the ground.
+  - **Dressing**: 3 to 6 (string lights, bunting, awnings, lamps, fence, crowd, rope barrier).
+  - **Light sources in the set**: day sun; night a row of lamps, with moonlight blue; strong bloom on lamps.
+  - **Sky and horizon**: blue sky with a tree line, or a starry night sky.
+- **Bell tower interior**
+  - **Kind**: room interior (vertical shaft).
+  - **Scale against a character**: bell is about 2 characters tall; tower walls rise out of frame, so more than 4 characters.
+  - **How much is built**: a stone shaft with a stair and a bell; built to look up/down only.
+  - **Surfaces**: blue-lit and warm-lit cobblestone wall texture, wooden stair rail.
+  - **Light sources in the set**: warm lamp in the stairwell; cold blue in the bell shaft.
+- **Interiors (kitchen, dining, wood hall)**
+  - **Kind**: room interior.
+  - **Scale against a character**: table about 0.8 character; ceiling about 3 characters; the dining wall shows a repeated pattern.
+  - **How much is built**: three walls and a floor, with a corner or window; the camera stays inside the corner.
+  - **Pieces and repetition**: patterned wallpaper (dots, flowers) as a repeated tile; plank floor; same table.
+  - **Surfaces**: patterned wallpaper tiles, plank wood.
+  - **Dressing**: 4 to 8 (pendant lamp, cups, plates, fruit, cards, books, rug, rope line).
+  - **Light sources in the set**: one pendant lamp or warm window.
+- **Reuse tricks**: one street at day and night; one house type reused with a different siding colour (white, yellow, green) and different porch; wallpaper swaps make one room into kitchen, dining and bedroom; the red table appears in both hall and square.
+
+## R08 (85 shots, capture-the-flag camp and village)
+- **Locations**: about 6. (a) Forest clearing / grassy field (night, red-brown forest, fog), ~30%, reused. (b) Village street (half-timbered, thatched, dusk/day), ~30%, reused. (c) Wooden camp gate and palisade, ~18%, reused. (d) Wooden dock over water, ~4%. (e) Lit wooden room / yellow room, ~5%. (f) Town square with bunting and rules sign, ~5%.
+- **Forest clearing / field**
+  - **Kind**: landscape.
+  - **Scale against a character**: trees are huge, at least 10 characters tall (trunks reach past the frame); fence and log about 1 character.
+  - **How much is built**: a ground plane and a ring of trunks; darkness or fog hides the rest. A backdrop with a floor.
+  - **Depth layers**: foreground wooden edge or hat, middle lanterns and logs, background tall dark trunks fading to black or grey fog. Heavy fog in the foggy day versions.
+  - **Pieces and repetition**: the same tall trunk, the same lantern on a post, the same log, a few glowing blue mushrooms.
+  - **Surfaces**: grass with a photo texture, bark texture, flat dark.
+  - **Dressing**: 3 to 6 (lanterns on posts, logs, mushrooms, a millstone-like disc, flag pole, stones).
+  - **Light sources in the set**: lanterns, glowing mushrooms, warm orange under-light on the characters; the flag is lit red.
+  - **Sky and horizon**: black or red-brown; fog; trunks close the distance.
+- **Village street**
+  - **Kind**: exterior street.
+  - **Scale against a character**: street about 5 to 8 characters wide; houses about 3 to 4 characters tall; door about 1.5 characters.
+  - **How much is built**: a lane of half-timbered and thatched houses on both sides with a long view; there are pale rows of houses far down the lane.
+  - **Depth layers**: foreground wooden bench or flag pole, middle houses and characters, background more houses and fog.
+  - **Pieces and repetition**: same half-timbered cream house with dark beams, same hanging lantern, same wooden door; about 3 to 4 unique houses (thatched, tiled, stone).
+  - **Surfaces**: detailed cobbles, plaster, thatch, dark timber.
+  - **Dressing**: 4 to 6 (hanging lantern, flower box, benches, bunting, signs, flag).
+  - **Light sources in the set**: dusk or sunrise sun; lanterns and window glow; bunting.
+  - **Sky and horizon**: grey-blue; tall trees in the distance.
+- **Camp gate / palisade**
+  - **Kind**: a facade/wall.
+  - **Scale against a character**: palisade logs are about 3 to 4 characters tall; the sign is about 2 characters wide.
+  - **How much is built**: a ring of logs with a gate and a rules sign; seen through gaps in the logs (through-the-fence shots).
+  - **Pieces and repetition**: the same log with stepped top repeated about 10 or more times; rope lashings.
+  - **Surfaces**: wood grain; sandy floor.
+  - **Dressing**: lantern on a post, rope, sign, flag.
+  - **Light sources in the set**: lanterns; fog light.
+- **Reuse tricks**: the same palisade by day, in fog, and at night; the village street at day and at dusk; the forest as night clearing and red-brown daytime; shooting through the fence logs makes one wall into several places.
+
+## Across these videos
+- Most frames in the set are tight to medium shots; wide establishing frames show a full 3D town (R02, R03, R04, R05) in some and a facade-pair corridor in others (R06, R07, R08); fully enclosed or void-backed sets are used where possible (R01, R04 night).
+- A typical street is about 6 to 14 characters wide, with buildings 3 to 8 characters tall (2 to 3 storeys), doors about 1.3 to 3 characters tall, and lamp posts about 3 characters tall. Interiors have ceilings about 3 characters high and tables about 0.8 character high. Giant things (statue, eye, giants, trees) are many times larger.
+- The depth recipe is nearly always three layers: a close foreground object (stone slab, step, barrel, bench, pole, hat), a middle of characters with one or two buildings, and a background of repeated houses or trees that fades into haze, fog, darkness, or a painted-looking sky. Night versions use black or dark navy as the far layer.
+- A town is built from only about 3 to 6 unique building designs (for example plaster-and-timber, brick, clapboard, stone, a church or hall), each reused many times, plus a few repeated props (the same lamp, barrel, tree, fence section, bunting line).
+- Surfaces are mixed: ground (cobbles, flagstones, brick paving, grass, wood planks) uses a detailed or photo-like texture, while house walls are often simple flat colour with clapboard or timber lines; interiors use patterned wallpaper, quilts, and wood grain. Trees are simple low-poly clumps in the brighter towns.
+- Dressing is light: about 3 to 8 small items per frame (lanterns, barrels, bunting, pumpkins, signs, benches, crowd); festival or patio frames reach about 10, and sparse toy or night frames have 0 to 2.
+- Light is mostly the sky/sun in day frames and a few practical sources at night: glowing windows, hand and wall lanterns, lamp rows, fire, string lights, and a coloured hero light (red eye, orange sun, red eyes, keyhole glow). Soft shadows are visible in day frames; night frames rely on blue ambient grade with bloom.
+- Skies are plain: blue with a few clouds (day), grey overcast, black or dark navy, with an occasional starfield; the distance is closed by a treeline or low hills, a wall of buildings, fog, or black.
+- Interiors are three-walled corners (a bed, table or door corner) shot from low or high angles, never a fully walkable house; a single room is dressed differently (wallpaper, rug, table) to pass as several rooms.
+- Reuse is heavy: one town gets reused across day, dusk, rain, fog, snow, autumn, and night, and one location is shot from 8 or more angles (feet, hand, face, wing, chain) so a few built places carry the whole video; about 5 to 9 real places per video even though labels list 40.
+- Camera and lens trickery help the build: depth-of-field blur, close crops, shooting through fence logs or a doorway, and aerial shots that show only rooftops; "cannot tell" how far unseen sides of the buildings are built.

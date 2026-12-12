@@ -1,0 +1,523 @@
+{
+ "dir": "dead-town",
+ "name": "Dead Town · Overgrown City & Crater",
+ "tags": [
+  "abandoned",
+  "overgrown",
+  "town",
+  "street",
+  "apartments",
+  "forest",
+  "fence",
+  "crater",
+  "exterior",
+  "jungle",
+  "ruins"
+ ],
+ "notes": "Overgrown apartment district and flooded service lane. The crater keeps its dry north approach and hut floor, with eroded rock strata and a pool cut into the far side. One continuous route: fence at z 40, street, forest and crater centred at (0, -75).",
+ "lighting": "Autumn Sunrise",
+ "models": [
+  {
+   "file": "dead-town.glb",
+   "bounds": {
+    "min": [
+     -146.5,
+     -4.2757,
+     -183.974
+    ],
+    "max": [
+     146.5,
+     28.5729,
+     126.9898
+    ]
+   }
+  },
+  {
+   "file": "parked-1-suv-range-rover-sport.glb",
+   "bounds": {
+    "min": [
+     -4.104605556853488,
+     0.02799999555826188,
+     23.574555236541222
+    ],
+    "max": [
+     -1.0953944509234979,
+     1.8344317317265946,
+     28.436615935887872
+    ]
+   }
+  },
+  {
+   "file": "parked-2-suv-escalade.glb",
+   "bounds": {
+    "min": [
+     3.943702964834825,
+     0.0279999891281128,
+     5.313949676280539
+    ],
+    "max": [
+     7.356297028143775,
+     1.9030436001385331,
+     10.295854440840198
+    ]
+   }
+  },
+  {
+   "file": "parked-3-suv-range-rover-sport.glb",
+   "bounds": {
+    "min": [
+     25.085229563150353,
+     0.02799999594211583,
+     25.818505315597054
+    ],
+    "max": [
+     28.91477044209974,
+     1.6783203475033084,
+     30.181494680654858
+    ]
+   }
+  }
+ ],
+ "marks": {
+  "outside": {
+   "p": [
+    0,
+    0,
+    47
+   ],
+   "note": "between the tracks outside the fence, facing it (ry = pi)"
+  },
+  "fence_gap": {
+   "p": [
+    0,
+    0,
+    40.6
+   ],
+   "note": "outside the cut chain-link opening"
+  },
+  "fence_in": {
+   "p": [
+    0,
+    0,
+    37.5
+   ],
+   "note": "just inside the fence"
+  },
+  "sign": {
+   "p": [
+    3,
+    0,
+    40.5
+   ],
+   "note": "warning sign prop, faces +Z"
+  },
+  "street_top": {
+   "p": [
+    0,
+    0,
+    32
+   ]
+  },
+  "car": {
+   "p": [
+    -2.6,
+    0,
+    26
+   ],
+   "note": "rusted car"
+  },
+  "shimmer_a": {
+   "p": [
+    1.2,
+    0,
+    24
+   ],
+   "note": "first shimmer, on the road"
+  },
+  "street_mid": {
+   "p": [
+    0,
+    0,
+    19
+   ],
+   "note": "between the two blocks"
+  },
+  "echo": {
+   "p": [
+    0,
+    0,
+    12
+   ],
+   "note": "where the Echo stands, facing +Z"
+  },
+  "shimmer_b": {
+   "p": [
+    0,
+    0,
+    15
+   ],
+   "note": "shimmer in front of the Echo"
+  },
+  "pull": {
+   "p": [
+    -2,
+    0,
+    3
+   ],
+   "note": "where the ground pulls, toward the wall at x -7"
+  },
+  "wall": {
+   "p": [
+    -6.6,
+    0,
+    3
+   ],
+   "note": "at the low wall"
+  },
+  "forest_in": {
+   "p": [
+    0,
+    0,
+    -8
+   ]
+  },
+  "moss_can": {
+   "p": [
+    0.8,
+    0,
+    -15
+   ],
+   "note": "the flat red can"
+  },
+  "camp": {
+   "p": [
+    0,
+    0,
+    -24
+   ],
+   "note": "clearing, night camp"
+  },
+  "forest_out": {
+   "p": [
+    0,
+    0,
+    -52
+   ]
+  },
+  "rim": {
+   "p": [
+    0,
+    0,
+    -59.5
+   ],
+   "note": "top of the crater, facing the hut (ry = pi)"
+  },
+  "slope": {
+   "p": [
+    0,
+    -1.25,
+    -63.5
+   ],
+   "note": "half way down"
+  },
+  "hut_front": {
+   "p": [
+    0,
+    -2.5,
+    -71.5
+   ],
+   "note": "at the hut door"
+  },
+  "hut": {
+   "p": [
+    0,
+    -2.5,
+    -75
+   ],
+   "note": "hut prop, door to +Z"
+  }
+ },
+ "cameras": {
+  "Fence from outside": {
+   "p": [
+    2.5,
+    1.6,
+    50
+   ],
+   "target": [
+    0,
+    1.6,
+    40
+   ],
+   "focal": 24
+  },
+  "Street down from the fence": {
+   "p": [
+    0,
+    2.2,
+    36
+   ],
+   "target": [
+    0,
+    5,
+    14
+   ],
+   "focal": 18
+  },
+  "Street blocks low": {
+   "p": [
+    -1.5,
+    1.2,
+    27
+   ],
+   "target": [
+    2,
+    7,
+    16
+   ],
+   "focal": 18
+  },
+  "Forest path": {
+   "p": [
+    0,
+    1.6,
+    -8
+   ],
+   "target": [
+    0,
+    2.5,
+    -24
+   ],
+   "focal": 22
+  },
+  "Clearing": {
+   "p": [
+    3.5,
+    1.5,
+    -19.5
+   ],
+   "target": [
+    0,
+    1,
+    -24
+   ],
+   "focal": 24
+  },
+  "Crater from the rim": {
+   "p": [
+    0,
+    2.6,
+    -55
+   ],
+   "target": [
+    0,
+    -1.5,
+    -75
+   ],
+   "focal": 22
+  },
+  "Hut door": {
+   "p": [
+    0,
+    -1,
+    -66.5
+   ],
+   "target": [
+    0,
+    -1.2,
+    -73
+   ],
+   "focal": 28
+  },
+  "Crater back to the rim": {
+   "p": [
+    0,
+    -1.2,
+    -72
+   ],
+   "target": [
+    0,
+    0.8,
+    -59.5
+   ],
+   "focal": 24
+  },
+  "Fence · Cut wires": {
+   "p": [
+    0.66,
+    0.85,
+    42.55
+   ],
+   "target": [
+    0.08,
+    0.62,
+    40
+   ],
+   "focal": 25
+  },
+  "Fence · Tire tracks": {
+   "p": [
+    -0.35,
+    1.63,
+    51.5
+   ],
+   "target": [
+    0.35,
+    0.08,
+    43.5
+   ],
+   "focal": 24
+  },
+  "Forest · Into the mist": {
+   "p": [
+    0.3,
+    1.74,
+    -17.6
+   ],
+   "target": [
+    0.1,
+    2,
+    -45
+   ],
+   "focal": 23
+  },
+  "City · Buried car": {
+   "p": [
+    0.62,
+    1.46,
+    30.55
+   ],
+   "target": [
+    -2.65,
+    1.9,
+    25.8
+   ],
+   "focal": 24
+  },
+  "City · Overgrown avenue": {
+   "p": [
+    3.3,
+    1.72,
+    28.6
+   ],
+   "target": [
+    -3.55,
+    4.6,
+    12.8
+   ],
+   "focal": 24
+  },
+  "City · Flooded service lane": {
+   "p": [
+    23.4,
+    1.35,
+    29.3
+   ],
+   "target": [
+    23,
+    3.1,
+    10.2
+   ],
+   "focal": 25
+  },
+  "City · Rooftops": {
+   "p": [
+    19,
+    28,
+    50
+   ],
+   "target": [
+    0,
+    7,
+    1
+   ],
+   "focal": 24
+  },
+  "Crater · Wish hut and pool": {
+   "p": [
+    12.25,
+    3.25,
+    -64.2
+   ],
+   "target": [
+    0.45,
+    -0.48,
+    -78.7
+   ],
+   "focal": 25
+  },
+  "Crater · Glowing bank": {
+   "p": [
+    11.2,
+    1.15,
+    -86.7
+   ],
+   "target": [
+    -0.4,
+    -1.1,
+    -76.3
+   ],
+   "focal": 26
+  },
+  "Crater · Eroded rim": {
+   "p": [
+    -8.1,
+    4.1,
+    -60.6
+   ],
+   "target": [
+    0.3,
+    -1.5,
+    -80
+   ],
+   "focal": 24
+  },
+  "Crater · Bowl overview": {
+   "p": [
+    8,
+    25,
+    -45
+   ],
+   "target": [
+    0,
+    -0.5,
+    -76.4
+   ],
+   "focal": 26
+  }
+ },
+ "triangles": 437248,
+ "bytes": 44887396,
+ "lights": [
+  {
+   "name": "Crater pool spill west",
+   "p": [
+    -5.4,
+    -2.06,
+    -83.3
+   ],
+   "color": "#3fb6ff",
+   "power": 34
+  },
+  {
+   "name": "Crater pool spill east",
+   "p": [
+    5.5,
+    -2.08,
+    -83.1
+   ],
+   "color": "#35a8ff",
+   "power": 36
+  },
+  {
+   "name": "Crater pool spill far bank",
+   "p": [
+    0.4,
+    -1.97,
+    -86.1
+   ],
+   "color": "#49c0ff",
+   "power": 30
+  }
+ ]
+}

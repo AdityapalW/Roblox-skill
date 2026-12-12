@@ -1,0 +1,56 @@
+{
+ "id": "look-test-mix",
+ "name": "Look test (mix)",
+ "project": {
+  "lighting": "Blue Sky Day",
+  "grade": "Reference",
+  "quality": "Balanced"
+ },
+ "sets": {
+  "street": {
+   "dir": "suburban",
+   "x": 0
+  }
+ },
+ "cast": {
+  "hero": {
+   "id": "liam"
+  },
+  "mia": {
+   "id": "jessica"
+  }
+ },
+ "shots": [
+  {
+   "at": 0,
+   "set": "street",
+   "camera": {
+    "preset": "wide",
+    "subject": "hero",
+    "toward": [
+     -3,
+     0,
+     30
+    ]
+   },
+   "actors": [
+    {
+     "role": "hero",
+     "at": [
+      -0.8,
+      0.02,
+      10
+     ]
+    },
+    {
+     "role": "mia",
+     "at": [
+      0.9,
+      0.02,
+      10
+     ]
+    }
+   ]
+  }
+ ]
+}

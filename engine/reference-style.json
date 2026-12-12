@@ -1,0 +1,8 @@
+{
+  "_doc": "Rules measured from the owner's 25 reference videos (66 min, 3,115 shots). Copied 2026-12-10 from ~/Documents/Youtube-Roblox-Skill/studio/kit/data/reference_style.json, which holds the evidence for every number. engine/style.js applies them in the kit's camera terms.",
+  "pacing": {"target_shot_s": 1.2, "split_above_s": 2.05, "min_piece_s": 0.7, "snap_to_word_s": 0.3, "hold_first_s": 1.6, "cuts_per_min": 45.8},
+  "motion_mix": {"locked": 0.446, "push_in": 0.35, "truck": 0.104, "pedestal": 0.067, "pull_out": 0.033},
+  "motion_rates": {"push_in_mag_per_s": [0.11, 0.22], "pull_out_mag_per_s": [0.15, 0.35], "truck_widths_per_s": [0.086, 0.2], "pedestal_widths_per_s": [0.061, 0.15],
+                   "locked_creep_per_s": [0.012, 0.044], "max_log_zoom": 0.3, "max_pan_widths": 0.35},
+  "coverage": {"punch_in_distance": 0.62, "low_angle_distance": 0.85, "low_angle_pitch": -0.14}
+}

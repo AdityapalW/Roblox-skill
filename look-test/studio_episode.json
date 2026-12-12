@@ -1,0 +1,241 @@
+{
+ "id": "look-test",
+ "name": "Look test (studio side)",
+ "project": {
+  "lighting": "Blue Sky Day",
+  "grade": "Reference",
+  "quality": "Balanced"
+ },
+ "sets": {
+  "street": {
+   "dir": "suburban",
+   "x": 0
+  }
+ },
+ "cast": {
+  "hero": {
+   "id": "liam"
+  },
+  "mia": {
+   "id": "jessica"
+  }
+ },
+ "shots": [
+  {
+   "at": "In this town",
+   "set": "street",
+   "camera": {
+    "preset": "wide",
+    "subject": "hero",
+    "toward": [
+     -3,
+     0,
+     30
+    ]
+   },
+   "actors": [
+    {
+     "role": "hero",
+     "at": [
+      -0.8,
+      0.02,
+      10
+     ],
+     "look": [
+      -3,
+      0,
+      30
+     ],
+     "act": "Idle",
+     "face": "Happy"
+    },
+    {
+     "role": "mia",
+     "at": [
+      0.9,
+      0.02,
+      10
+     ],
+     "look": [
+      -3,
+      0,
+      30
+     ],
+     "act": "Idle",
+     "face": "Neutral"
+    }
+   ]
+  },
+  {
+   "at": "Then there's me",
+   "set": "street",
+   "camera": {
+    "preset": "medium",
+    "subject": "hero",
+    "toward": [
+     -3,
+     0,
+     30
+    ]
+   },
+   "actors": [
+    {
+     "role": "hero",
+     "at": [
+      -0.8,
+      0.02,
+      10
+     ],
+     "look": [
+      -3,
+      0,
+      30
+     ],
+     "act": "Wave",
+     "face": "Grin"
+    },
+    {
+     "role": "mia",
+     "at": [
+      0.9,
+      0.02,
+      10
+     ],
+     "look": "hero",
+     "act": "Idle",
+     "face": "Side Eye"
+    }
+   ]
+  },
+  {
+   "at": "I wave at",
+   "set": "street",
+   "camera": {
+    "preset": "close",
+    "subject": "hero",
+    "toward": [
+     -3,
+     0,
+     30
+    ]
+   },
+   "actors": [
+    {
+     "role": "hero",
+     "at": [
+      -0.8,
+      0.02,
+      10
+     ],
+     "look": [
+      -3,
+      0,
+      30
+     ],
+     "act": "Idle",
+     "face": "Grin"
+    },
+    {
+     "role": "mia",
+     "at": [
+      0.9,
+      0.02,
+      10
+     ],
+     "look": "hero",
+     "act": "Idle",
+     "face": "Side Eye"
+    }
+   ]
+  },
+  {
+   "at": "Mia says",
+   "set": "street",
+   "camera": {
+    "preset": "close",
+    "subject": "mia",
+    "toward": [
+     3,
+     0,
+     30
+    ]
+   },
+   "actors": [
+    {
+     "role": "hero",
+     "at": [
+      -0.8,
+      0.02,
+      10
+     ],
+     "look": "mia",
+     "act": "Idle",
+     "face": "Happy"
+    },
+    {
+     "role": "mia",
+     "at": [
+      0.9,
+      0.02,
+      10
+     ],
+     "look": [
+      3,
+      0,
+      30
+     ],
+     "act": "Idle",
+     "face": "Confused"
+    }
+   ]
+  },
+  {
+   "at": "Today",
+   "set": "street",
+   "camera": {
+    "two_shot": [
+     "hero",
+     "mia"
+    ],
+    "toward": [
+     0,
+     0,
+     30
+    ],
+    "distance": 2.7
+   },
+   "actors": [
+    {
+     "role": "hero",
+     "at": [
+      -0.8,
+      0.02,
+      10
+     ],
+     "look": [
+      0,
+      0,
+      30
+     ],
+     "act": "Idle",
+     "face": "Surprised"
+    },
+    {
+     "role": "mia",
+     "at": [
+      0.9,
+      0.02,
+      10
+     ],
+     "look": [
+      0,
+      0,
+      30
+     ],
+     "act": "Wave",
+     "face": "Happy"
+    }
+   ]
+  }
+ ]
+}

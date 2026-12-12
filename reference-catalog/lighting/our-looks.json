@@ -1,0 +1,1027 @@
+{
+  "id": "liam",
+  "note": "lighting measurements, not a character",
+  "measure": "brightness, saturation, warmth; [street frame, classroom frame]",
+  "looks": {
+    "Blue Sky Day | Reference": [
+      [
+        26.2,
+        0.82,
+        1.4
+      ],
+      [
+        61.8,
+        0.45,
+        17.8
+      ]
+    ],
+    "Blue Sky Day | Hollywood": [
+      [
+        27.1,
+        0.5,
+        -0.4
+      ],
+      [
+        63.9,
+        0.39,
+        14.7
+      ]
+    ],
+    "Blue Sky Day | Night Glow": [
+      [
+        28.2,
+        0.82,
+        2.1
+      ],
+      [
+        64.9,
+        0.46,
+        19.5
+      ]
+    ],
+    "Roblox Day | Reference": [
+      [
+        28.7,
+        0.79,
+        8.1
+      ],
+      [
+        62.1,
+        0.46,
+        18.4
+      ]
+    ],
+    "Roblox Day | Hollywood": [
+      [
+        29.8,
+        0.48,
+        5.1
+      ],
+      [
+        64.3,
+        0.39,
+        15.2
+      ]
+    ],
+    "Roblox Day | Night Glow": [
+      [
+        30.7,
+        0.8,
+        9.4
+      ],
+      [
+        65.2,
+        0.46,
+        20.2
+      ]
+    ],
+    "Daylight | Reference": [
+      [
+        32.2,
+        0.71,
+        4.1
+      ],
+      [
+        63.9,
+        0.44,
+        17.2
+      ]
+    ],
+    "Daylight | Hollywood": [
+      [
+        33.6,
+        0.4,
+        2.6
+      ],
+      [
+        66.1,
+        0.38,
+        14.5
+      ]
+    ],
+    "Daylight | Night Glow": [
+      [
+        34.3,
+        0.71,
+        4.8
+      ],
+      [
+        66.9,
+        0.44,
+        18.9
+      ]
+    ],
+    "Clear Day | Reference": [
+      [
+        30,
+        0.76,
+        2.9
+      ],
+      [
+        64.8,
+        0.43,
+        16.1
+      ]
+    ],
+    "Clear Day | Hollywood": [
+      [
+        31.2,
+        0.44,
+        1.4
+      ],
+      [
+        66.9,
+        0.37,
+        13.7
+      ]
+    ],
+    "Clear Day | Night Glow": [
+      [
+        32,
+        0.77,
+        3.6
+      ],
+      [
+        67.8,
+        0.43,
+        17.5
+      ]
+    ],
+    "Mountain Day | Reference": [
+      [
+        29.3,
+        0.76,
+        7.1
+      ],
+      [
+        64.6,
+        0.44,
+        17.8
+      ]
+    ],
+    "Mountain Day | Hollywood": [
+      [
+        30.5,
+        0.41,
+        4.5
+      ],
+      [
+        66.8,
+        0.37,
+        15
+      ]
+    ],
+    "Mountain Day | Night Glow": [
+      [
+        31.3,
+        0.77,
+        8.2
+      ],
+      [
+        67.7,
+        0.44,
+        19.4
+      ]
+    ],
+    "Riverside Sunset | Reference": [
+      [
+        28,
+        0.78,
+        12.5
+      ],
+      [
+        61.3,
+        0.48,
+        20.8
+      ]
+    ],
+    "Riverside Sunset | Hollywood": [
+      [
+        29,
+        0.36,
+        8.8
+      ],
+      [
+        63.4,
+        0.4,
+        17
+      ]
+    ],
+    "Riverside Sunset | Night Glow": [
+      [
+        30.1,
+        0.78,
+        14.4
+      ],
+      [
+        64.3,
+        0.49,
+        22.7
+      ]
+    ],
+    "Autumn Sunrise | Reference": [
+      [
+        26,
+        0.78,
+        11
+      ],
+      [
+        55.4,
+        0.49,
+        15.6
+      ]
+    ],
+    "Autumn Sunrise | Hollywood": [
+      [
+        27.3,
+        0.5,
+        7.6
+      ],
+      [
+        57.3,
+        0.43,
+        12.3
+      ]
+    ],
+    "Autumn Sunrise | Night Glow": [
+      [
+        27.9,
+        0.79,
+        12.7
+      ],
+      [
+        58.2,
+        0.49,
+        17.1
+      ]
+    ],
+    "Winter Overcast | Reference": [
+      [
+        22.1,
+        0.76,
+        4.1
+      ],
+      [
+        52.1,
+        0.48,
+        13.5
+      ]
+    ],
+    "Winter Overcast | Hollywood": [
+      [
+        23.3,
+        0.58,
+        1.9
+      ],
+      [
+        53.8,
+        0.43,
+        10.4
+      ]
+    ],
+    "Winter Overcast | Night Glow": [
+      [
+        23.7,
+        0.77,
+        4.6
+      ],
+      [
+        54.9,
+        0.49,
+        14.9
+      ]
+    ],
+    "Winter Sunrise | Reference": [
+      [
+        21.7,
+        0.8,
+        0.8
+      ],
+      [
+        57.3,
+        0.45,
+        12.6
+      ]
+    ],
+    "Winter Sunrise | Hollywood": [
+      [
+        22.7,
+        0.57,
+        -0.7
+      ],
+      [
+        59.3,
+        0.4,
+        10.4
+      ]
+    ],
+    "Winter Sunrise | Night Glow": [
+      [
+        23.3,
+        0.8,
+        1
+      ],
+      [
+        60.3,
+        0.46,
+        13.9
+      ]
+    ],
+    "Forest Sunset | Reference": [
+      [
+        20.3,
+        0.81,
+        6.7
+      ],
+      [
+        52.8,
+        0.47,
+        11.5
+      ]
+    ],
+    "Forest Sunset | Hollywood": [
+      [
+        21.3,
+        0.57,
+        3.4
+      ],
+      [
+        54.7,
+        0.42,
+        9
+      ]
+    ],
+    "Forest Sunset | Night Glow": [
+      [
+        21.9,
+        0.81,
+        7.5
+      ],
+      [
+        55.7,
+        0.48,
+        12.6
+      ]
+    ],
+    "Sunset | Reference": [
+      [
+        31.3,
+        0.75,
+        11.6
+      ],
+      [
+        62.1,
+        0.47,
+        19.8
+      ]
+    ],
+    "Sunset | Hollywood": [
+      [
+        32.4,
+        0.35,
+        8
+      ],
+      [
+        64.2,
+        0.39,
+        16.3
+      ]
+    ],
+    "Sunset | Night Glow": [
+      [
+        33.4,
+        0.75,
+        13.2
+      ],
+      [
+        65,
+        0.47,
+        21.6
+      ]
+    ],
+    "Roblox Storm | Reference": [
+      [
+        13.8,
+        0.77,
+        -2.5
+      ],
+      [
+        55.3,
+        0.44,
+        9
+      ]
+    ],
+    "Roblox Storm | Hollywood": [
+      [
+        14.8,
+        0.79,
+        -5
+      ],
+      [
+        57.3,
+        0.39,
+        7.5
+      ]
+    ],
+    "Roblox Storm | Night Glow": [
+      [
+        15.2,
+        0.91,
+        -3
+      ],
+      [
+        58.3,
+        0.45,
+        10
+      ]
+    ],
+    "Blue Night | Reference": [
+      [
+        7.2,
+        0.96,
+        -11.6
+      ],
+      [
+        49.4,
+        0.41,
+        5.3
+      ]
+    ],
+    "Blue Night | Hollywood": [
+      [
+        8.5,
+        0.91,
+        -12.8
+      ],
+      [
+        45.2,
+        0.41,
+        2.4
+      ]
+    ],
+    "Blue Night | Night Glow": [
+      [
+        7.5,
+        0.92,
+        -9.6
+      ],
+      [
+        56.4,
+        0.33,
+        3.9
+      ]
+    ],
+    "Blue Night Storm | Reference": [
+      [
+        7.3,
+        0.95,
+        -11.6
+      ],
+      [
+        49,
+        0.41,
+        5.6
+      ]
+    ],
+    "Blue Night Storm | Hollywood": [
+      [
+        8.6,
+        0.9,
+        -12.9
+      ],
+      [
+        44.8,
+        0.41,
+        2.7
+      ]
+    ],
+    "Blue Night Storm | Night Glow": [
+      [
+        7.7,
+        0.9,
+        -9.8
+      ],
+      [
+        56,
+        0.33,
+        4.3
+      ]
+    ],
+    "Storm Horror | Reference": [
+      [
+        7.3,
+        0.72,
+        -1.1
+      ],
+      [
+        46.3,
+        0.51,
+        12.1
+      ]
+    ],
+    "Storm Horror | Hollywood": [
+      [
+        8.8,
+        0.84,
+        -4.2
+      ],
+      [
+        47.9,
+        0.44,
+        8.6
+      ]
+    ],
+    "Storm Horror | Night Glow": [
+      [
+        8.4,
+        0.88,
+        -1.8
+      ],
+      [
+        49,
+        0.52,
+        13.3
+      ]
+    ],
+    "Night Storm | Reference": [
+      [
+        14,
+        0.77,
+        -2.4
+      ],
+      [
+        55.3,
+        0.44,
+        9
+      ]
+    ],
+    "Night Storm | Hollywood": [
+      [
+        15.1,
+        0.78,
+        -4.9
+      ],
+      [
+        57.3,
+        0.39,
+        7.5
+      ]
+    ],
+    "Night Storm | Night Glow": [
+      [
+        15.5,
+        0.9,
+        -3
+      ],
+      [
+        58.3,
+        0.45,
+        10
+      ]
+    ],
+    "Night | Reference": [
+      [
+        8.5,
+        0.94,
+        -3.6
+      ],
+      [
+        49.9,
+        0.46,
+        8.7
+      ]
+    ],
+    "Night | Hollywood": [
+      [
+        10.1,
+        0.88,
+        -7
+      ],
+      [
+        51.8,
+        0.4,
+        6.5
+      ]
+    ],
+    "Night | Night Glow": [
+      [
+        9.8,
+        0.95,
+        -5.4
+      ],
+      [
+        52.7,
+        0.47,
+        9.7
+      ]
+    ],
+    "Overcast Rain | Reference": [
+      [
+        24,
+        0.72,
+        2.3
+      ],
+      [
+        57,
+        0.45,
+        12.6
+      ]
+    ],
+    "Overcast Rain | Hollywood": [
+      [
+        25.1,
+        0.52,
+        0.1
+      ],
+      [
+        59,
+        0.39,
+        10.4
+      ]
+    ],
+    "Overcast Rain | Night Glow": [
+      [
+        25.7,
+        0.72,
+        2.5
+      ],
+      [
+        59.9,
+        0.45,
+        14
+      ]
+    ],
+    "Hospital Dim | Reference": [
+      [
+        17.9,
+        0.74,
+        4.6
+      ],
+      [
+        48.7,
+        0.5,
+        14.3
+      ]
+    ],
+    "Hospital Dim | Hollywood": [
+      [
+        19.1,
+        0.62,
+        1.3
+      ],
+      [
+        50.6,
+        0.43,
+        10.7
+      ]
+    ],
+    "Hospital Dim | Night Glow": [
+      [
+        19.3,
+        0.75,
+        5.1
+      ],
+      [
+        51.5,
+        0.51,
+        15.8
+      ]
+    ],
+    "Moonlit Memory | Reference": [
+      [
+        7.4,
+        0.93,
+        -9.2
+      ],
+      [
+        47.3,
+        0.47,
+        8.5
+      ]
+    ],
+    "Moonlit Memory | Hollywood": [
+      [
+        8.6,
+        0.85,
+        -10.9
+      ],
+      [
+        49.1,
+        0.41,
+        5.9
+      ]
+    ],
+    "Moonlit Memory | Night Glow": [
+      [
+        8.7,
+        0.95,
+        -12.3
+      ],
+      [
+        49.9,
+        0.48,
+        9.4
+      ]
+    ],
+    "Interior Day | Reference": [
+      [
+        24.5,
+        0.84,
+        2.1
+      ],
+      [
+        59.4,
+        0.47,
+        18.7
+      ]
+    ],
+    "Interior Day | Hollywood": [
+      [
+        25.3,
+        0.49,
+        0.3
+      ],
+      [
+        61.5,
+        0.41,
+        15.3
+      ]
+    ],
+    "Interior Day | Night Glow": [
+      [
+        26.5,
+        0.84,
+        2.9
+      ],
+      [
+        62.4,
+        0.48,
+        20.5
+      ]
+    ],
+    "Interior Warm | Reference": [
+      [
+        17.1,
+        0.89,
+        11.6
+      ],
+      [
+        50.2,
+        0.57,
+        21.7
+      ]
+    ],
+    "Interior Warm | Hollywood": [
+      [
+        17.7,
+        0.49,
+        7
+      ],
+      [
+        51.8,
+        0.46,
+        16.6
+      ]
+    ],
+    "Interior Warm | Night Glow": [
+      [
+        19,
+        0.9,
+        13.3
+      ],
+      [
+        53,
+        0.58,
+        23.8
+      ]
+    ],
+    "City Neon | Reference": [
+      [
+        11.1,
+        0.91,
+        -8.5
+      ],
+      [
+        52.5,
+        0.44,
+        5.7
+      ]
+    ],
+    "City Neon | Hollywood": [
+      [
+        12,
+        0.79,
+        -10.3
+      ],
+      [
+        54.3,
+        0.39,
+        4.7
+      ]
+    ],
+    "City Neon | Night Glow": [
+      [
+        12.7,
+        0.91,
+        -10.3
+      ],
+      [
+        55.4,
+        0.44,
+        6.3
+      ]
+    ]
+  },
+  "trial": {
+    "A dim neutral": {
+      "target": [
+        32.7,
+        0.38,
+        2.8
+      ],
+      "lighting": "Overcast Rain",
+      "plain": [
+        26.4,
+        0.65,
+        -8.4
+      ],
+      "plainDist": 1.62,
+      "best": {
+        "d": 0.35,
+        "grade": {
+          "exposure": 1.8,
+          "saturation": 0.5,
+          "warm": 0.1
+        },
+        "got": [
+          35.8,
+          0.41,
+          -1.4
+        ]
+      }
+    },
+    "B bright warm day": {
+      "target": [
+        54.8,
+        0.49,
+        21.3
+      ],
+      "lighting": "Blue Sky Day",
+      "plain": [
+        31,
+        0.73,
+        -6.8
+      ],
+      "plainDist": 2.58,
+      "best": {
+        "d": 0.4,
+        "grade": {
+          "exposure": 3.5,
+          "saturation": 1,
+          "warm": 0.35
+        },
+        "got": [
+          54.3,
+          0.5,
+          14.6
+        ]
+      }
+    },
+    "C bright pale day": {
+      "target": [
+        54.5,
+        0.3,
+        3.4
+      ],
+      "lighting": "Winter Overcast",
+      "plain": [
+        25,
+        0.72,
+        -4.3
+      ],
+      "plainDist": 2.94,
+      "best": {
+        "d": 0.19,
+        "grade": {
+          "exposure": 5,
+          "saturation": 0.5,
+          "warm": 0.1
+        },
+        "got": [
+          52.3,
+          0.32,
+          2.2
+        ]
+      }
+    },
+    "D dim warm glow": {
+      "target": [
+        33.7,
+        0.68,
+        21.9
+      ],
+      "lighting": "Sunset",
+      "plain": [
+        35.1,
+        0.7,
+        3.9
+      ],
+      "plainDist": 1.07,
+      "best": {
+        "d": 0.61,
+        "grade": {
+          "exposure": 1.3,
+          "saturation": 0.75,
+          "warm": 0.35
+        },
+        "got": [
+          39.9,
+          0.67,
+          14.1
+        ]
+      }
+    },
+    "E dark blue night": {
+      "target": [
+        18.2,
+        0.62,
+        -3.5
+      ],
+      "lighting": "Night Storm",
+      "plain": [
+        16.5,
+        0.86,
+        -13.3
+      ],
+      "plainDist": 1.39,
+      "best": {
+        "d": 0.24,
+        "grade": {
+          "exposure": 1.3,
+          "saturation": 0.5,
+          "warm": 0.1
+        },
+        "got": [
+          17.1,
+          0.65,
+          -6.3
+        ]
+      }
+    },
+    "F blue tint": {
+      "target": [
+        40.5,
+        0.68,
+        -12.8
+      ],
+      "lighting": "Blue Night",
+      "plain": [
+        7.7,
+        0.94,
+        -22.5
+      ],
+      "plainDist": 2.57,
+      "best": {
+        "d": 1.11,
+        "grade": {
+          "exposure": 5,
+          "saturation": 0.5,
+          "warm": 0.35
+        },
+        "got": [
+          23.8,
+          0.64,
+          -16.4
+        ]
+      }
+    },
+    "G golden": {
+      "target": [
+        50.9,
+        0.75,
+        39.7
+      ],
+      "lighting": "Sunset",
+      "plain": [
+        35.1,
+        0.7,
+        3.9
+      ],
+      "plainDist": 2.35,
+      "best": {
+        "d": 1.25,
+        "grade": {
+          "exposure": 3.5,
+          "saturation": 1.5,
+          "warm": 0.35
+        },
+        "got": [
+          60.3,
+          0.68,
+          22.2
+        ]
+      }
+    }
+  },
+  "name": "zz-our-looks"
+}

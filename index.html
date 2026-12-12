@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Editor</title>
+<style>
+  @font-face{font-family:Poppins;font-weight:700;src:url(/fonts/Poppins-Bold.ttf)}
+  html,body{margin:0;height:100%;background:#15161a;color:#e8e8ec;font:13px system-ui;overflow:hidden}
+  body{display:flex;flex-direction:column}
+  header{display:flex;align-items:center;gap:12px;padding:8px 16px} header b{font-size:14px} header span{color:#9a9ba6}
+  header nav{margin-left:auto;display:flex;gap:14px} header a{color:#9a9ba6}
+  main{flex:1;min-height:0;display:flex;gap:12px;padding:0 16px}
+  #view{flex:1;min-width:0;display:flex;justify-content:center;align-items:center}
+  #view canvas{max-height:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}
+  #view.picking canvas{cursor:crosshair;outline:2px solid #ffcf5a}
+  #panel{width:270px;flex:none;overflow:auto;padding-bottom:8px}
+  h3{margin:14px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#9a9ba6;font-weight:600} h3:first-child{margin-top:0}
+  label{display:flex;align-items:center;gap:6px;margin-bottom:5px} label>span{width:82px;flex:none;color:#9a9ba6}
+  input,select,textarea{font:inherit;flex:1;min-width:0;box-sizing:border-box;padding:4px 6px;background:#26272e;color:inherit;border:1px solid #3a3b44;border-radius:5px}
+  textarea{width:100%;height:110px;resize:vertical} input[type=range]{padding:0}
+  button{font:inherit;padding:5px 11px;border-radius:6px;border:1px solid #444;background:#26272e;color:inherit;cursor:pointer}
+  button:disabled{opacity:.4;cursor:default} .hint{color:#9a9ba6;margin:4px 0 8px}
+  .check{padding:4px 6px;margin-bottom:3px;border-radius:5px;background:#26272e;cursor:pointer;border-left:3px solid #9a9ba6} .check.problem{border-left-color:#ff7b7b}
+  #error{color:#ff7b7b;white-space:pre-wrap;padding:4px 16px 0;min-height:0}
+  #bar{display:flex;align-items:center;gap:8px;padding:8px 16px} #time{font-variant-numeric:tabular-nums;margin:0 6px} #saved{color:#9a9ba6;margin-left:auto}
+  #timeline{flex:none;max-height:32vh;margin:0 16px 12px;background:#1d1e24;border-radius:8px;user-select:none;overflow:auto}
+  #tl{position:relative;min-width:100%} #shots,#words{position:sticky;z-index:4;background:#1d1e24} #shots{top:0} #words{bottom:0}
+  #zoom{flex:none;width:110px}
+  .row{position:relative;height:26px;margin:4px 0} .row>i{position:absolute;left:4px;top:5px;font-style:normal;font-size:10px;color:#666;pointer-events:none;z-index:1}
+  #shots{height:30px;margin-top:6px} #words{height:20px;cursor:pointer}
+  .shot{position:absolute;top:0;bottom:0;box-sizing:border-box;border-radius:5px;background:#34507a;border:1px solid #1d1e24;padding:6px;white-space:nowrap;overflow:hidden;font-size:12px;cursor:pointer}
+  .shot.now{background:#4f7fd0} .shot.sel{outline:2px solid #ffcf5a;outline-offset:-2px;z-index:1}
+  .shot b{position:absolute;left:0;top:0;bottom:0;width:7px;cursor:ew-resize}
+  .key{position:absolute;top:5px;width:12px;height:12px;margin-left:-6px;transform:rotate(45deg);background:#7fd08a;border:1px solid #15161a;box-sizing:border-box;cursor:pointer;z-index:2}
+  .key.sel{background:#ffcf5a} .key.prop{background:#e0a35a} .key.snd{background:#5ab0e0;border-radius:50%;transform:none}
+  .gfx{position:absolute;top:3px;bottom:3px;box-sizing:border-box;border-radius:4px;background:#7a4fb0;padding:2px 5px;white-space:nowrap;overflow:hidden;font-size:11px;cursor:pointer;min-width:8px} .gfx.sel{outline:2px solid #ffcf5a}
+  .word{position:absolute;top:0;bottom:0;box-sizing:border-box;border-left:1px solid #555;padding:2px 0 0 3px;white-space:nowrap;overflow:hidden;color:#9a9ba6;font-size:11px}
+  .word.now{color:#fff;border-color:#fff}
+  #head{position:absolute;top:0;bottom:0;width:2px;background:#ff5a5a;pointer-events:none;z-index:3}
+</style></head>
+<body>
+<header><b id="title">Editor</b><span id="sub"></span><nav><select id="episode" title="episode"></select><a href="/characters.html">characters</a><a href="/sets.html">sets</a></nav></header>
+<main><div id="view"></div><div id="panel"></div></main>
+<div id="error"></div>
+<div id="bar"><button id="play">Play</button><span id="time"></span>
+  <button id="addShot" title="Cut to a new shot at the playhead">+ Shot</button><button id="addKey" title="Add an action at the playhead">+ Action</button><button id="addGraphic" title="Add an on-screen graphic at the playhead">+ Graphic</button><button id="addSound" title="Add a sound effect at the playhead">+ Sound</button>
+  <button id="del" title="Delete the selected shot or action">Delete</button><button id="undo" title="Undo (⌘Z)">Undo</button>
+  <button id="check" title="Look for blocked, out-of-frame and back-of-head shots">Check shots</button><button id="style" title="Re-cut to the pace and camera moves measured on the reference videos">Reference style</button><button id="mute" title="Music and sound effects in the preview">Sound on</button><label style="margin:0" title="Timeline zoom (also ⌘ or Ctrl + scroll on the timeline)">Zoom <input id="zoom" type="range" min="1" max="40" step="0.5" value="1"></label><span id="saved"></span></div>
+<div id="timeline"><div id="tl"><div class="row" id="shots"></div><div id="tracks"></div><div class="row" id="words"></div><div id="head"></div></div></div>
+<script type="module" src="/src/editor-page.js"></script>
+</body></html>

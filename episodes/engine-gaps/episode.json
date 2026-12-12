@@ -1,0 +1,55 @@
+{
+ "id": "engine-gaps", "title": "Engine gaps test (2026-12-11)",
+ "script": "One the camera follows a prop. Two the creature moves its arms and flails. Three the door swings and the sheep sways. Four a crowd of kids. Five he rides on its back. Six lightning then the lamps flicker and go out. Seven a flashback and the night is readable.",
+ "timing": { "mode": "draft", "wpm": 120 },
+ "look": { "lighting": "Blue Night", "grade": "Reference", "quality": "Balanced", "style": "plus", "fx": { "fill": 1 } },
+ "sets": { "factory": { "dir": "toy-factory", "light": "Blue Night" } },
+ "cast": { "hero": { "character": "hero", "at": [-2.2, 0.03, 8], "ry": 0 }, "mia": { "character": "mia", "at": [2.4, 0.03, 8.5], "ry": 0 } },
+ "props": {
+  "creature": { "id": "lullaby-body", "at": [0, 0.03, 3], "ry": 0 },
+  "armR": { "shape": "box", "size": [0.16, 1.5, 0.16], "color": "#efe9dc", "on": "creature", "offset": [-0.5, 3.0, 0], "pivot": [0, 1.5, 0] },
+  "armL": { "shape": "box", "size": [0.16, 1.5, 0.16], "color": "#efe9dc", "on": "creature", "offset": [0.5, 3.0, 0], "pivot": [0, 1.5, 0] },
+  "door": { "part": "door", "set": "factory", "hinge": "left" },
+  "sheep": { "id": "plush-sheep", "h": 0.7, "at": [-1.6, 3.2, 9], "pivot": [0, 0.7, 0], "sway": { "angle": 0.35, "period": 1.8, "axis": "z" }, "aim": -0.35 },
+  "kids": { "crowd": ["hero", "mia"], "count": 30, "area": [7, 4], "set": "factory", "at": [0, 0.03, 9], "ry": 3.14159, "bob": 0.06, "visible": false }
+ },
+ "keys": [
+  { "at": 0.5, "prop": "creature", "to": [3, 0.03, 4], "dur": 3, "linear": true },
+  { "at": "two the creature", "prop": "creature", "to": [0, 0.03, 3], "dur": 0.6 },
+  { "at": "two the creature", "prop": "armR", "rot": [-1.5, 0, 0], "dur": 0.5 },
+  { "at": "moves its arms", "prop": "armL", "rot": [-2.6, 0, 0.3], "dur": 0.5 },
+  { "at": "and flails", "prop": "armR", "sway": { "angle": 0.9, "period": 0.3, "axis": "x" } },
+  { "at": "and flails", "prop": "armL", "sway": { "angle": 0.9, "period": 0.26, "axis": "x" } },
+  { "at": "three the door", "prop": "armR", "sway": null, "rot": [0, 0, 0] },
+  { "at": "three the door", "prop": "armL", "sway": null, "rot": [0, 0, 0] },
+  { "at": "three the door", "prop": "door", "rot": [0, 1.3, 0], "dur": 1.2 },
+  { "at": "four a crowd", "prop": "kids", "visible": true },
+  { "at": "four a crowd", "prop": "door", "rot": [0, 0, 0], "dur": 0.1 },
+  { "at": "four a crowd", "who": "hero", "place": [-5, 0.03, 6] },
+  { "at": "four a crowd", "who": "mia", "place": [5, 0.03, 6] },
+  { "at": "five he rides", "prop": "kids", "visible": false },
+  { "at": "five he rides", "who": "hero", "ride": "creature", "pose": { "rAf": 1.5, "lAf": 1.5, "rAo": -0.35, "lAo": -0.35, "rEl": 0.9, "lEl": 0.9, "rLf": 0.7, "lLf": 0.7, "lean": 0.15 }, "face": "determined" },
+  { "at": "five he rides", "prop": "creature", "to": [-2, 0.03, 5], "dur": 3, "ry": 0.8 },
+  { "at": "six lightning", "who": "hero", "ride": null, "place": [-2.2, 0.03, 8], "pose": "idle" },
+  { "at": "six lightning", "prop": "creature", "place": [0, 0.03, 3], "ry": 0 }
+ ],
+ "lights": [
+  { "at": "lightning then", "type": "flash", "dur": 0.14 },
+  { "at": "the lamps flicker", "until": "and go out", "type": "flicker", "rate": 12, "low": 0.35 },
+  { "at": "and go out", "type": "lamps", "to": 0, "dur": 0.3 },
+  { "at": "and go out", "type": "exposure", "to": 0.55, "dur": 0.4 },
+  { "at": "seven a flashback", "type": "lamps", "to": 1, "dur": 0.1 },
+  { "at": "seven a flashback", "type": "exposure", "to": 1, "dur": 0.1 }
+ ],
+ "shots": [
+  { "at": 0, "set": "factory", "on": "creature", "dist": 9, "yaw": 0.3, "pitch": 0.05, "move": "push" },
+  { "at": "two the creature", "set": "factory", "on": "creature", "dist": 7, "yaw": 0.5, "pitch": 0.02, "move": "creep" },
+  { "at": "three the door", "set": "factory", "point": [0, 2.4, 13], "dist": 10, "yaw": 0.3, "pitch": 0.05, "move": "push" },
+  { "at": "and the sheep", "set": "factory", "on": "sheep", "dist": 3.5, "yaw": 0.2, "pitch": 0, "move": "push", "worldYaw": true },
+  { "at": "four a crowd", "set": "factory", "point": [0, 1.2, 9], "dist": 11, "yaw": 3.14, "pitch": 0.3, "move": "craneUp" },
+  { "at": "five he rides", "set": "factory", "on": "creature", "dist": 9, "yaw": 2.4, "pitch": 0.12, "move": "creep" },
+  { "at": "six lightning", "set": "factory", "on": "hero", "dist": 3.6, "yaw": 0.2, "move": "push" },
+  { "at": "seven a flashback", "set": "factory", "on": "mia", "dist": 3.4, "yaw": -0.2, "move": "push", "tone": "flashback" },
+  { "at": "and the night", "set": "factory", "on": "hero", "dist": 3.4, "yaw": 0.2, "move": "push" }
+ ]
+}

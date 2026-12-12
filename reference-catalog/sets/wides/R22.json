@@ -1,0 +1,110 @@
+{
+ "video": "R22",
+ "shots": 155,
+ "location_labels": [
+  [
+   "classroom",
+   45
+  ],
+  [
+   "school hallway",
+   20
+  ],
+  [
+   "pastel background",
+   13
+  ],
+  [
+   "front porch",
+   13
+  ],
+  [
+   "bedroom",
+   12
+  ],
+  [
+   "sushi restaurant",
+   10
+  ],
+  [
+   "front lawn",
+   8
+  ],
+  [
+   "outdoor patio",
+   6
+  ],
+  [
+   "classroom whiteboard",
+   5
+  ],
+  [
+   "house steps",
+   4
+  ],
+  [
+   "principal's office",
+   2
+  ],
+  [
+   "living room",
+   2
+  ],
+  [
+   "japanese classroom sign",
+   2
+  ],
+  [
+   "room with pale walls",
+   1
+  ],
+  [
+   "birth",
+   1
+  ],
+  [
+   "party room",
+   1
+  ],
+  [
+   "soft pastel background",
+   1
+  ],
+  [
+   "cafeteria",
+   1
+  ],
+  [
+   "bedroom doorway",
+   1
+  ],
+  [
+   "classroom, afternoon",
+   1
+  ],
+  [
+   "suburban house",
+   1
+  ],
+  [
+   "suburban driveway",
+   1
+  ],
+  [
+   "grass lawn",
+   1
+  ],
+  [
+   "outdoor table",
+   1
+  ],
+  [
+   "suburban street",
+   1
+  ],
+  [
+   "suburban front yard",
+   1
+  ]
+ ]
+}

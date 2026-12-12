@@ -1,0 +1,3005 @@
+{
+ "id": "ep3",
+ "title": "ep3 (provisional): get well cards",
+ "script": "In this world, nobody signs a get well card. Sign one, and they do get well. Whatever they had is yours to keep. Shops hide the cards behind the counter, next to the fireworks. My teacher signed one for her husband and wore his broken leg for six weeks. A boy in my class signed one for his dog. He limps now. The dog looks great. I lived with my Nana. Nana was 104 and walked three miles before breakfast. I was twelve, with a bad hip, a stiff neck and reading glasses. Nana said I sat wrong. Nana never signed anything. She owned a rubber stamp with her name on it, for the bank, for school, for everything. But every Sunday we wrote birthday cards for her friends. She folded each one shut, and I signed where her finger pointed. Her friends had a lot of birthdays. One Sunday the glue was still wet, so I peeled a card open. It was not a birthday card. On the front, a teddy bear with a bandage. Inside, two words in her writing. For Nana. Her desk drawer held 611 more, each one signed by me. The oldest were in crayon. So I quit signing. Cards, homework, even tests. My teacher gave me eleven zeros. Then a delivery man held out a slip to sign. My name was on it before I saw the bandaged teddy on the back. My left knee went that night. After that I wore oven mitts to answer the door. Without her Sunday cards, Nana got old fast. Three miles became the porch. The porch became her chair. All 104 years were landing at once. That gave me an idea. The rule works on anyone who signs. Spending all my savings, I bought one card and addressed it to myself. I folded it shut, the way she taught me. School trip, I said. Sign here. Nana smiled and opened her drawer. Thunk. The stamp. It has to be your own hand, she said. Why else would I own this? Still, she was too weak to trick me again. Two more Sundays went by with no card. My hip stopped clicking. I thought it was over. On Monday a taxi dropped off a small boy with one suitcase. This is Theo, Nana said from her chair. He is six, and he is learning to write his name. Theo waved at me with a crayon. That Sunday she folded a card shut and put one finger on it. Theo reached for it. I took the pen first. Nana is 109 now, and she is back to three miles. I sign every Sunday, and Theo still thinks they are birthday cards.",
+ "timing": {
+  "mode": "draft",
+  "wpm": 165
+ },
+ "look": {
+  "lighting": "Blue Sky Day",
+  "grade": "Reference",
+  "quality": "Balanced"
+ },
+ "sound": {
+  "music": "background_loop",
+  "under": 12
+ },
+ "sets": {
+  "street": {
+   "dir": "suburban-autumn",
+   "light": "Blue Sky Day"
+  },
+  "dining": {
+   "dir": "home-dining",
+   "light": "Sunset"
+  },
+  "class": {
+   "dir": "classroom",
+   "light": "Daylight"
+  }
+ },
+ "cast": {
+  "me": {
+   "id": "liam",
+   "hair": "hair-blond-short-spiky",
+   "outfit": "look-preppy",
+   "scale": 0.85,
+   "set": "street",
+   "at": [
+    0,
+    -30,
+    0
+   ]
+  },
+  "nana": {
+   "id": "priya",
+   "outfit": "look-senior",
+   "set": "street",
+   "at": [
+    0,
+    -30,
+    0
+   ]
+  },
+  "theo": {
+   "id": "noah",
+   "outfit": "look-streetwear",
+   "scale": 0.7,
+   "set": "street",
+   "at": [
+    0,
+    -30,
+    0
+   ]
+  },
+  "teacher": {
+   "id": "maya",
+   "set": "class",
+   "at": [
+    0,
+    -30,
+    0
+   ]
+  },
+  "kid": {
+   "id": "brock",
+   "scale": 0.85,
+   "set": "street",
+   "at": [
+    7.3,
+    0.1,
+    26
+   ],
+   "ry": -1.5707963267948966
+  },
+  "courier": {
+   "id": "ellis",
+   "set": "street",
+   "at": [
+    7.3,
+    0.1,
+    24.6
+   ],
+   "ry": -1.5707963267948966
+  }
+ },
+ "props": {
+  "kidCard": {
+   "id": "card-front",
+   "hold": "kid",
+   "hand": "right"
+  },
+  "kidPen": {
+   "id": "pen-blue",
+   "hold": "kid",
+   "hand": "left",
+   "visible": false
+  },
+  "ache": {
+   "id": "ache-glow",
+   "h": 0.7,
+   "set": "street",
+   "at": [
+    6.8,
+    0.95,
+    24.6
+   ]
+  },
+  "dog": {
+   "id": "golden-dog-guardian",
+   "h": 0.9,
+   "set": "street",
+   "at": [
+    0,
+    -30,
+    0
+   ],
+   "ry": -1.5707963267948966
+  },
+  "fireworks": {
+   "id": "fireworks-box",
+   "set": "street",
+   "at": [
+    22.6,
+    1.24,
+    -90.4
+   ],
+   "ry": 3.141592653589793
+  },
+  "shopCards": {
+   "id": "card-pile",
+   "h": 0.45,
+   "set": "street",
+   "at": [
+    21.3,
+    1.24,
+    -90.9
+   ]
+  },
+  "shopCard": {
+   "id": "card-folded",
+   "set": "street",
+   "at": [
+    21.9,
+    1.26,
+    -91.1
+   ],
+   "rot": [
+    -1.5707963267948966,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  "crutch": {
+   "id": "crutch",
+   "hold": "teacher",
+   "hand": "right"
+  },
+  "legCast": {
+   "id": "leg-cast",
+   "set": "street",
+   "at": [
+    7.3,
+    0.1,
+    31.22
+   ],
+   "ry": -1.5707963267948966
+  },
+  "testZero": {
+   "id": "test-paper-zero",
+   "set": "class",
+   "at": [
+    -0.7,
+    1.2,
+    -4
+   ],
+   "visible": false
+  },
+  "glasses": {
+   "id": "glasses-black-round",
+   "h": 0.2,
+   "hold": "me",
+   "hand": "head",
+   "offset": [
+    0,
+    0.02,
+    0.3
+   ]
+  },
+  "cane": {
+   "id": "cane-wood",
+   "hold": "nana",
+   "hand": "right",
+   "visible": false
+  },
+  "taxi": {
+   "id": "taxi-yellow",
+   "set": "street",
+   "at": [
+    0,
+    -30,
+    0
+   ],
+   "ry": 3.141592653589793
+  },
+  "suitcase": {
+   "id": "suitcase-small",
+   "set": "street",
+   "at": [
+    0,
+    -30,
+    0
+   ],
+   "ry": 1.5707963267948966
+  },
+  "parcel": {
+   "id": "present-gold-wide",
+   "h": 0.45,
+   "hold": "courier",
+   "hand": "left",
+   "visible": false
+  },
+  "slip": {
+   "id": "slip-front",
+   "hold": "courier",
+   "hand": "right",
+   "visible": false
+  },
+  "slipBack": {
+   "id": "slip-back",
+   "set": "street",
+   "at": [
+    13.2,
+    0.95,
+    40.95
+   ],
+   "ry": -1.5707963267948966,
+   "visible": false
+  },
+  "mittR": {
+   "id": "oven-mitt",
+   "hold": "me",
+   "hand": "right",
+   "visible": false
+  },
+  "mittL": {
+   "id": "oven-mitt",
+   "hold": "me",
+   "hand": "left",
+   "visible": false
+  },
+  "desk": {
+   "id": "wooden-desk",
+   "set": "dining",
+   "at": [
+    -4.3,
+    0,
+    -2.4
+   ]
+  },
+  "chair": {
+   "id": "nana-armchair",
+   "set": "dining",
+   "at": [
+    3.8,
+    0,
+    -2
+   ],
+   "ry": -1
+  },
+  "stamp": {
+   "id": "name-stamp",
+   "set": "dining",
+   "at": [
+    -4.5,
+    0.82,
+    -2.2
+   ]
+  },
+  "deskPen": {
+   "id": "pen-blue",
+   "set": "dining",
+   "at": [
+    -3.95,
+    0.86,
+    -2.15
+   ],
+   "rot": [
+    0,
+    0,
+    1.5707963267948966
+   ]
+  },
+  "pen": {
+   "id": "pen-blue",
+   "hold": "me",
+   "hand": "right",
+   "visible": false
+  },
+  "folded": {
+   "id": "card-folded",
+   "set": "dining",
+   "at": [
+    0,
+    1.18,
+    0.6
+   ],
+   "rot": [
+    -1.5707963267948966,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  "front": {
+   "id": "card-front",
+   "set": "dining",
+   "at": [
+    0,
+    1.17,
+    0.9
+   ],
+   "visible": false
+  },
+  "inside": {
+   "id": "card-inside",
+   "set": "dining",
+   "at": [
+    0,
+    1.17,
+    0.9
+   ],
+   "visible": false
+  },
+  "stamped": {
+   "id": "card-stamped",
+   "set": "dining",
+   "at": [
+    0,
+    1.18,
+    0.6
+   ],
+   "rot": [
+    -1.5707963267948966,
+    0,
+    0
+   ],
+   "visible": false
+  },
+  "pileA": {
+   "id": "card-pile-small",
+   "set": "dining",
+   "at": [
+    -1.8,
+    1.17,
+    0.7
+   ],
+   "visible": false
+  },
+  "pileB": {
+   "id": "card-pile",
+   "set": "dining",
+   "at": [
+    1.9,
+    1.17,
+    0.8
+   ],
+   "visible": false
+  },
+  "pileC": {
+   "id": "card-pile",
+   "set": "dining",
+   "at": [
+    -2.3,
+    1.17,
+    1.4
+   ],
+   "ry": 0.6,
+   "visible": false
+  },
+  "drawerRow": {
+   "id": "card-drawer-fill",
+   "set": "dining",
+   "at": [
+    -4.3,
+    0.8,
+    -2.45
+   ],
+   "visible": false
+  },
+  "crayonCard": {
+   "id": "card-crayon",
+   "set": "dining",
+   "at": [
+    -3.75,
+    0.8,
+    -1.95
+   ],
+   "ry": 0.5,
+   "visible": false
+  },
+  "heldCard": {
+   "id": "card-folded",
+   "hold": "me",
+   "hand": "right",
+   "visible": false
+  },
+  "nanaStamp": {
+   "id": "name-stamp",
+   "hold": "nana",
+   "hand": "right",
+   "visible": false
+  },
+  "crayon": {
+   "id": "crayon-red",
+   "hold": "theo",
+   "hand": "right",
+   "visible": false
+  }
+ },
+ "keys": [
+  {
+   "at": 0,
+   "who": "kid",
+   "set": "street",
+   "pose": "hold",
+   "face": "worried"
+  },
+  {
+   "at": 0,
+   "who": "courier",
+   "set": "street",
+   "pose": "sad",
+   "face": "pain"
+  },
+  {
+   "at": "sign one and",
+   "prop": "kidPen",
+   "visible": true
+  },
+  {
+   "at": "and they do",
+   "prop": "ache",
+   "to": [
+    6.8,
+    0.9,
+    26
+   ],
+   "dur": 0.8
+  },
+  {
+   "at": "and they do",
+   "who": "courier",
+   "set": "street",
+   "pose": "cheer",
+   "face": "happy"
+  },
+  {
+   "at": "whatever they had",
+   "who": "kid",
+   "set": "street",
+   "pose": "scared",
+   "face": "pain"
+  },
+  {
+   "at": "whatever they had",
+   "prop": "ache",
+   "scale": 1.5,
+   "dur": 0.25
+  },
+  {
+   "at": "yours to keep",
+   "prop": "ache",
+   "scale": 1,
+   "dur": 0.4
+  },
+  {
+   "at": "shops hide the",
+   "who": "kid",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "shops hide the",
+   "who": "courier",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "shops hide the",
+   "prop": "ache",
+   "visible": false
+  },
+  {
+   "at": "shops hide the",
+   "prop": "kidCard",
+   "visible": false
+  },
+  {
+   "at": "shops hide the",
+   "prop": "kidPen",
+   "visible": false
+  },
+  {
+   "at": "my teacher signed",
+   "who": "teacher",
+   "set": "street",
+   "place": [
+    7.3,
+    0.1,
+    31
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "idle",
+   "face": "sad"
+  },
+  {
+   "at": "a boy in my",
+   "who": "teacher",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "a boy in my",
+   "prop": "legCast",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "a boy in my",
+   "who": "kid",
+   "set": "street",
+   "place": [
+    7.3,
+    0.1,
+    26
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "hold",
+   "face": "happy"
+  },
+  {
+   "at": "a boy in my",
+   "prop": "kidCard",
+   "visible": true
+  },
+  {
+   "at": "a boy in my",
+   "prop": "dog",
+   "place": [
+    7.3,
+    0.1,
+    24.5
+   ]
+  },
+  {
+   "at": "he limps now",
+   "who": "kid",
+   "set": "street",
+   "to": [
+    7.3,
+    0.1,
+    28.6
+   ],
+   "dur": 3.2,
+   "pose": {
+    "base": "sneak",
+    "stiff": 1
+   },
+   "face": "pain"
+  },
+  {
+   "at": "he limps now",
+   "prop": "kidCard",
+   "visible": false
+  },
+  {
+   "at": "the dog looks",
+   "prop": "dog",
+   "scale": 1.18,
+   "dur": 0.15
+  },
+  {
+   "at": "looks great",
+   "prop": "dog",
+   "scale": 1,
+   "dur": 0.2
+  },
+  {
+   "at": "i lived with",
+   "who": "kid",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "i lived with",
+   "prop": "dog",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "i lived with",
+   "who": "me",
+   "set": "street",
+   "place": [
+    14,
+    0.52,
+    40.4
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "i lived with",
+   "who": "nana",
+   "set": "street",
+   "place": [
+    14,
+    0.52,
+    41.5
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "nana was 104",
+   "who": "nana",
+   "set": "street",
+   "place": [
+    1.5,
+    0.03,
+    37
+   ],
+   "to": [
+    1.5,
+    0.03,
+    22
+   ],
+   "dur": 6,
+   "pose": "idle",
+   "face": "grin"
+  },
+  {
+   "at": "i was twelve",
+   "who": "me",
+   "set": "street",
+   "place": [
+    1.5,
+    0.03,
+    40
+   ],
+   "to": [
+    1.5,
+    0.03,
+    36.5
+   ],
+   "dur": 5,
+   "pose": {
+    "base": "lookDown",
+    "stiff": 1,
+    "lean": 0.2
+   },
+   "face": "pain"
+  },
+  {
+   "at": "nana said i",
+   "who": "nana",
+   "set": "street",
+   "place": [
+    1.5,
+    0.03,
+    30
+   ],
+   "ry": 0,
+   "pose": "point",
+   "face": "smug"
+  },
+  {
+   "at": "nana never signed",
+   "who": "me",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "nana never signed",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    -3.1,
+    0,
+    -1.7
+   ],
+   "ry": 0.2,
+   "pose": "stop",
+   "face": "neutral"
+  },
+  {
+   "at": "she owned a",
+   "prop": "stamp",
+   "place": [
+    -4.5,
+    1.5,
+    -2.2
+   ]
+  },
+  {
+   "at": "she owned a",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    -5.3,
+    0,
+    -1.9
+   ],
+   "ry": 0.7,
+   "pose": "idle",
+   "face": "smug"
+  },
+  {
+   "at": "rubber stamp",
+   "prop": "stamp",
+   "to": [
+    -4.5,
+    0.82,
+    -2.2
+   ],
+   "dur": 0.14,
+   "linear": true
+  },
+  {
+   "at": "but every sunday",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    -0.55,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "but every sunday",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0.55,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "but every sunday",
+   "prop": "pileA",
+   "visible": true
+  },
+  {
+   "at": "but every sunday",
+   "prop": "folded",
+   "visible": true
+  },
+  {
+   "at": "but every sunday",
+   "prop": "pen",
+   "visible": true
+  },
+  {
+   "at": "she folded each",
+   "who": "nana",
+   "set": "dining",
+   "pose": "reach",
+   "face": "smile"
+  },
+  {
+   "at": "and i signed",
+   "who": "me",
+   "set": "dining",
+   "pose": "hold",
+   "face": "neutral"
+  },
+  {
+   "at": "her friends had",
+   "prop": "pileB",
+   "visible": true
+  },
+  {
+   "at": "a lot of",
+   "prop": "pileC",
+   "visible": true
+  },
+  {
+   "at": "one sunday the",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "one sunday the",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "reach",
+   "face": "o"
+  },
+  {
+   "at": "one sunday the",
+   "prop": "pen",
+   "visible": false
+  },
+  {
+   "at": "it was not",
+   "who": "me",
+   "set": "dining",
+   "pose": "idle",
+   "face": "shock"
+  },
+  {
+   "at": "on the front",
+   "prop": "folded",
+   "visible": false
+  },
+  {
+   "at": "on the front",
+   "prop": "front",
+   "visible": true
+  },
+  {
+   "at": "inside two words",
+   "prop": "front",
+   "visible": false
+  },
+  {
+   "at": "inside two words",
+   "prop": "inside",
+   "visible": true
+  },
+  {
+   "at": "for nana",
+   "prop": "inside",
+   "visible": false
+  },
+  {
+   "at": "for nana",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    3,
+    0,
+    -2.4
+   ],
+   "ry": -0.5,
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "for nana",
+   "who": "me",
+   "set": "dining",
+   "face": "worried"
+  },
+  {
+   "at": "her desk drawer",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "her desk drawer",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    -5.3,
+    0,
+    -2
+   ],
+   "ry": 1.2,
+   "pose": "lookDown",
+   "face": "shock"
+  },
+  {
+   "at": "her desk drawer",
+   "prop": "drawerRow",
+   "visible": true
+  },
+  {
+   "at": "the oldest were",
+   "prop": "crayonCard",
+   "visible": true
+  },
+  {
+   "at": "so i quit",
+   "prop": "crayonCard",
+   "visible": false
+  },
+  {
+   "at": "so i quit",
+   "prop": "drawerRow",
+   "visible": false
+  },
+  {
+   "at": "so i quit",
+   "prop": "pileA",
+   "visible": false
+  },
+  {
+   "at": "so i quit",
+   "prop": "pileB",
+   "visible": false
+  },
+  {
+   "at": "so i quit",
+   "prop": "pileC",
+   "visible": false
+  },
+  {
+   "at": "so i quit",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "stop",
+   "face": "determined"
+  },
+  {
+   "at": "so i quit",
+   "prop": "deskPen",
+   "place": [
+    0.6,
+    1.2,
+    0.8
+   ]
+  },
+  {
+   "at": "cards homework even",
+   "who": "me",
+   "set": "class",
+   "place": "desk_r1c2",
+   "ry": 3.17,
+   "pose": "sit",
+   "face": "determined"
+  },
+  {
+   "at": "my teacher gave",
+   "who": "teacher",
+   "set": "class",
+   "place": [
+    -0.2,
+    0,
+    -1.6
+   ],
+   "ry": 3.3,
+   "pose": "facepalm",
+   "face": "sad"
+  },
+  {
+   "at": "my teacher gave",
+   "prop": "crutch",
+   "visible": false
+  },
+  {
+   "at": "my teacher gave",
+   "prop": "testZero",
+   "visible": true
+  },
+  {
+   "at": "then a delivery",
+   "who": "me",
+   "set": "class",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "then a delivery",
+   "who": "teacher",
+   "set": "class",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "then a delivery",
+   "who": "me",
+   "set": "street",
+   "place": [
+    14,
+    0.52,
+    40.2
+   ],
+   "ry": 0,
+   "pose": "idle",
+   "face": "neutral"
+  },
+  {
+   "at": "then a delivery",
+   "who": "courier",
+   "set": "street",
+   "place": [
+    14,
+    0.52,
+    41.7
+   ],
+   "ry": 3.141592653589793,
+   "pose": "hold",
+   "face": "smile"
+  },
+  {
+   "at": "then a delivery",
+   "prop": "parcel",
+   "visible": true
+  },
+  {
+   "at": "then a delivery",
+   "prop": "slip",
+   "visible": true
+  },
+  {
+   "at": "my name was",
+   "who": "me",
+   "set": "street",
+   "pose": "reach"
+  },
+  {
+   "at": "my name was",
+   "prop": "pen",
+   "visible": true
+  },
+  {
+   "at": "before i saw",
+   "prop": "slip",
+   "visible": false
+  },
+  {
+   "at": "before i saw",
+   "prop": "pen",
+   "visible": false
+  },
+  {
+   "at": "before i saw",
+   "prop": "slipBack",
+   "visible": true
+  },
+  {
+   "at": "before i saw",
+   "who": "me",
+   "set": "street",
+   "pose": "idle",
+   "face": "shock"
+  },
+  {
+   "at": "my left knee",
+   "prop": "slipBack",
+   "visible": false
+  },
+  {
+   "at": "my left knee",
+   "prop": "parcel",
+   "visible": false
+  },
+  {
+   "at": "my left knee",
+   "who": "courier",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "my left knee",
+   "who": "me",
+   "set": "street",
+   "place": [
+    7.3,
+    0.1,
+    39.5
+   ],
+   "ry": -1.5707963267948966,
+   "pose": {
+    "base": "crouch",
+    "sit": 0.8,
+    "lean": 0.6
+   },
+   "face": "pain"
+  },
+  {
+   "at": "my left knee",
+   "prop": "ache",
+   "place": [
+    6.9,
+    1.6,
+    39.5
+   ],
+   "to": [
+    6.9,
+    0.1,
+    39.3
+   ],
+   "dur": 0.45
+  },
+  {
+   "at": "my left knee",
+   "prop": "ache",
+   "visible": true
+  },
+  {
+   "at": "went that night",
+   "prop": "ache",
+   "scale": 1.5,
+   "dur": 0.2
+  },
+  {
+   "at": "after that i",
+   "prop": "ache",
+   "visible": false,
+   "scale": 1
+  },
+  {
+   "at": "after that i",
+   "who": "me",
+   "set": "street",
+   "pose": "hold",
+   "face": "determined"
+  },
+  {
+   "at": "after that i",
+   "prop": "mittR",
+   "visible": true
+  },
+  {
+   "at": "after that i",
+   "prop": "mittL",
+   "visible": true
+  },
+  {
+   "at": "without her sunday",
+   "prop": "mittR",
+   "visible": false
+  },
+  {
+   "at": "without her sunday",
+   "prop": "mittL",
+   "visible": false
+  },
+  {
+   "at": "without her sunday",
+   "who": "me",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "without her sunday",
+   "who": "nana",
+   "set": "street",
+   "place": [
+    1.5,
+    0.03,
+    37
+   ],
+   "to": [
+    1.5,
+    0.03,
+    34
+   ],
+   "dur": 7,
+   "pose": {
+    "base": "idle",
+    "lean": 0.38,
+    "stiff": 1,
+    "hX": 0.25
+   },
+   "face": "worried"
+  },
+  {
+   "at": "without her sunday",
+   "prop": "cane",
+   "visible": true
+  },
+  {
+   "at": "three miles became",
+   "who": "nana",
+   "set": "street",
+   "place": [
+    14,
+    0.52,
+    40.95
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "sad",
+   "face": "worried"
+  },
+  {
+   "at": "the porch became",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    3.78,
+    0.22,
+    -1.98
+   ],
+   "ry": -1,
+   "pose": "sit",
+   "face": "worried"
+  },
+  {
+   "at": "the porch became",
+   "prop": "cane",
+   "visible": false
+  },
+  {
+   "at": "all 104 years",
+   "who": "nana",
+   "set": "dining",
+   "pose": {
+    "base": "sit",
+    "hX": 0.5
+   },
+   "face": "sad"
+  },
+  {
+   "at": "that gave me",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    1,
+    0,
+    1.2
+   ],
+   "ry": 2.1,
+   "pose": {
+    "hY": 0.3,
+    "hX": -0.15
+   },
+   "face": "o"
+  },
+  {
+   "at": "the rule works",
+   "who": "me",
+   "set": "dining",
+   "face": "determined"
+  },
+  {
+   "at": "spending all my",
+   "who": "me",
+   "set": "street",
+   "place": [
+    21.9,
+    0.1,
+    -91.9
+   ],
+   "ry": 3.141592653589793,
+   "pose": "hold",
+   "face": "determined"
+  },
+  {
+   "at": "spending all my",
+   "prop": "heldCard",
+   "visible": true
+  },
+  {
+   "at": "spending all my",
+   "prop": "shopCards",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "spending all my",
+   "prop": "fireworks",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "and addressed it",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "hold",
+   "face": "smug"
+  },
+  {
+   "at": "and addressed it",
+   "prop": "heldCard",
+   "visible": false
+  },
+  {
+   "at": "and addressed it",
+   "prop": "folded",
+   "visible": true
+  },
+  {
+   "at": "and addressed it",
+   "prop": "pen",
+   "visible": true
+  },
+  {
+   "at": "and addressed it",
+   "prop": "deskPen",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "i folded it",
+   "prop": "pen",
+   "visible": false
+  },
+  {
+   "at": "i folded it",
+   "prop": "deskPen",
+   "place": [
+    0.45,
+    1.2,
+    0.75
+   ]
+  },
+  {
+   "at": "school trip i",
+   "prop": "folded",
+   "visible": false
+  },
+  {
+   "at": "school trip i",
+   "prop": "heldCard",
+   "visible": true
+  },
+  {
+   "at": "school trip i",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    2.15,
+    0,
+    -1.75
+   ],
+   "ry": 1.7207963267948965,
+   "pose": "point",
+   "face": "smile"
+  },
+  {
+   "at": "nana smiled and",
+   "who": "nana",
+   "set": "dining",
+   "pose": "sit",
+   "face": "smug"
+  },
+  {
+   "at": "thunk",
+   "prop": "heldCard",
+   "visible": false
+  },
+  {
+   "at": "thunk",
+   "prop": "folded",
+   "visible": true
+  },
+  {
+   "at": "opened her drawer",
+   "prop": "stamp",
+   "place": [
+    0,
+    2.2,
+    0.6
+   ]
+  },
+  {
+   "at": "thunk",
+   "prop": "stamp",
+   "to": [
+    0,
+    1.2,
+    0.6
+   ],
+   "dur": 0.3,
+   "linear": true
+  },
+  {
+   "at": "the stamp",
+   "prop": "stamp",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "the stamp",
+   "prop": "folded",
+   "visible": false
+  },
+  {
+   "at": "the stamp",
+   "prop": "stamped",
+   "visible": true
+  },
+  {
+   "at": "it has to",
+   "prop": "nanaStamp",
+   "visible": true
+  },
+  {
+   "at": "it has to",
+   "who": "nana",
+   "set": "dining",
+   "pose": {
+    "base": "sit",
+    "rAf": 1.4
+   },
+   "face": "smug"
+  },
+  {
+   "at": "why else would",
+   "who": "me",
+   "set": "dining",
+   "pose": "sad",
+   "face": "shock"
+  },
+  {
+   "at": "still she was",
+   "prop": "nanaStamp",
+   "visible": false
+  },
+  {
+   "at": "still she was",
+   "prop": "stamped",
+   "visible": false
+  },
+  {
+   "at": "still she was",
+   "who": "nana",
+   "set": "dining",
+   "pose": {
+    "base": "sit",
+    "hX": 0.5
+   },
+   "face": "sad"
+  },
+  {
+   "at": "still she was",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    1.6,
+    0,
+    -0.55
+   ],
+   "ry": 0.9,
+   "pose": "idle",
+   "face": "neutral"
+  },
+  {
+   "at": "two more sundays",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "lookDown",
+   "face": "neutral"
+  },
+  {
+   "at": "my hip stopped",
+   "who": "me",
+   "set": "street",
+   "place": [
+    7.3,
+    0.1,
+    31
+   ],
+   "to": [
+    7.3,
+    0.1,
+    26.5
+   ],
+   "dur": 2.4,
+   "pose": "idle",
+   "face": "happy"
+  },
+  {
+   "at": "my hip stopped",
+   "prop": "glasses",
+   "visible": false
+  },
+  {
+   "at": "i thought it",
+   "who": "me",
+   "set": "street",
+   "pose": "lookUp",
+   "face": "happy"
+  },
+  {
+   "at": "on monday a",
+   "who": "me",
+   "set": "street",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "on monday a",
+   "prop": "taxi",
+   "place": [
+    4.2,
+    0.02,
+    37
+   ]
+  },
+  {
+   "at": "on monday a",
+   "prop": "suitcase",
+   "place": [
+    7.9,
+    0.1,
+    39.4
+   ]
+  },
+  {
+   "at": "on monday a",
+   "who": "theo",
+   "set": "street",
+   "place": [
+    7.2,
+    0.1,
+    38.7
+   ],
+   "ry": 1.5707963267948966,
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "this is theo",
+   "prop": "taxi",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "this is theo",
+   "prop": "suitcase",
+   "place": [
+    0,
+    -30,
+    0
+   ]
+  },
+  {
+   "at": "this is theo",
+   "who": "nana",
+   "set": "dining",
+   "pose": "sit",
+   "face": "smile"
+  },
+  {
+   "at": "this is theo",
+   "who": "theo",
+   "set": "dining",
+   "place": [
+    2.3,
+    0,
+    -1.4
+   ],
+   "ry": 0.2,
+   "pose": "idle",
+   "face": "happy"
+  },
+  {
+   "at": "he is six",
+   "prop": "crayon",
+   "visible": true
+  },
+  {
+   "at": "theo waved at",
+   "who": "theo",
+   "set": "dining",
+   "pose": "wave",
+   "face": "happy"
+  },
+  {
+   "at": "with a crayon",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0,
+    0,
+    -0.55
+   ],
+   "ry": 0.5,
+   "pose": "idle",
+   "face": "worried"
+  },
+  {
+   "at": "that sunday she",
+   "who": "nana",
+   "set": "dining",
+   "place": [
+    1.2,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "reach",
+   "face": "smile"
+  },
+  {
+   "at": "that sunday she",
+   "who": "theo",
+   "set": "dining",
+   "place": [
+    3.25,
+    0,
+    0.7
+   ],
+   "ry": -1.2707963267948965,
+   "pose": "idle",
+   "face": "happy"
+  },
+  {
+   "at": "that sunday she",
+   "prop": "folded",
+   "place": [
+    2.1,
+    1.18,
+    0.6
+   ],
+   "visible": true
+  },
+  {
+   "at": "theo reached for",
+   "who": "theo",
+   "set": "dining",
+   "pose": "reach"
+  },
+  {
+   "at": "i took the",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    2,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": "hold",
+   "face": "sad"
+  },
+  {
+   "at": "i took the",
+   "who": "theo",
+   "set": "dining",
+   "pose": "idle",
+   "face": "o"
+  },
+  {
+   "at": "i took the",
+   "prop": "pen",
+   "visible": true
+  },
+  {
+   "at": "nana is 109",
+   "who": "nana",
+   "set": "street",
+   "place": [
+    1.5,
+    0.03,
+    37
+   ],
+   "to": [
+    1.5,
+    0.03,
+    22
+   ],
+   "dur": 6,
+   "pose": "idle",
+   "face": "grin"
+  },
+  {
+   "at": "i sign every",
+   "who": "me",
+   "set": "dining",
+   "place": [
+    0.9,
+    0,
+    -0.55
+   ],
+   "ry": 0,
+   "pose": {
+    "base": "hold",
+    "lean": 0.28,
+    "hX": 0.3
+   },
+   "face": "sad"
+  },
+  {
+   "at": "i sign every",
+   "who": "theo",
+   "set": "dining",
+   "place": [
+    3,
+    0,
+    0.9
+   ],
+   "ry": -1.2707963267948965,
+   "pose": "idle",
+   "face": "happy"
+  },
+  {
+   "at": "i sign every",
+   "prop": "folded",
+   "place": [
+    0.9,
+    1.18,
+    0.6
+   ]
+  },
+  {
+   "at": "i sign every",
+   "prop": "glasses",
+   "visible": true
+  },
+  {
+   "at": "i sign every",
+   "prop": "pileC",
+   "visible": true
+  },
+  {
+   "at": "i sign every",
+   "prop": "pileA",
+   "visible": true
+  },
+  {
+   "at": "i sign every",
+   "prop": "pileB",
+   "place": [
+    -0.6,
+    1.17,
+    0.8
+   ],
+   "visible": true
+  }
+ ],
+ "graphics": [
+  {
+   "at": "wore his broken",
+   "type": "pill",
+   "over": "teacher",
+   "text": "6 WEEKS",
+   "dur": 1.6
+  },
+  {
+   "at": "nana was 104",
+   "until": "i was twelve",
+   "type": "number",
+   "over": "nana",
+   "text": "104",
+   "color": "gold"
+  },
+  {
+   "at": "for nana",
+   "until": "her desk drawer",
+   "type": "number",
+   "over": "nana",
+   "text": "104",
+   "color": "gold"
+  },
+  {
+   "at": "held 611 more",
+   "type": "pill",
+   "over": "me",
+   "text": "611",
+   "dur": 1.6
+  },
+  {
+   "at": "eleven zeros",
+   "type": "pill",
+   "over": "me",
+   "text": "×11",
+   "dur": 1.6
+  },
+  {
+   "at": "without her sunday",
+   "until": "three miles became",
+   "type": "number",
+   "over": "nana",
+   "text": "104",
+   "color": "gold"
+  },
+  {
+   "at": "all 104 years",
+   "until": "that gave me",
+   "type": "number",
+   "over": "nana",
+   "text": "104",
+   "color": "gold"
+  },
+  {
+   "at": "still she was",
+   "until": "two more sundays",
+   "type": "number",
+   "over": "nana",
+   "text": "104",
+   "color": "gold"
+  },
+  {
+   "at": "nana is 109",
+   "until": "i sign every",
+   "type": "number",
+   "over": "nana",
+   "text": "109",
+   "color": "gold"
+  }
+ ],
+ "sounds": [
+  {
+   "at": "sign one and",
+   "sfx": "penscratch",
+   "db": -6
+  },
+  {
+   "at": "and they do",
+   "sfx": "pop",
+   "db": -8
+  },
+  {
+   "at": "whatever they had",
+   "sfx": "thud",
+   "db": -8
+  },
+  {
+   "at": "my teacher signed",
+   "sfx": "squeak",
+   "db": -12
+  },
+  {
+   "at": "the dog looks",
+   "sfx": "pop",
+   "db": -8
+  },
+  {
+   "at": "a bad hip",
+   "sfx": "jointclick",
+   "db": -4
+  },
+  {
+   "at": "rubber stamp",
+   "sfx": "stamp",
+   "db": -3
+  },
+  {
+   "at": "and i signed",
+   "sfx": "penscratch",
+   "db": -6
+  },
+  {
+   "at": "her friends had",
+   "sfx": "plop",
+   "db": -8
+  },
+  {
+   "at": "a lot of",
+   "sfx": "plop",
+   "db": -8
+  },
+  {
+   "at": "of birthdays",
+   "sfx": "plop",
+   "db": -8
+  },
+  {
+   "at": "so i peeled",
+   "sfx": "paperpeel",
+   "db": -5
+  },
+  {
+   "at": "on the front",
+   "sfx": "heartbeat",
+   "db": -10
+  },
+  {
+   "at": "for nana",
+   "sfx": "boom",
+   "db": -12
+  },
+  {
+   "at": "her desk drawer",
+   "sfx": "scrape",
+   "db": -8
+  },
+  {
+   "at": "so i quit",
+   "sfx": "clink",
+   "db": -8
+  },
+  {
+   "at": "my teacher gave",
+   "sfx": "plop",
+   "db": -8
+  },
+  {
+   "at": "then a delivery",
+   "sfx": "knock",
+   "db": -8
+  },
+  {
+   "at": "my name was",
+   "sfx": "penscratch",
+   "db": -6
+  },
+  {
+   "at": "before i saw",
+   "sfx": "boom",
+   "db": -14
+  },
+  {
+   "at": "my left knee",
+   "sfx": "jointclick",
+   "db": -3
+  },
+  {
+   "at": "went that night",
+   "sfx": "thud",
+   "db": -8
+  },
+  {
+   "at": "to answer the",
+   "sfx": "knock",
+   "db": -8
+  },
+  {
+   "at": "the porch became",
+   "sfx": "squeak",
+   "db": -12
+  },
+  {
+   "at": "all 104 years",
+   "sfx": "heartbeat",
+   "db": -10
+  },
+  {
+   "at": "spending all my",
+   "sfx": "clink",
+   "db": -8
+  },
+  {
+   "at": "and addressed it",
+   "sfx": "penscratch",
+   "db": -6
+  },
+  {
+   "at": "opened her drawer",
+   "sfx": "scrape",
+   "db": -8
+  },
+  {
+   "at": "thunk",
+   "sfx": "stamp",
+   "db": -1
+  },
+  {
+   "at": "thunk",
+   "sfx": "boom",
+   "db": -12
+  },
+  {
+   "at": "my hip stopped",
+   "sfx": "pop",
+   "db": -8
+  },
+  {
+   "at": "on monday a",
+   "sfx": "cardoor",
+   "db": -4
+  },
+  {
+   "at": "with a crayon",
+   "sfx": "heartbeat",
+   "db": -10
+  },
+  {
+   "at": "theo reached for",
+   "sfx": "heartbeat",
+   "db": -8
+  },
+  {
+   "at": "i took the",
+   "sfx": "penscratch",
+   "db": -5
+  },
+  {
+   "at": "i sign every",
+   "sfx": "penscratch",
+   "db": -6
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "set": "street",
+   "point": [
+    7.3,
+    1.25,
+    26
+   ],
+   "dist": 3.97,
+   "yaw": -1.393,
+   "pitch": 0.038,
+   "move": "push",
+   "K": 1.4,
+   "fov": 30
+  },
+  {
+   "at": "sign one and",
+   "set": "street",
+   "point": [
+    7.3,
+    1.15,
+    25.3
+   ],
+   "dist": 6.11,
+   "yaw": -1.571,
+   "pitch": 0.057,
+   "move": "creep",
+   "K": 1,
+   "fov": 56,
+   "cut": "flash"
+  },
+  {
+   "at": "whatever they had",
+   "set": "street",
+   "on": "kid",
+   "dist": 3.9,
+   "yaw": 0.25,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "snap",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "shops hide the",
+   "set": "street",
+   "camera": "Suburban Corner market counter",
+   "move": "slideR",
+   "K": 1.5
+  },
+  {
+   "at": "my teacher signed",
+   "set": "street",
+   "point": [
+    7.3,
+    1,
+    31.1
+   ],
+   "dist": 4.9,
+   "yaw": -1.571,
+   "pitch": 0.041,
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "a boy in my",
+   "set": "street",
+   "point": [
+    7.3,
+    0.95,
+    25.3
+   ],
+   "dist": 5.91,
+   "yaw": -1.571,
+   "pitch": 0.059,
+   "move": "push",
+   "K": 1,
+   "fov": 54
+  },
+  {
+   "at": "he limps now",
+   "set": "street",
+   "on": "kid",
+   "dist": 6,
+   "yaw": 0.9,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "the dog looks",
+   "set": "street",
+   "point": [
+    7.3,
+    0.5,
+    24.5
+   ],
+   "dist": 2.93,
+   "yaw": -1.674,
+   "pitch": 0.103,
+   "move": "push",
+   "K": 1,
+   "fov": 36
+  },
+  {
+   "at": "i lived with",
+   "set": "street",
+   "point": [
+    14,
+    1.4,
+    40.95
+   ],
+   "dist": 5.6,
+   "yaw": -1.571,
+   "pitch": 0.036,
+   "move": "push",
+   "K": 1,
+   "fov": 54
+  },
+  {
+   "at": "nana was 104",
+   "set": "street",
+   "on": "nana",
+   "dist": 6.5,
+   "yaw": 0.6,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1.5,
+   "fov": 50,
+   "exposure": 1.6
+  },
+  {
+   "at": "i was twelve",
+   "set": "street",
+   "on": "me",
+   "dist": 4.4,
+   "yaw": 0.6,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "nana said i",
+   "set": "street",
+   "on": "nana",
+   "dist": 3.4,
+   "yaw": 0.25,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "snap",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "nana never signed",
+   "set": "dining",
+   "point": [
+    -3.5,
+    1.15,
+    -1.9
+   ],
+   "dist": 4.5,
+   "yaw": 0.272,
+   "pitch": 0.123,
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "she owned a",
+   "set": "dining",
+   "point": [
+    -4.3,
+    0.95,
+    -2.2
+   ],
+   "dist": 3.42,
+   "yaw": 0.504,
+   "pitch": 0.251,
+   "move": "creep",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "rubber stamp",
+   "set": "dining",
+   "point": [
+    -4.4,
+    0.9,
+    -2.2
+   ],
+   "dist": 2.89,
+   "yaw": 0.528,
+   "pitch": 0.28,
+   "move": "impact",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "but every sunday",
+   "set": "dining",
+   "camera": "Front of birthday table",
+   "move": "push",
+   "K": 1.5
+  },
+  {
+   "at": "she folded each",
+   "set": "dining",
+   "point": [
+    0,
+    1.4,
+    0.3
+   ],
+   "dist": 2.82,
+   "yaw": 0,
+   "pitch": 0.288,
+   "move": "creep",
+   "K": 1,
+   "fov": 50
+  },
+  {
+   "at": "her friends had",
+   "set": "dining",
+   "point": [
+    0,
+    1.2,
+    0.5
+   ],
+   "dist": 3.94,
+   "yaw": 0,
+   "pitch": 0.623,
+   "move": "craneUp",
+   "K": 1.5,
+   "fov": 52
+  },
+  {
+   "at": "one sunday the",
+   "set": "dining",
+   "point": [
+    0,
+    1.35,
+    0.2
+   ],
+   "dist": 2.9,
+   "yaw": 0.322,
+   "pitch": 0.191,
+   "move": "creep",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "it was not",
+   "set": "dining",
+   "on": "me",
+   "dist": 2.6,
+   "yaw": 0.1,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "snap",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "on the front",
+   "set": "dining",
+   "point": [
+    0,
+    1.5,
+    0.9
+   ],
+   "dist": 2.3,
+   "yaw": 0,
+   "pitch": 0.043,
+   "move": "push",
+   "K": 1,
+   "fov": 38
+  },
+  {
+   "at": "inside two words",
+   "set": "dining",
+   "point": [
+    0,
+    1.5,
+    0.9
+   ],
+   "dist": 2.1,
+   "yaw": 0,
+   "pitch": 0.048,
+   "move": "creep",
+   "K": 1,
+   "fov": 36
+  },
+  {
+   "at": "for nana",
+   "set": "dining",
+   "point": [
+    1.6,
+    1.3,
+    -1.6
+   ],
+   "dist": 5.67,
+   "yaw": -0.835,
+   "pitch": 0.053,
+   "move": "dollyZoom",
+   "K": 1,
+   "fov": 52
+  },
+  {
+   "at": "her desk drawer",
+   "set": "dining",
+   "point": [
+    -4.2,
+    0.95,
+    -2.3
+   ],
+   "dist": 4.3,
+   "yaw": 0.602,
+   "pitch": 0.445,
+   "move": "craneDown",
+   "K": 1,
+   "fov": 44
+  },
+  {
+   "at": "the oldest were",
+   "set": "dining",
+   "point": [
+    -3.8,
+    1.05,
+    -1.95
+   ],
+   "dist": 2.64,
+   "yaw": 0.524,
+   "pitch": 0.171,
+   "move": "creep",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "so i quit",
+   "set": "dining",
+   "on": "me",
+   "dist": 3.6,
+   "yaw": 0.15,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "cards homework even",
+   "set": "class",
+   "point": [
+    -1.54,
+    1.3,
+    -1.3
+   ],
+   "dist": 3.2,
+   "yaw": 2.938,
+   "pitch": 0.141,
+   "move": "push",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "my teacher gave",
+   "set": "class",
+   "point": [
+    -0.7,
+    1.2,
+    -4
+   ],
+   "dist": 1.66,
+   "yaw": 0,
+   "pitch": 1.134,
+   "move": "push",
+   "K": 1,
+   "fov": 30
+  },
+  {
+   "at": "eleven zeros",
+   "set": "class",
+   "point": [
+    -0.87,
+    1.3,
+    -1.45
+   ],
+   "dist": 3.08,
+   "yaw": 3.142,
+   "pitch": 0.13,
+   "move": "push",
+   "K": 1,
+   "fov": 66
+  },
+  {
+   "at": "then a delivery",
+   "set": "street",
+   "point": [
+    14,
+    1.4,
+    40.95
+   ],
+   "dist": 5.8,
+   "yaw": -1.571,
+   "pitch": 0.034,
+   "move": "push",
+   "K": 1,
+   "fov": 62
+  },
+  {
+   "at": "my name was",
+   "set": "street",
+   "point": [
+    14,
+    1.35,
+    40.95
+   ],
+   "dist": 5.2,
+   "yaw": -1.571,
+   "pitch": 0.029,
+   "move": "creep",
+   "K": 1,
+   "fov": 56
+  },
+  {
+   "at": "before i saw",
+   "set": "street",
+   "point": [
+    13.2,
+    1.2,
+    40.95
+   ],
+   "dist": 2.5,
+   "yaw": -1.571,
+   "pitch": 0.04,
+   "move": "snap",
+   "K": 1,
+   "fov": 26
+  },
+  {
+   "at": "my left knee",
+   "set": "street",
+   "point": [
+    7.3,
+    0.85,
+    39.5
+   ],
+   "dist": 4.3,
+   "yaw": -1.571,
+   "pitch": 0.035,
+   "move": "impact",
+   "K": 1,
+   "fov": 40,
+   "cut": "flash"
+  },
+  {
+   "at": "after that i",
+   "set": "street",
+   "on": "me",
+   "dist": 4.2,
+   "yaw": 0.3,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "without her sunday",
+   "set": "street",
+   "on": "nana",
+   "dist": 6.5,
+   "yaw": 0.6,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1.5,
+   "fov": 50,
+   "exposure": 2.1
+  },
+  {
+   "at": "three miles became",
+   "set": "street",
+   "point": [
+    14,
+    1.3,
+    40.95
+   ],
+   "dist": 4.8,
+   "yaw": -1.571,
+   "pitch": 0.042,
+   "move": "push",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "the porch became",
+   "set": "dining",
+   "point": [
+    3.8,
+    1.15,
+    -2
+   ],
+   "dist": 3.86,
+   "yaw": -0.711,
+   "pitch": 0.117,
+   "move": "creep",
+   "K": 1,
+   "fov": 44
+  },
+  {
+   "at": "all 104 years",
+   "set": "dining",
+   "point": [
+    3.8,
+    1.4,
+    -2
+   ],
+   "dist": 2.42,
+   "yaw": -0.903,
+   "pitch": 0.041,
+   "move": "handheld",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "that gave me",
+   "set": "dining",
+   "point": [
+    1,
+    1.3,
+    1.2
+   ],
+   "dist": 2.99,
+   "yaw": 2.261,
+   "pitch": 0.067,
+   "move": "push",
+   "K": 1,
+   "fov": 44
+  },
+  {
+   "at": "the rule works",
+   "set": "dining",
+   "on": "me",
+   "dist": 3,
+   "yaw": 0.2,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "creep",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "spending all my",
+   "set": "street",
+   "camera": "Suburban Corner market counter",
+   "move": "push",
+   "K": 1.5
+  },
+  {
+   "at": "and addressed it",
+   "set": "dining",
+   "point": [
+    0,
+    1.35,
+    0.2
+   ],
+   "dist": 2.9,
+   "yaw": 0.322,
+   "pitch": 0.191,
+   "move": "creep",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "i folded it",
+   "set": "dining",
+   "point": [
+    0,
+    1.3,
+    0.4
+   ],
+   "dist": 2.33,
+   "yaw": 0,
+   "pitch": 0.54,
+   "move": "creep",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "school trip i",
+   "set": "dining",
+   "point": [
+    2.95,
+    1.25,
+    -1.85
+   ],
+   "dist": 5.46,
+   "yaw": 0,
+   "pitch": 0.064,
+   "move": "push",
+   "K": 1,
+   "fov": 58
+  },
+  {
+   "at": "nana smiled and",
+   "set": "dining",
+   "point": [
+    3.8,
+    1.4,
+    -2
+   ],
+   "dist": 2.34,
+   "yaw": -0.349,
+   "pitch": 0.043,
+   "move": "creep",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "thunk",
+   "set": "dining",
+   "point": [
+    0,
+    1.18,
+    0.6
+   ],
+   "dist": 2,
+   "yaw": 0,
+   "pitch": 0.863,
+   "move": "impact",
+   "K": 1,
+   "fov": 34,
+   "cut": "flash"
+  },
+  {
+   "at": "the stamp",
+   "set": "dining",
+   "point": [
+    0,
+    1.18,
+    0.6
+   ],
+   "dist": 1.6,
+   "yaw": 0,
+   "pitch": 0.972,
+   "move": "creep",
+   "K": 1,
+   "fov": 28
+  },
+  {
+   "at": "it has to",
+   "set": "dining",
+   "point": [
+    3.8,
+    1.45,
+    -2
+   ],
+   "dist": 2.29,
+   "yaw": -0.364,
+   "pitch": -0.198,
+   "move": "creep",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "why else would",
+   "set": "dining",
+   "on": "me",
+   "dist": 3,
+   "yaw": -0.9,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "pull",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "still she was",
+   "set": "dining",
+   "point": [
+    2.6,
+    1,
+    -1.6
+   ],
+   "dist": 6.87,
+   "yaw": -0.67,
+   "pitch": 0.176,
+   "move": "creep",
+   "K": 1,
+   "fov": 52
+  },
+  {
+   "at": "two more sundays",
+   "set": "dining",
+   "camera": "Front of birthday table",
+   "move": "push",
+   "K": 1.5
+  },
+  {
+   "at": "my hip stopped",
+   "set": "street",
+   "on": "me",
+   "dist": 5.5,
+   "yaw": -0.8,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "i thought it",
+   "set": "street",
+   "on": "me",
+   "dist": 2.6,
+   "yaw": 0.2,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "rise",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "on monday a",
+   "set": "street",
+   "point": [
+    6.6,
+    0.8,
+    38.3
+   ],
+   "dist": 6.24,
+   "yaw": 1.122,
+   "pitch": 0.08,
+   "move": "push",
+   "K": 1,
+   "fov": 58
+  },
+  {
+   "at": "this is theo",
+   "set": "dining",
+   "point": [
+    3.1,
+    0.85,
+    -1.8
+   ],
+   "dist": 4.35,
+   "yaw": 0.07,
+   "pitch": 0.138,
+   "move": "push",
+   "K": 1,
+   "fov": 54
+  },
+  {
+   "at": "he is six",
+   "set": "dining",
+   "on": "theo",
+   "dist": 2.5,
+   "yaw": 0.15,
+   "off": [
+    0,
+    -0.3,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "theo waved at",
+   "set": "dining",
+   "point": [
+    2.3,
+    1,
+    -1.4
+   ],
+   "dist": 3.26,
+   "yaw": 0.312,
+   "pitch": 0.061,
+   "move": "push",
+   "K": 1,
+   "fov": 44
+  },
+  {
+   "at": "with a crayon",
+   "set": "dining",
+   "on": "me",
+   "dist": 2.6,
+   "yaw": -0.3,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "creep",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "that sunday she",
+   "set": "dining",
+   "point": [
+    1.7,
+    1.25,
+    0.2
+   ],
+   "dist": 3.1,
+   "yaw": 0.103,
+   "pitch": 0.346,
+   "move": "creep",
+   "K": 1,
+   "fov": 52
+  },
+  {
+   "at": "theo reached for",
+   "set": "dining",
+   "point": [
+    2.9,
+    1.15,
+    0.65
+   ],
+   "dist": 3.13,
+   "yaw": -0.442,
+   "pitch": 0.242,
+   "move": "creep",
+   "K": 1,
+   "fov": 40
+  },
+  {
+   "at": "i took the",
+   "set": "dining",
+   "on": "me",
+   "dist": 2.8,
+   "yaw": 0.1,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "snap",
+   "K": 1,
+   "fov": 46
+  },
+  {
+   "at": "nana is 109",
+   "set": "street",
+   "on": "nana",
+   "dist": 6.5,
+   "yaw": 0.6,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1.5,
+   "fov": 50,
+   "tone": "cold",
+   "exposure": 1.6
+  },
+  {
+   "at": "i sign every",
+   "set": "dining",
+   "point": [
+    1.95,
+    1.3,
+    0
+   ],
+   "dist": 4.84,
+   "yaw": 0,
+   "pitch": 0.124,
+   "move": "pull",
+   "K": 1.5,
+   "fov": 60,
+   "tone": "cold"
+  }
+ ]
+}

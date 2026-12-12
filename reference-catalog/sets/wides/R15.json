@@ -1,0 +1,94 @@
+{
+ "video": "R15",
+ "shots": 101,
+ "location_labels": [
+  [
+   "town square",
+   31
+  ],
+  [
+   "town street",
+   28
+  ],
+  [
+   "town fountain plaza",
+   10
+  ],
+  [
+   "stone bell tower",
+   5
+  ],
+  [
+   "market street",
+   4
+  ],
+  [
+   "clock face",
+   3
+  ],
+  [
+   "town rooftops",
+   2
+  ],
+  [
+   "stone wall street",
+   2
+  ],
+  [
+   "town clock tower square",
+   2
+  ],
+  [
+   "stone pavement",
+   2
+  ],
+  [
+   "narrow alley",
+   1
+  ],
+  [
+   "brick wall",
+   1
+  ],
+  [
+   "stone doorway",
+   1
+  ],
+  [
+   "town market street",
+   1
+  ],
+  [
+   "town building facade",
+   1
+  ],
+  [
+   "town street with jams shop sign",
+   1
+  ],
+  [
+   "doorway of brick house",
+   1
+  ],
+  [
+   "doorway of stone building",
+   1
+  ],
+  [
+   "brick and stone street",
+   1
+  ],
+  [
+   "shopfront street",
+   1
+  ],
+  [
+   "brick-paved town square",
+   1
+  ],
+  [
+   "end card",
+   1
+  ]
+ ]
+}

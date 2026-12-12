@@ -1,0 +1,296 @@
+# Sets: R17 to R25
+
+## R17
+- **Locations**: about 9 real places. House interior rooms dominate: bedroom (~21%, reused), hallway (~19%, reused), snowy town street/yard/porch exterior (~13%, reused), living room (~5%), nursery (~3%), sewing room (~3%), dining room/kitchen (~5% each-ish, few shots), red-walled brick house interior (~3%), car interior (once).
+- **Bedroom** (and rooms in general)
+  - **Kind**: room interior.
+  - **Scale**: character fills most of the frame; door and wardrobe-style furniture about 2 to 2.5 character heights; ceiling not visible in most shots (no reference for ceiling).
+  - **How much is built**: a three-walled, closed-in room; shots are tight, so only one or two walls and the floor show. Whole rooms were not seen at once (cannot tell if fully enclosed).
+  - **Depth layers**: very shallow. Foreground character/prop, one wall a short distance behind; no deep background.
+  - **Pieces and repetition**: plank floor, flat painted walls (teal, tan, red), white door frames and trim; each room has its own paint colour, so one room shell is likely recoloured. Furniture is unique per room (crib, bookshelf of coloured blocks, sewing table).
+  - **Surfaces**: simple textures: wood planks on floor, subtly mottled/painted wall texture, red brick panel in one room.
+  - **Dressing**: sparse, 2 to 4 items per frame (a framed picture, crib with mobile, shelf of coloured blocks, rug, sewing machine).
+  - **Light**: warm even interior light, no visible lamp source, soft shadows; no windows glowing.
+  - **Sky/horizon**: none inside.
+- **Hallway**
+  - **Kind**: room interior (corridor).
+  - **Scale**: door about 2.5 to 3 character heights; corridor roughly 2 characters wide.
+  - **Built**: a three-walled corridor, close single-wall framings; wall stripe motifs (dark bars) used as a graphic wall pattern.
+  - **Depth**: foreground characters, wall right behind them.
+  - **Pieces**: repeated white door frames, same tan wall; stripe panels.
+  - **Surfaces**: flat painted wall with grain texture, plank floor.
+  - **Dressing**: 1 to 3 items (stripe decals, door).
+  - **Light**: warm flat, yellow-orange tint; also a sunrise tint on one shot.
+  - **Sky**: none.
+- **Snowy town street / yard**
+  - **Kind**: exterior street.
+  - **Scale**: street about 4 to 5 characters wide with a drawn lane stripe; buildings in the distance about 5 to 8 character heights (town hall with clock tower); car roughly 2 character heights long.
+  - **Built**: a full 3D street the camera can look down; sky visible, buildings on both sides and a block at the end; parked cars.
+  - **Depth**: foreground snow and characters, middle poles/wires/houses, background clock-tower brick building fading into blue haze.
+  - **Pieces**: repeated house blocks, utility poles, parked cars; maybe 4 to 6 unique buildings.
+  - **Surfaces**: flat snow white-cyan, asphalt with simple speckle texture, red brick on the big building.
+  - **Dressing**: 5 to 8 items (poles, wires, cars, mailbox, snowman, bins).
+  - **Light**: sky and sun; one night version is near black with cyan snow lit.
+  - **Sky**: cloudy blue gradient; distance closed by buildings and haze.
+- **Reuse tricks**: the same snowy street shown at day (cyan-tinted) and near black night; rooms recoloured (teal, red, tan, yellow) and reframed tight on one wall so one shell reads as many rooms; strong blue/orange colour grading carries the mood.
+
+## R18
+- **Locations**: about 5 real places. White futuristic hall (~36%, reused heavily), white futuristic room/ship bay (~24%, reused), futuristic city skyline (~14%, reused), brick city street (~13%, reused), open sky (~6%), end card.
+- **White futuristic hall / room**
+  - **Kind**: room interior (large hall), abstract-feeling.
+  - **Scale**: characters tiny compared with hall; ceiling roughly 8+ character heights; the room is a huge open volume (crowd of small characters on a far ledge).
+  - **How much is built**: a full big hall with floor, ceiling light strips and a far ledge; camera moves through it, so likely a full 3D volume. Reads as plain white geometry.
+  - **Depth**: foreground effects/characters, mid-floor, far wall with ledge and crowd; heavy cyan tint but no obvious fog.
+  - **Pieces and repetition**: flat white slabs, ceiling light bars (repeated horizontal strips), a single ship/block prop; extremely few unique pieces.
+  - **Surfaces**: flat white/pale cyan, glossy; no textures.
+  - **Dressing**: nearly none; 0 to 2 props (the dark ship, light strips).
+  - **Light**: glowing ceiling strips, cyan colour grade, bloom; shadows not clear.
+  - **Sky**: none inside.
+- **Futuristic city**
+  - **Kind**: landscape / skyline.
+  - **Scale**: towers many tens of character heights; no character reference in the wide.
+  - **Built**: a backdrop-like skyline with a flying saucer, tall pale-cyan towers, a road running to the horizon; probably a full city but only seen from one direction (cannot tell).
+  - **Depth**: foreground road and trees, middle towers, far towers fading light; saucer and ships in sky.
+  - **Pieces**: repeated tall slab towers with window grids, domes, small round trees; roughly 6 to 8 tower shapes.
+  - **Surfaces**: flat cyan/white, simple window-grid texture.
+  - **Dressing**: a few trees and ships.
+  - **Light**: sky only.
+  - **Sky**: deep cyan gradient, clouds in some shots.
+- **Brick city street**
+  - **Kind**: exterior street with tall buildings.
+  - **Scale**: building 8 to 15 character heights; street 3 to 4 characters wide; character about at door-and-stoop height.
+  - **Built**: facade rows on both sides, seen from street level and from below looking up; sky visible above.
+  - **Depth**: foreground characters, brick buildings with fire escapes, glass towers behind.
+  - **Pieces**: repeated red-brick building with window grid and fire escape, street lamp, glass tower panels; 3 to 4 designs.
+  - **Surfaces**: detailed brick and window textures, asphalt.
+  - **Dressing**: 4 to 6 (fire escapes, street lamps, plywood on windows, building number).
+  - **Light**: sun, yellow street-lamp glow, warm and cool contrast.
+  - **Sky**: blue with clouds.
+- **Reuse tricks**: the white hall is used for both calm and battle shots by changing camera and effects; city/brick street seen from below to hide the ground; sky shots reuse clouds as a backdrop for flying characters.
+
+## R19
+- **Locations**: about 6 real places. Snowy forest (~50%, reused, includes ground and log close-ups), stone village street/exterior (~12%), stone-walled room interior (~10%, reused), wooden room/hut (~4%), log/stump closeups (part of forest), plain blue background and end card.
+- **Snowy forest**
+  - **Kind**: landscape.
+  - **Scale**: trees roughly 3 to 6 character heights (trunk wider than a character); large log/stump about character-sized.
+  - **How much is built**: open scatter of trees on a flat plane, camera can turn around; sky shows between dark pines.
+  - **Depth**: foreground log or trunk, middle characters on snow, far dark pine silhouettes; night/storm versions go very dark with rain.
+  - **Pieces**: repeated pine silhouette, same tree trunk with name sign ("CORRIGAN", "KERR" plates), same stump, snowy bare twig; about 3 tree types.
+  - **Surfaces**: flat white-cyan snow with slight noise; wood-grain trunk texture.
+  - **Dressing**: sparse; 2 to 5 items (lantern, stump, logs, sign plates, snowflake particles).
+  - **Light**: sun/sky, lantern, particles; soft shadows.
+  - **Sky**: teal sky, dusk orange, or stormy dark; closed by tree line.
+- **Stone village street / house**
+  - **Kind**: exterior street.
+  - **Scale**: windows about 1.5 to 2 character heights; houses about 4 to 5 characters tall; no wide road seen.
+  - **Built**: a row of small stone houses, single facade rows with snowy roofs seen at distance; not enough to say fully built.
+  - **Depth**: foreground tree and character, middle snow, background row of houses.
+  - **Pieces**: the same stone house shape repeated; windows with white frames; lamp post.
+  - **Surfaces**: detailed stone block texture, snow.
+  - **Dressing**: 2 to 3 (lamp post, wooden sign, fence).
+  - **Light**: cyan daylight.
+  - **Sky**: teal/blue; houses and trees close the distance.
+- **Stone room interior**
+  - **Kind**: room interior.
+  - **Scale**: counters and tables below character chest height; ceiling not visible.
+  - **Built**: a three-walled room, tight to the stone wall; fake-feeling, one wall shown at a time.
+  - **Depth**: shallow; character against stone wall.
+  - **Pieces**: stone wall texture, wooden counter/beds, green board.
+  - **Surfaces**: detailed stone, wood, warm lighting.
+  - **Dressing**: 2 to 4 (plates, benches, bed).
+  - **Light**: warm, soft; no clear source.
+- **Reuse tricks**: same forest in day, dusk, storm (dark with rain) and golden afternoon; close-ups of one log/trunk stand in for many places; the stone wall texture serves both exterior and interior shots.
+
+## R20
+- **Locations**: about 7 real places. House interior rooms: attic (~21%), hallway (~16%), nursery (~10%), living room (~8%), bedroom/room (~8%), dining/kitchen/laundry (~9%), suburban yard and street exterior (~7%), staircase, rooftop and porch (~5%).
+- **Attic / wood-floor rooms**
+  - **Kind**: room interior.
+  - **Scale**: seen top-down; character fills a quarter of the frame; no ceiling reference.
+  - **Built**: three-walled or floor-only; camera looks down at the floor (plank texture only).
+  - **Depth**: shallow, floor and a character.
+  - **Pieces**: dark wood plank floor, white bars/stripes on hallway walls (blue and red bar decals repeated).
+  - **Surfaces**: wood plank texture, wall paint with grain.
+  - **Dressing**: 1 to 3.
+  - **Light**: warm, dim.
+- **Hallway, nursery, living room** (house shell)
+  - **Kind**: room interior.
+  - **Scale**: crib about 1 character height; doorway about 2 characters; sofa below chest; room about 5 to 6 characters wide at best.
+  - **Built**: three-walled room seen from a high corner (nursery from above shows floor and two walls; living room framed by a window). Camera is high, looks down into the room.
+  - **Depth**: foreground floor/prop, character mid, wall behind; no deep layers.
+  - **Pieces**: white crib reused (nursery twice), shelves of coloured blocks, sofa, dining table; each room different paint (yellow, green, blue, tan).
+  - **Surfaces**: simple painted walls with mottled texture, plank floor, grey rug.
+  - **Dressing**: 4 to 8 items per frame (crib, mobile, bookshelf, lamp, pendant light, table, books).
+  - **Light**: warm interior, one window yellow-white; pendant lamp.
+- **Suburban house exterior**
+  - **Kind**: exterior yard.
+  - **Scale**: white picket fence about 0.6 to 0.8 character height; house wall about 3 to 5 characters tall; stroller scale correct.
+  - **Built**: a single facade with yard in front; sky only above; not turnable (cannot tell).
+  - **Depth**: foreground path and fence, middle character, background house wall with tan wood siding and navy roof.
+  - **Pieces**: picket fence section repeated, same house facade; one bare tree.
+  - **Surfaces**: simple siding and shingles, paving texture, grass.
+  - **Dressing**: 3 to 5 (fence, stroller, tree, door, plants).
+  - **Light**: day sun with blue sky and clouds; night version dark with stars and white fence glowing.
+  - **Sky**: blue with clouds by day; star-speckled black at night.
+- **Reuse tricks**: the same house shown day and night; each room is the same shell recoloured; many shots are tight on one wall, floor, or a prop; a high corner camera is used instead of building a fourth wall.
+
+## R21
+- **Locations**: about 5 real places. Gold town street (~28%, reused), gold plaza (~14%), icy plaza/steps/snowy bridge variants (~28% combined), gold bridge (~10%), space/planet/starry backdrop (~15%).
+- **Gold town street / plaza**
+  - **Kind**: exterior street and square; the town is a gold-tinted set.
+  - **Scale**: street about 4 to 6 characters wide; buildings 6 to 10 character heights; lantern-jar prop about 1 to 1.5 characters.
+  - **How much is built**: a street with arched buildings on both sides and a bridge/plaza at the end; reads as a full small town seen from one side (cannot tell if camera can turn).
+  - **Depth**: foreground character and lantern, middle crowd of characters, background arches and lit windows; heavy bloom.
+  - **Pieces**: arched sandstone buildings repeated, small lit windows (grids of yellow squares), lantern glass jar, cobbled ground; about 3 to 4 building designs.
+  - **Surfaces**: simple cobble/sandstone textures, oversaturated gold colour grade.
+  - **Dressing**: 3 to 6 (lanterns, power wires, arches, crowd, glowing orbs).
+  - **Light**: glowing lantern jar, lit windows, sun disc in the sky, strong bloom.
+  - **Sky**: orange-yellow gradient by day, black with stars, planet and moon at night.
+- **Icy plaza / snowy bridge**
+  - **Kind**: square and bridge; abstract-floating platform.
+  - **Scale**: moon about 15+ character heights behind a bridge; arch gates about 3 characters tall; ice shards about 1 to 3 characters.
+  - **Built**: a platform floating in space with a bridge of nested arches; snow-covered pines, igloo domes; sky visible all round, so it is an island in a backdrop.
+  - **Depth**: foreground ice/character, middle bridge, background giant cratered moon and stars.
+  - **Pieces**: same arch repeated down the bridge, same pine tree, dome houses, ice crystal shards.
+  - **Surfaces**: flat white snow, translucent ice, simple moon crater texture.
+  - **Dressing**: 3 to 5 (pines, domes, lanterns on posts, crystals).
+  - **Light**: lantern glow, rim light from moon, cyan bloom.
+  - **Sky**: black star field, giant moon and planet with ring.
+- **Reuse tricks**: the same plaza and bridge shown in gold (day), snow/ice version (night) and a starry version, just by swapping colour grade and sky; the sun/moon planet discs fill the background as cheap backdrops.
+
+## R22
+- **Locations**: about 8 real places. Classroom (~32%, reused, including whiteboard close-ups), school hallway (~13%), pastel graphic backdrops with phone UI (~9%), house front (porch, steps, lawn, patio; ~19%), bedroom (~8%), sushi restaurant (~6%), principal's office, living room, cafeteria (once or twice each).
+- **Classroom**
+  - **Kind**: room interior.
+  - **Scale**: desks about 0.7 character; whiteboard 2 characters wide; ceiling tiles visible about 3 characters up.
+  - **Built**: a three-walled room (whiteboard wall plus window wall); posters on the wall; camera sits behind a character's shoulder.
+  - **Depth**: foreground character shoulder (over-shoulder framing), middle desk, background whiteboard with posters.
+  - **Pieces**: repeated desks/chairs, posters, whiteboard; one room shell.
+  - **Surfaces**: flat bright colours, wood floor texture, white ceiling tiles.
+  - **Dressing**: 5 to 8 (posters, board text, flag, desks).
+  - **Light**: bright even daylight from windows, no strong shadows.
+  - **Sky**: window shows plain blue/white.
+- **School hallway**
+  - **Kind**: room interior.
+  - **Scale**: locker about 1.5 characters tall; hall roughly 4 characters wide.
+  - **Built**: a three-walled corridor with a row of lockers; one wall facing the camera.
+  - **Pieces**: red locker row repeated; blue/yellow stripe wall trim; glossy blue-tile floor.
+  - **Surfaces**: simple flat colours with reflective floor.
+  - **Dressing**: 2 to 3 (lockers, wall posters).
+  - **Light**: bright, even.
+- **House front (porch, lawn, patio)**
+  - **Kind**: exterior yard.
+  - **Scale**: porch steps about 0.5 character each; house wall 3 to 4 characters tall; hanging topiary balls and a pink blossom tree about 2 to 3 characters.
+  - **Built**: a single facade row with yard in front, neighbours as blocks behind; sky visible.
+  - **Depth**: foreground characters/steps, mid lawn and fence, background white house and blue sky.
+  - **Pieces**: white-blue siding house, white picket fence, round topiary and blossom tree repeated; van parked.
+  - **Surfaces**: grass texture, wood steps, flat white siding.
+  - **Dressing**: 3 to 6.
+  - **Light**: bright sun, clean blue sky.
+  - **Sky**: saturated blue; distance closed by neighbouring houses.
+- **Reuse tricks**: pastel backdrop frames reused for phone/translation UI shots (abstract set, no real place); the same house front shown from steps, lawn and patio sides; classroom shown from over-the-shoulder and close on the board.
+
+## R23
+- **Locations**: about 6 real places. Bedroom (~30%, mostly night, reused), kitchen/marble counter/kitchen island (~25%, reused), house exterior/suburban street (~13%, night), hallway and living room (~10%), a front porch by day (once), seaside balcony at sunset (once), dog dining shot (once).
+- **Bedroom**
+  - **Kind**: room interior.
+  - **Scale**: bed about 1 character tall; a phone UI is the main prop; ceiling not visible.
+  - **Built**: tight three-walled framings with a close wall; phone screen graphics fill the frame.
+  - **Depth**: shallow: foreground phone/clock, wall behind, no distance.
+  - **Pieces**: bed, wall, alarm clock; one room recoloured by blue light.
+  - **Surfaces**: flat blue-violet paint, fabric bed.
+  - **Dressing**: 1 to 3 (alarm clock, pillows).
+  - **Light**: night blue ambient with a red clock glow; moody.
+- **Kitchen**
+  - **Kind**: room interior.
+  - **Scale**: island and stools about 0.8 to 1 character high; kitchen about 6 to 8 characters wide; ceiling about 3 characters.
+  - **Built**: a full open kitchen with island, cabinets, range hood, white fridge; seen across the room (camera behind a character), so probably more than three walls.
+  - **Depth**: foreground character, middle stools and island, background cabinets and striped wallpaper.
+  - **Pieces**: wallpaper stripes, cabinets, stools; marble counter close-ups.
+  - **Surfaces**: detailed (marble, wood, label textures on spice jar), realistic lighting.
+  - **Dressing**: 5 to 8 items.
+  - **Light**: warm pendants and window light; soft shadows and dark night variants.
+- **Suburban street at night**
+  - **Kind**: exterior street.
+  - **Scale**: houses about 5 to 6 characters tall; fence about 0.6 character.
+  - **Built**: a row of houses across a street with fences, a car with headlights and a police car, fall leaves on the ground; sky visible.
+  - **Depth**: foreground leaves/fence, mid car, houses behind under dark blue sky.
+  - **Pieces**: repeated house shape with white porch and picket fences; lamp post.
+  - **Surfaces**: simple textures, dark.
+  - **Dressing**: 5 to 8 (cars, leaves, fences, lamp posts).
+  - **Light**: headlights, police lights, porch lamp glow, moonlit blue ambient.
+- **Reuse tricks**: the same street at night versus a bright autumn porch by day; bedroom/kitchen/hallway all rely on blue light and close framing; phone UI graphics used as a set stand-in.
+
+## R24
+- **Locations**: about 6 real places. Suburban street (~35%, reused heavily), house front/entrance/doorway/lawn (~25%), dusty desert and dust storm (~17%), warehouse (~3%), wooden door close-ups (~4%), house interior (~4%), wedding arch/patio (~2%).
+- **Suburban street**
+  - **Kind**: exterior street, vanishing-point road.
+  - **Scale**: road about 4 to 6 characters wide; houses about 4 to 5 characters tall; power pole about 8 characters.
+  - **Built**: a full long street (the wide shows a road to the horizon with two rows of identical houses); camera can go along it; sky visible.
+  - **Depth**: foreground road, middle rows of houses with yards, far haze where houses merge into fog.
+  - **Pieces**: same low tan house with red roof repeated dozens of times (a single house design plus a few variants), utility poles, dark furry monster figures placed along both sides.
+  - **Surfaces**: asphalt with lane marks, grass patches, flat stucco walls; semi-realistic lighting.
+  - **Dressing**: 4 to 8 (poles, wires, cars, monsters, leaf debris, bushes).
+  - **Light**: sun and cloud sky; hazy.
+  - **Sky**: pale blue, haze; fog at horizon.
+- **House entrance / yard**
+  - **Kind**: exterior.
+  - **Scale**: door about 2 to 2.5 characters; house wall 3 to 4 characters; the furry monster about 3 to 4 characters.
+  - **Built**: single facade, door, covered carport; backdrop of another house behind; no deeper block.
+  - **Pieces**: cream stucco house with brown door and white frame repeated; red tile roof.
+  - **Surfaces**: stucco, concrete, wood-grain door, grass.
+  - **Dressing**: 2 to 5 (mailbox slot, post light, bushes).
+  - **Light**: sun, soft shadows.
+- **Desert / dust storm**
+  - **Kind**: landscape.
+  - **Scale**: no reference; the horizon is flat.
+  - **Built**: a flat plain with a few grass tufts; essentially ground plus fog dome.
+  - **Depth**: ground, then orange fog that swallows everything within a short distance.
+  - **Surfaces**: orange dirt noise texture.
+  - **Dressing**: nearly none (a few tufts).
+  - **Light**: sun glow, orange gradient sky; dusk red sky variant.
+- **Reuse tricks**: the same street shown hazy, windy with clouds, and turned into desert fog via a colour swap; fog hides the lack of a built horizon; house fronts reused with new characters/props; wooden-door and floor close-ups as filler places.
+
+## R25
+- **Locations**: about 7 real places. Foggy forest (~38%, reused, includes clearing/graveyard), tudor street (~7%), suburban street with lamp posts (~8%), house porch (~5%), living room (~9%), bedroom (~5%), staircase hall (~5%), narrow alley (~5%).
+- **Foggy forest / graveyard**
+  - **Kind**: landscape.
+  - **Scale**: trees about 4 to 8 character heights; tall stilt-legged creatures about 6+ characters.
+  - **How much is built**: an open forest plane with clearing; fog dome closes it; camera can move forward along a glowing path.
+  - **Depth**: foreground glowing footprints, middle trees, far trees fade into deep blue fog (clear atmospheric layering).
+  - **Pieces**: round-canopy tree silhouette repeated, gravestones, ground glow decals; about 2 to 3 tree designs.
+  - **Surfaces**: dark flat blue, soft textures; footprint decal trails in red or cyan.
+  - **Dressing**: 3 to 6 (fireflies/particles, glowing footprints, gravestones, creature).
+  - **Light**: glowing decals (red or blue), moonlight; volumetric fog; soft shadows.
+  - **Sky**: deep blue gradient, stars barely visible; fog hides the horizon.
+- **Suburban / tudor street**
+  - **Kind**: exterior street, night.
+  - **Scale**: lamp posts about 3 to 4 characters tall; street about 5 characters wide; houses 4 to 6 characters.
+  - **Built**: a full street with sidewalks on both sides, fences, houses; tudor street shows a long row of half-timber facades to a vanishing point.
+  - **Depth**: foreground lamp post and character, middle lamp row, far lights fading in fog.
+  - **Pieces**: lamp post repeated every few metres, same house blocks, white fence sections, trees (pink blossom, round dark); roughly 3 to 5 house designs.
+  - **Surfaces**: smooth paving tiles with reflective wet look; clean block shapes.
+  - **Dressing**: 6 to 10 (lamps, mailboxes, cars, trees, fences, glowing footprints).
+  - **Light**: warm lamp glows, lit windows, glowing footprint decals, reflections on the ground.
+  - **Sky**: dark blue night, a few stars.
+- **Interiors (living room, bedroom, staircase)**
+  - **Kind**: room interior.
+  - **Scale**: door about 2 to 2.5 characters, stairs steps about 0.3 character; ceiling about 3 characters.
+  - **Built**: three-walled rooms with one corner shown; the staircase hall has banisters and a runner rug.
+  - **Pieces**: striped wallpaper (yellow), red rug, bed with lamp, dark window frames.
+  - **Surfaces**: smooth painted blocks, wood floor, wallpaper stripes; realistic lighting.
+  - **Dressing**: 3 to 6 (lamp, bed, rug, wall art, nightstand).
+  - **Light**: warm lamp pool against dark blue, soft shadows, light bleeding from porch.
+- **Reuse tricks**: the forest, street and alley reuse the same glowing-footprint decal in red or cyan or green to relabel mood; fog and darkness hide ends of the set; the same house shown inside (warm) and outside (blue night).
+
+## Across these videos
+- Interiors are usually built as a three-walled room with the camera held tight (over-shoulder, high corner or one wall plus floor); the fourth wall and ceiling are almost never visible.
+- Typical scale numbers seen: door 2 to 3 character heights, picket fence 0.6 to 0.8, sofa or counter about 0.8, house wall 3 to 6, tall buildings or trees 4 to 15; streets about 4 to 6 characters wide.
+- Exteriors are one long street, plaza or forest plane that looks built along one axis; shots from the other direction are rare, so cannot tell if they are full 360 degree places.
+- The depth recipe is nearly always foreground character or prop, a middle row of repeated blocks (houses, trees, lamp posts), then a background that fades into haze, fog, dark blue or an orange tint; distance is closed by fog, sky or a wall of buildings.
+- Repetition is heavy: one house design, one tree or one lamp post is cloned along a street; typically only 3 to 6 unique building designs per exterior.
+- Surfaces are mostly flat colour or simple repeated textures (planks, bricks, stone blocks, asphalt, snow); a few of the newer videos (R23, R24, R25) use more realistic materials and soft lighting.
+- Dressing is light: 2 to 4 items in interiors and about 4 to 8 in exteriors (fences, poles, cars, lamps, mailboxes, trees, posters).
+- Light comes from the sky or sun by day, and by night from lamp posts, porch lamps, lit windows, phone screens or glowing decals; shadows are soft or barely visible in flat videos and visible in the realistic ones.
+- The same place is reused under different colour grades and times of day (snow day vs night, gold vs ice, hazy street vs desert dust, warm vs blue night) rather than building new places.
+- Skies are plain colour gradients with some clouds; stars, a moon or a planet appear at night; space or an abstract plain backdrop appears in stylised videos (R18, R21, R22).
+- Many shots are close-ups of a wall, floor, door or prop (log, trunk, door slot, phone) that stand in for a whole place and need almost no set.

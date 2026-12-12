@@ -1,0 +1,102 @@
+{
+ "video": "R10",
+ "shots": 92,
+ "location_labels": [
+  [
+   "cobbled street",
+   28
+  ],
+  [
+   "town square",
+   12
+  ],
+  [
+   "cobbled square",
+   10
+  ],
+  [
+   "stone gate",
+   7
+  ],
+  [
+   "gate",
+   5
+  ],
+  [
+   "town street",
+   5
+  ],
+  [
+   "street",
+   4
+  ],
+  [
+   "stone wall",
+   2
+  ],
+  [
+   "bakery counter",
+   2
+  ],
+  [
+   "wooden table",
+   2
+  ],
+  [
+   "alley",
+   2
+  ],
+  [
+   "cobbled town square",
+   1
+  ],
+  [
+   "stone square",
+   1
+  ],
+  [
+   "bright corridor, glow",
+   1
+  ],
+  [
+   "room interior",
+   1
+  ],
+  [
+   "stone building",
+   1
+  ],
+  [
+   "stone circle",
+   1
+  ],
+  [
+   "stone doorway",
+   1
+  ],
+  [
+   "plaza",
+   1
+  ],
+  [
+   "misty field",
+   1
+  ],
+  [
+   "stone steps",
+   1
+  ],
+  [
+   "square",
+   1
+  ],
+  [
+   "outdoor",
+   1
+  ],
+  [
+   "end card",
+   1
+  ]
+ ]
+}

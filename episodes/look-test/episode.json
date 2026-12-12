@@ -1,0 +1,31 @@
+{
+  "id": "look-test",
+  "title": "Nobody waves first (look test)",
+  "script": "In this town, nobody waves first. It's the only rule. Then there's me. I wave at everyone, every single morning. Mia says it's weird. Today, she waved back.",
+  "timing": {"mode": "draft", "wpm": 200},
+  "look": {"lighting": "Blue Sky Day", "grade": "Reference", "quality": "Balanced"},
+  "set": {"dir": "suburban"},
+  "cast": {
+    "hero": {"character": "hero", "at": [-0.8, 0.02, 7.2]},
+    "mia": {"character": "mia", "at": [0.9, 0.02, 10]}
+  },
+  "keys": [
+    {"at": 0, "who": "hero", "face": "happy"},
+    {"at": 0.1, "who": "hero", "to": [-0.8, 0.02, 10]},
+    {"at": "then there's me", "who": "hero", "pose": "wave", "face": "grin"},
+    {"at": "then there's me", "who": "mia", "ry": -0.9, "face": "worried"},
+    {"at": "mia says", "who": "hero", "pose": "idle", "face": "happy"},
+    {"at": "mia says", "who": "mia", "ry": 0, "face": "pain"},
+    {"at": "today", "who": "hero", "face": "shock"},
+    {"at": "today", "who": "mia", "pose": "wave", "face": "happy"},
+    {"at": "first it's the", "who": "mia", "pose": "pointUp", "face": "grin"}
+  ],
+  "shots": [
+    {"at": 0, "on": "hero", "off": [0.85, -0.85, 0], "dist": 11.5, "yaw": 0.25, "pitch": 0.08, "move": "push"},
+    {"at": "then there's me", "on": "hero", "off": [0, -0.6, 0], "dist": 5.75, "yaw": -0.2, "pitch": 0.04, "move": "push"},
+    {"at": "i wave at", "on": "hero", "dist": 2.7, "yaw": 0.15, "move": "push"},
+    {"at": "mia says", "on": "mia", "dist": 1.5, "yaw": -0.15, "move": "push"},
+    {"at": "today", "on": "mia", "off": [-0.85, -0.6, 0], "dist": 8.4, "yaw": 0.2, "pitch": 0.04, "move": "push", "frame": "center"},
+    {"at": "nobody waves first", "on": "hero", "off": [0.85, -0.85, 0], "dist": 11.5, "yaw": 0.25, "pitch": 0.08, "move": "push"}
+  ]
+}

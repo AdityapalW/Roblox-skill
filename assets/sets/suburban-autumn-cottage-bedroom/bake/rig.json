@@ -1,0 +1,73 @@
+{
+ "note": "Light rig for tools/bake_light.py. Positions are in the set's own three.js coordinates (Y up). gain: brightness in the engine (exposure), set so the picture lands near the reference interior brightness; changing it needs no re-bake if bake.json is edited too. lights: point lights for the cast only (baked surfaces ignore live lights), at the glowing object, in set coordinates. agx: brightness used instead of gain when look.fx.tone is 'agx'; about 1.25 x 2^(Blender exposure) lands on the Cycles still.",
+ "glass": [
+  "Clear window glass"
+ ],
+ "modes": {
+  "day": {
+   "sky": [
+    0.45,
+    0.65,
+    1.0
+   ],
+   "skyStrength": 1.5,
+   "sun": {
+    "from": [
+     2.5,
+     1.5,
+     -2.4
+    ],
+    "energy": 9,
+    "color": [
+     1,
+     0.95,
+     0.86
+    ],
+    "angle": 1.0
+   },
+   "gain": 8,
+   "agx": 1.5
+  },
+  "night": {
+   "sky": [
+    0.01,
+    0.02,
+    0.06
+   ],
+   "skyStrength": 0.3,
+   "glow": {
+    "Ochre lampshade": {
+     "color": [
+      1,
+      0.62,
+      0.3
+     ],
+     "strength": 18,
+     "show": "#ffd9a0"
+    }
+   },
+   "gain": 4,
+   "lights": [
+    {
+     "p": [
+      1.95,
+      1.12,
+      -0.95
+     ],
+     "color": "#ffb469",
+     "power": 5
+    }
+   ],
+   "agx": 1.25
+  }
+ },
+ "lighting": {
+  "Interior Warm": "night",
+  "Blue Night": "night",
+  "Blue Night Storm": "night",
+  "Night": "night",
+  "Moonlit Memory": "night",
+  "Night Storm": "night"
+ },
+ "default": "day"
+}

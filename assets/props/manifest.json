@@ -1,0 +1,2202 @@
+[
+ {
+  "id": "ache-glow",
+  "label": "Ache glow: a dull amber knot of light (the hurt that moves)",
+  "file": "ache-glow.glb",
+  "height": 0.4,
+  "size": [
+   0.5743,
+   0.4,
+   0.5367
+  ],
+  "tags": [
+   "ep3",
+   "glow",
+   "effect",
+   "ache",
+   "pain"
+  ],
+  "notes": "0.4 m ball, centre 0.2 m up. See-through shells; pulse with scale keys, glide between people with `to`. Draft.",
+  "triangles": 816,
+  "bytes": 82628
+ },
+ {
+  "id": "cane-wood",
+  "label": "Wooden walking cane",
+  "file": "cane-wood.glb",
+  "height": 1.08,
+  "size": [
+   0.11,
+   1.08,
+   0.305
+  ],
+  "tags": [
+   "ep3",
+   "cane",
+   "walking stick",
+   "old"
+  ],
+  "notes": "1.06 m, handle points +Z. Draft.",
+  "grip": {
+   "at": [
+    0,
+    1,
+    0.04
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 364,
+  "bytes": 37308
+ },
+ {
+  "id": "card-crayon",
+  "label": "Get well card, inside: \"For Nana\" signed in crayon",
+  "file": "card-crayon.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 43860
+ },
+ {
+  "id": "card-drawer-fill",
+  "label": "A drawer-full of cards standing on edge (a 1 m row)",
+  "file": "card-drawer-fill.glb",
+  "height": 0.3281,
+  "size": [
+   1.0277,
+   0.3281,
+   0.3782
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "drawer",
+   "row"
+  ],
+  "notes": "1.0 m long on x, 0.34 deep, 0.33 high. Sits in an open drawer or on a desk top. Draft.",
+  "triangles": 552,
+  "bytes": 55460
+ },
+ {
+  "id": "card-folded",
+  "label": "Get well card, folded shut (blank outside)",
+  "file": "card-folded.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.023
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized). Lay it flat with rot [-1.57, 0, 0]. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 36,
+  "bytes": 6728
+ },
+ {
+  "id": "card-front",
+  "label": "Get well card, front: teddy bear with a bandage",
+  "file": "card-front.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 24200
+ },
+ {
+  "id": "card-inside",
+  "label": "Get well card, inside: \"For Nana\" and a pen signature",
+  "file": "card-inside.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 40464
+ },
+ {
+  "id": "card-pile",
+  "label": "Pile of twelve folded cards",
+  "file": "card-pile.glb",
+  "height": 0.2695,
+  "size": [
+   0.5615,
+   0.2695,
+   0.6152
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "pile",
+   "stack",
+   "paper"
+  ],
+  "notes": "Lies flat on a table. Draft.",
+  "triangles": 144,
+  "bytes": 16284
+ },
+ {
+  "id": "card-pile-small",
+  "label": "Three folded cards in a loose pile",
+  "file": "card-pile-small.glb",
+  "height": 0.067,
+  "size": [
+   0.5047,
+   0.067,
+   0.5864
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "pile",
+   "stack",
+   "paper"
+  ],
+  "notes": "Lies flat on a table. Draft.",
+  "triangles": 36,
+  "bytes": 5912
+ },
+ {
+  "id": "card-stamped",
+  "label": "Get well card with a red name stamp across it",
+  "file": "card-stamped.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 82768
+ },
+ {
+  "id": "crayon-red",
+  "label": "Red crayon (oversized, tip down)",
+  "file": "crayon-red.glb",
+  "height": 0.26,
+  "size": [
+   0.0704,
+   0.26,
+   0.074
+  ],
+  "tags": [
+   "ep3",
+   "crayon",
+   "draw",
+   "child"
+  ],
+  "notes": "0.26 m. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.16,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 120,
+  "bytes": 13916
+ },
+ {
+  "id": "crutch",
+  "label": "Aluminium crutch",
+  "file": "crutch.glb",
+  "height": 1.355,
+  "size": [
+   0.26,
+   1.355,
+   0.08
+  ],
+  "tags": [
+   "ep3",
+   "crutch",
+   "injury",
+   "leg"
+  ],
+  "notes": "1.36 m. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.9,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 400,
+  "bytes": 40732
+ },
+ {
+  "id": "dino-hood",
+  "label": "Green dinosaur hood (onesie hood with teeth and spikes)",
+  "file": "dino-hood.glb",
+  "height": 1.16,
+  "size": [
+   1.16,
+   1.16,
+   1.52
+  ],
+  "tags": [
+   "dinosaur",
+   "hood",
+   "onesie",
+   "headwear",
+   "pyjamas"
+  ],
+  "notes": "Headwear, HEAD units: the opening is 0.96 wide and 0.8 tall for the cast head (1 wide, 0.76 tall), face side open on +Z, base at the chin line. On a 0.63 m wide head: h 0.8, held on the head with offset [0, -0.26, -0.03].",
+  "triangles": 240,
+  "bytes": 27228
+ },
+ {
+  "id": "drool-bubble",
+  "label": "Drool bubble",
+  "file": "drool-bubble.glb",
+  "height": 0.12,
+  "size": [
+   0.12,
+   0.12,
+   0.1175
+  ],
+  "tags": [
+   "drool",
+   "bubble",
+   "sleep"
+  ],
+  "notes": "12 cm ball. Place at a sleeping mouth.",
+  "triangles": 332,
+  "bytes": 34208
+ },
+ {
+  "id": "echo-figure",
+  "label": "Echo · hunched creature in torn grey linen",
+  "file": "echo-figure.glb",
+  "height": 3.3,
+  "size": [
+   2.7074,
+   3.3,
+   1.9897
+  ],
+  "tags": [
+   "echoes",
+   "creature",
+   "sheet",
+   "horror"
+  ],
+  "notes": "3.3 m, +Z forward, floor-centred. Posed mesh for the existing Echo prop sway. Weathered skin and linen artwork embedded.",
+  "triangles": 46728,
+  "bytes": 5440788
+ },
+ {
+  "id": "falling-star",
+  "label": "Falling star: white-hot point with a long thin trail",
+  "file": "falling-star.glb",
+  "height": 73,
+  "size": [
+   6,
+   73,
+   6
+  ],
+  "tags": [
+   "echoes",
+   "effect",
+   "meteor",
+   "star",
+   "comet",
+   "night"
+  ],
+  "notes": "Head at the base, trail up +Y, 73 m. Tilt with rot so the trail runs behind; move with a linear `to`. Cold white, see-through.",
+  "triangles": 1452,
+  "bytes": 149648
+ },
+ {
+  "id": "fireworks-box",
+  "label": "Box of firework rockets",
+  "file": "fireworks-box.glb",
+  "height": 0.94,
+  "size": [
+   0.6,
+   0.94,
+   0.41
+  ],
+  "tags": [
+   "ep3",
+   "fireworks",
+   "rocket",
+   "shop"
+  ],
+  "notes": "0.6 m wide, rockets to 0.95 m. Front faces +Z. Draft.",
+  "triangles": 304,
+  "bytes": 35536
+ },
+ {
+  "id": "gear-ring",
+  "label": "Ring of left-behind gear: 18 packs, 18 pairs of boots, 18 lanterns",
+  "file": "gear-ring.glb",
+  "height": 1.2813,
+  "size": [
+   34.513,
+   1.2813,
+   34.7793
+  ],
+  "tags": [
+   "echoes",
+   "backpack",
+   "boots",
+   "lantern",
+   "gear",
+   "ring"
+  ],
+  "notes": "Radius about 16.5 m, centred on its own origin: place it at the dead-town crater centre (0, 0, -75). Draft.",
+  "triangles": 13824,
+  "bytes": 1337228
+ },
+ {
+  "id": "grass-tuft",
+  "label": "Tuft of long grass",
+  "file": "grass-tuft.glb",
+  "height": 0.6004,
+  "size": [
+   0.7421,
+   0.6004,
+   0.7029
+  ],
+  "tags": [
+   "echoes",
+   "grass",
+   "tuft",
+   "plant",
+   "wind"
+  ],
+  "notes": "0.6 m tall, 0.5 m across. Give it sway { angle: 0.3, period: 0.2 } near wind.",
+  "triangles": 22,
+  "bytes": 6760
+ },
+ {
+  "id": "hair-auburn-short-messy-fringe",
+  "label": "Hair: Auburn short, messy fringe",
+  "file": "hair-auburn-short-messy-fringe.glb",
+  "height": 0.9388,
+  "size": [
+   1.4136,
+   0.9388,
+   1.3561
+  ],
+  "tags": [
+   "hair",
+   "auburn",
+   "short",
+   "messy",
+   "fringe"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 7). Front faces +Z. Wear with cast { \"hair\": \"hair-auburn-short-messy-fringe\" }.",
+  "grip": {
+   "at": [
+    -0.0533,
+    0.3188,
+    0.0508
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1562,
+  "bytes": 71020
+ },
+ {
+  "id": "hair-black-blue-pigtails-fringe",
+  "label": "Hair: Black with blue fringe, long low pigtails",
+  "file": "hair-black-blue-pigtails-fringe.glb",
+  "height": 2.1795,
+  "size": [
+   1.3754,
+   2.1795,
+   1.246
+  ],
+  "tags": [
+   "hair",
+   "black",
+   "blue",
+   "pigtails",
+   "fringe"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 24). Front faces +Z. Wear with cast { \"hair\": \"hair-black-blue-pigtails-fringe\" }. Caution: the long front pigtails pass through the shoulders and chest in full-body shots; best for close-ups.",
+  "grip": {
+   "at": [
+    0,
+    1.4695,
+    -0.007
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 2914,
+  "bytes": 177008
+ },
+ {
+  "id": "hair-black-long-braided-crown",
+  "label": "Hair: Black long, braided crown band",
+  "file": "hair-black-long-braided-crown.glb",
+  "height": 1.9302,
+  "size": [
+   1.5866,
+   1.9302,
+   1.9476
+  ],
+  "tags": [
+   "hair",
+   "black",
+   "long",
+   "braided",
+   "crown"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 5). Front faces +Z. Wear with cast { \"hair\": \"hair-black-long-braided-crown\" }.",
+  "grip": {
+   "at": [
+    0.0044,
+    1.3302,
+    0.4168
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1330,
+  "bytes": 125040
+ },
+ {
+  "id": "hair-black-orange-messy-ahoge",
+  "label": "Hair: Black medium messy, orange streaks, ahoge, X clip",
+  "file": "hair-black-orange-messy-ahoge.glb",
+  "height": 1.8606,
+  "size": [
+   1.7936,
+   1.8606,
+   1.6285
+  ],
+  "tags": [
+   "hair",
+   "black",
+   "orange",
+   "messy",
+   "ahoge"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 29). Front faces +Z. Wear with cast { \"hair\": \"hair-black-orange-messy-ahoge\" }.",
+  "grip": {
+   "at": [
+    0.013,
+    0.7706,
+    0.2163
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 4387,
+  "bytes": 281380
+ },
+ {
+  "id": "hair-black-red-twin-pigtails",
+  "label": "Hair: Black long twin pigtails, red highlights, red X clip",
+  "file": "hair-black-red-twin-pigtails.glb",
+  "height": 3.06,
+  "size": [
+   4.9088,
+   3.06,
+   3.4328
+  ],
+  "tags": [
+   "hair",
+   "black",
+   "red",
+   "twin",
+   "pigtails"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 25). Front faces +Z. Wear with cast { \"hair\": \"hair-black-red-twin-pigtails\" }. Twin tails spread very wide; the lower back of the head is bare under the bun.",
+  "grip": {
+   "at": [
+    0,
+    2.32,
+    0.9781
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 3509,
+  "bytes": 817616
+ },
+ {
+  "id": "hair-blond-brown-ribbon-bow",
+  "label": "Hair: Blond and brown long, black ribbon bow",
+  "file": "hair-blond-brown-ribbon-bow.glb",
+  "height": 2.1115,
+  "size": [
+   1.6343,
+   2.1115,
+   1.4181
+  ],
+  "tags": [
+   "hair",
+   "blond",
+   "brown",
+   "ribbon",
+   "bow"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 19). Front faces +Z. Wear with cast { \"hair\": \"hair-blond-brown-ribbon-bow\" }.",
+  "grip": {
+   "at": [
+    -0.004,
+    1.4215,
+    0.0735
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 3881,
+  "bytes": 539196
+ },
+ {
+  "id": "hair-blond-long-layered-sides",
+  "label": "Hair: Blond long, layered strands swept to the sides",
+  "file": "hair-blond-long-layered-sides.glb",
+  "height": 1.8024,
+  "size": [
+   1.3131,
+   1.8024,
+   1.4213
+  ],
+  "tags": [
+   "hair",
+   "blond",
+   "long",
+   "layered",
+   "sides"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 3). Front faces +Z. Wear with cast { \"hair\": \"hair-blond-long-layered-sides\" }.",
+  "grip": {
+   "at": [
+    0.0305,
+    1.1524,
+    0.0666
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1048,
+  "bytes": 147344
+ },
+ {
+  "id": "hair-blond-short-spiky",
+  "label": "Hair: Blond short, spiky tufts on top",
+  "file": "hair-blond-short-spiky.glb",
+  "height": 1.0086,
+  "size": [
+   1.3397,
+   1.0086,
+   1.3227
+  ],
+  "tags": [
+   "hair",
+   "blond",
+   "short",
+   "spiky"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 4). Front faces +Z. Wear with cast { \"hair\": \"hair-blond-short-spiky\" }.",
+  "grip": {
+   "at": [
+    0.0023,
+    0.3286,
+    0.0424
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 626,
+  "bytes": 305868
+ },
+ {
+  "id": "hair-blue-short-spiky",
+  "label": "Hair: Blue short, spiky",
+  "file": "hair-blue-short-spiky.glb",
+  "height": 1.3987,
+  "size": [
+   1.3318,
+   1.3987,
+   1.5403
+  ],
+  "tags": [
+   "hair",
+   "blue",
+   "short",
+   "spiky"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 28). Front faces +Z. Wear with cast { \"hair\": \"hair-blue-short-spiky\" }.",
+  "grip": {
+   "at": [
+    -0.0492,
+    0.6387,
+    0.1318
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 238,
+  "bytes": 12660
+ },
+ {
+  "id": "hair-brown-long-braided-crown",
+  "label": "Hair: Dark brown long, braided crown band",
+  "file": "hair-brown-long-braided-crown.glb",
+  "height": 1.9302,
+  "size": [
+   1.5866,
+   1.9302,
+   1.9476
+  ],
+  "tags": [
+   "hair",
+   "brown",
+   "long",
+   "braided",
+   "crown"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 2). Front faces +Z. Wear with cast { \"hair\": \"hair-brown-long-braided-crown\" }.",
+  "grip": {
+   "at": [
+    0.0044,
+    1.3302,
+    0.4168
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1330,
+  "bytes": 125124
+ },
+ {
+  "id": "hair-magenta-teal-short-tousled",
+  "label": "Hair: Magenta top, teal sides, short tousled",
+  "file": "hair-magenta-teal-short-tousled.glb",
+  "height": 0.9931,
+  "size": [
+   1.2524,
+   0.9931,
+   1.2232
+  ],
+  "tags": [
+   "hair",
+   "magenta",
+   "teal",
+   "short",
+   "tousled"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 30). Front faces +Z. Wear with cast { \"hair\": \"hair-magenta-teal-short-tousled\" }.",
+  "grip": {
+   "at": [
+    -0.0055,
+    0.3431,
+    0.0159
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 2338,
+  "bytes": 205648
+ },
+ {
+  "id": "hair-navy-short-anime-tousled",
+  "label": "Hair: Navy short, anime tousled fringe",
+  "file": "hair-navy-short-anime-tousled.glb",
+  "height": 1.249,
+  "size": [
+   1.2747,
+   1.249,
+   1.2528
+  ],
+  "tags": [
+   "hair",
+   "navy",
+   "short",
+   "anime",
+   "tousled"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 26). Front faces +Z. Wear with cast { \"hair\": \"hair-navy-short-anime-tousled\" }.",
+  "grip": {
+   "at": [
+    0.0054,
+    0.538,
+    0.0146
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 36508,
+  "bytes": 1679936
+ },
+ {
+  "id": "hair-pink-black-short-pigtails",
+  "label": "Hair: Pink and black short bob, side pigtail tufts",
+  "file": "hair-pink-black-short-pigtails.glb",
+  "height": 1.5111,
+  "size": [
+   1.5361,
+   1.5111,
+   1.1314
+  ],
+  "tags": [
+   "hair",
+   "pink",
+   "black",
+   "short",
+   "pigtails"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 22). Front faces +Z. Wear with cast { \"hair\": \"hair-pink-black-short-pigtails\" }.",
+  "grip": {
+   "at": [
+    0.0025,
+    0.8711,
+    0.0098
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 3964,
+  "bytes": 299876
+ },
+ {
+  "id": "hair-pink-black-shoulder-bangs",
+  "label": "Hair: Pink and black shoulder-length, bangs (top piece only)",
+  "file": "hair-pink-black-shoulder-bangs.glb",
+  "height": 1.5097,
+  "size": [
+   1.5614,
+   1.5097,
+   1.32
+  ],
+  "tags": [
+   "hair",
+   "pink",
+   "black",
+   "shoulder",
+   "bangs"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 23a). Front faces +Z. Wear with cast { \"hair\": \"hair-pink-black-shoulder-bangs\" }.",
+  "grip": {
+   "at": [
+    0.0032,
+    0.9197,
+    0.1
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 24914,
+  "bytes": 848100
+ },
+ {
+  "id": "hair-pink-black-shoulder-full",
+  "label": "Hair: Pink and black shoulder-length, bangs (all pieces)",
+  "file": "hair-pink-black-shoulder-full.glb",
+  "height": 3.2491,
+  "size": [
+   2.1559,
+   3.2491,
+   1.32
+  ],
+  "tags": [
+   "hair",
+   "pink",
+   "black",
+   "shoulder",
+   "full"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 23b). Front faces +Z. Wear with cast { \"hair\": \"hair-pink-black-shoulder-full\" }.",
+  "grip": {
+   "at": [
+    -0.0001,
+    2.6591,
+    0.1
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 28117,
+  "bytes": 983240
+ },
+ {
+  "id": "hair-pink-blue-wavy-long",
+  "label": "Hair: Pink and blue long wavy, bangs",
+  "file": "hair-pink-blue-wavy-long.glb",
+  "height": 2.2937,
+  "size": [
+   2.2083,
+   2.2937,
+   1.4284
+  ],
+  "tags": [
+   "hair",
+   "pink",
+   "blue",
+   "wavy",
+   "long"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 20). Front faces +Z. Wear with cast { \"hair\": \"hair-pink-blue-wavy-long\" }.",
+  "grip": {
+   "at": [
+    0.0396,
+    1.3837,
+    0.0982
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 3216,
+  "bytes": 222040
+ },
+ {
+  "id": "hair-pink-white-wavy-ponytail",
+  "label": "Hair: Pink and white long wavy, high ponytail",
+  "file": "hair-pink-white-wavy-ponytail.glb",
+  "height": 2.6476,
+  "size": [
+   1.7025,
+   2.6476,
+   1.3835
+  ],
+  "tags": [
+   "hair",
+   "pink",
+   "white",
+   "wavy",
+   "ponytail"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 21). Front faces +Z. Wear with cast { \"hair\": \"hair-pink-white-wavy-ponytail\" }.",
+  "grip": {
+   "at": [
+    -0.0011,
+    1.8676,
+    0.0867
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 3982,
+  "bytes": 264828
+ },
+ {
+  "id": "hair-purple-striped-long-braid",
+  "label": "Hair: Purple/blue striped long, back braid",
+  "file": "hair-purple-striped-long-braid.glb",
+  "height": 2.2414,
+  "size": [
+   1.2529,
+   2.2414,
+   1.4506
+  ],
+  "tags": [
+   "hair",
+   "purple",
+   "striped",
+   "long",
+   "braid"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 16a). Front faces +Z. Wear with cast { \"hair\": \"hair-purple-striped-long-braid\" }.",
+  "grip": {
+   "at": [
+    -0.0013,
+    1.6214,
+    0.0627
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 2136,
+  "bytes": 199908
+ },
+ {
+  "id": "hair-purple-striped-short-tousled",
+  "label": "Hair: Purple/blue striped short, tousled",
+  "file": "hair-purple-striped-short-tousled.glb",
+  "height": 1.0675,
+  "size": [
+   1.254,
+   1.0675,
+   1.2239
+  ],
+  "tags": [
+   "hair",
+   "purple",
+   "striped",
+   "short",
+   "tousled"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 16b). Front faces +Z. Wear with cast { \"hair\": \"hair-purple-striped-short-tousled\" }.",
+  "grip": {
+   "at": [
+    -0.0033,
+    0.4175,
+    0.0093
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 2338,
+  "bytes": 204128
+ },
+ {
+  "id": "hair-red-high-ponytail",
+  "label": "Hair: Deep red high ponytail",
+  "file": "hair-red-high-ponytail.glb",
+  "height": 1.9696,
+  "size": [
+   1.2763,
+   1.9696,
+   1.364
+  ],
+  "tags": [
+   "hair",
+   "red",
+   "high",
+   "ponytail"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 18). Front faces +Z. Wear with cast { \"hair\": \"hair-red-high-ponytail\" }.",
+  "grip": {
+   "at": [
+    0,
+    1.2996,
+    0.16
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 3519,
+  "bytes": 235256
+ },
+ {
+  "id": "hair-red-long-braided-crown",
+  "label": "Hair: Red long, braided crown band",
+  "file": "hair-red-long-braided-crown.glb",
+  "height": 1.9302,
+  "size": [
+   1.5866,
+   1.9302,
+   1.9476
+  ],
+  "tags": [
+   "hair",
+   "red",
+   "long",
+   "braided",
+   "crown"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 31d). Front faces +Z. Wear with cast { \"hair\": \"hair-red-long-braided-crown\" }.",
+  "grip": {
+   "at": [
+    0.0044,
+    1.3302,
+    0.4168
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1330,
+  "bytes": 140700
+ },
+ {
+  "id": "hair-shag-swept",
+  "label": "Hair: shaggy swept fringe with cowlick",
+  "file": "hair-shag-swept.glb",
+  "height": 1.1658,
+  "size": [
+   1.2008,
+   1.1658,
+   1.218
+  ],
+  "tags": [
+   "hair",
+   "spiky",
+   "short",
+   "fringe",
+   "cowlick"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Front faces +Z, fringe swept to the character's left, cowlick right of centre. Wear with cast { \"hair\": \"hair-shag-swept\", \"hairColor\": \"#F0DC2E\" }.",
+  "grip": {
+   "at": [
+    0,
+    0.4408,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1416,
+  "bytes": 138424
+ },
+ {
+  "id": "hair-white-short-anime-spikes",
+  "label": "Hair: White short anime spikes, single antenna tuft",
+  "file": "hair-white-short-anime-spikes.glb",
+  "height": 1.5031,
+  "size": [
+   1.3042,
+   1.5031,
+   1.298
+  ],
+  "tags": [
+   "hair",
+   "white",
+   "short",
+   "anime",
+   "spikes"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 27). Front faces +Z. Wear with cast { \"hair\": \"hair-white-short-anime-spikes\" }.",
+  "grip": {
+   "at": [
+    -0.0085,
+    0.6631,
+    0.002
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 8974,
+  "bytes": 352520
+ },
+ {
+  "id": "hair-white-short-spiky-fringe",
+  "label": "Hair: White short, spiky with side-swept fringe",
+  "file": "hair-white-short-spiky-fringe.glb",
+  "height": 1.2133,
+  "size": [
+   1.2875,
+   1.2133,
+   1.4082
+  ],
+  "tags": [
+   "hair",
+   "white",
+   "short",
+   "spiky",
+   "fringe"
+  ],
+  "notes": "Hair, not a held prop. HEAD units (head cube width = 1); grip.at is the head centre. Downloaded model, fitted to the cast head (hair review 15). Front faces +Z. Wear with cast { \"hair\": \"hair-white-short-spiky-fringe\" }.",
+  "grip": {
+   "at": [
+    0,
+    0.5033,
+    -0.0142
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1678,
+  "bytes": 69128
+ },
+ {
+  "id": "hut",
+  "label": "Wish hut · fieldstone and wet slate",
+  "file": "hut.glb",
+  "height": 5.32,
+  "size": [
+   4.8138,
+   5.32,
+   4.47
+  ],
+  "tags": [
+   "echoes",
+   "hut",
+   "cabin",
+   "stone",
+   "room"
+  ],
+  "notes": "Front and walkable doorway face +Z. Existing 1.10 × 2.20 m door opening and hinge maintained. Separate hut-door uses the episode swing keys.",
+  "triangles": 43652,
+  "bytes": 5657516
+ },
+ {
+  "id": "hut-door",
+  "label": "Wish hut door · weathered timber and iron",
+  "file": "hut-door.glb",
+  "height": 2.2,
+  "size": [
+   1.0998,
+   2.2,
+   0.1888
+  ],
+  "tags": [
+   "echoes",
+   "hut",
+   "door"
+  ],
+  "notes": "Front faces +Z. 1.10 × 2.20 m, hinge on -X. Existing pivot [-.55,0,0].",
+  "triangles": 840,
+  "bytes": 299608
+ },
+ {
+  "id": "leg-cast",
+  "label": "White plaster leg cast (a boot that hides the lower leg)",
+  "file": "leg-cast.glb",
+  "height": 0.95,
+  "size": [
+   0.56,
+   0.95,
+   0.79
+  ],
+  "tags": [
+   "ep3",
+   "cast",
+   "plaster",
+   "injury",
+   "leg"
+  ],
+  "notes": "0.95 m tall, 0.56 wide: stand it over a character's lower leg. Draft.",
+  "triangles": 612,
+  "bytes": 61064
+ },
+ {
+  "id": "lullaby-body",
+  "label": "Lullaby · aged linen dress",
+  "file": "lullaby-body.glb",
+  "height": 3.24,
+  "size": [
+   1.8103,
+   3.24,
+   4.8103
+  ],
+  "tags": [
+   "lullaby",
+   "doll",
+   "creature",
+   "nightgown",
+   "tall"
+  ],
+  "notes": "Front +Z. Existing 3.24 m neck, hand silhouettes, head offset [0,3.22,0] and crank offset [0,2.35,-0.3]. Swap body and reach on visible keys.",
+  "triangles": 16640,
+  "bytes": 1766052
+ },
+ {
+  "id": "lullaby-body-reach",
+  "label": "Lullaby · reaching doll",
+  "file": "lullaby-body-reach.glb",
+  "height": 3.24,
+  "size": [
+   1.8103,
+   3.24,
+   4.8103
+  ],
+  "tags": [
+   "lullaby",
+   "doll",
+   "creature",
+   "nightgown",
+   "reach"
+  ],
+  "notes": "Front +Z. Existing 3.24 m neck, hand silhouettes, head offset [0,3.22,0] and crank offset [0,2.35,-0.3]. Swap body and reach on visible keys.",
+  "triangles": 16640,
+  "bytes": 1766052
+ },
+ {
+  "id": "lullaby-crank",
+  "label": "Lullaby: rusty back crank",
+  "file": "lullaby-crank.glb",
+  "height": 0.55,
+  "size": [
+   0.1331,
+   0.55,
+   0.63
+  ],
+  "tags": [
+   "lullaby",
+   "crank",
+   "rusty",
+   "handle"
+  ],
+  "notes": "Shaft along −Z from the origin side; the arm points up. Spin it with spinAxis \"z\" and pivot [0, 0.07, 0.315] (the shaft end that meets the back).",
+  "triangles": 172,
+  "bytes": 19024
+ },
+ {
+  "id": "lullaby-head",
+  "label": "Lullaby · cracked porcelain face and amber eyes",
+  "file": "lullaby-head.glb",
+  "height": 0.5877,
+  "size": [
+   0.5603,
+   0.5877,
+   0.5707
+  ],
+  "tags": [
+   "lullaby",
+   "doll",
+   "head",
+   "porcelain",
+   "cracked"
+  ],
+  "notes": "Faces +Z, base at neck. Keep the episode’s existing separate dark hair, veil offsets and head turn.",
+  "triangles": 8204,
+  "bytes": 796848
+ },
+ {
+  "id": "lullaby-veil",
+  "label": "Lullaby · tulle veil and wilted floral crown",
+  "file": "lullaby-veil.glb",
+  "height": 1.2013,
+  "size": [
+   1.1228,
+   1.2013,
+   2.0103
+  ],
+  "tags": [
+   "lullaby",
+   "veil",
+   "headwear",
+   "doll",
+   "flower crown"
+  ],
+  "notes": "Face open at +Z. Fits at the existing on-head offset [0,-0.5,0], h 1.2. Rear hem leaves the back crank accessible.",
+  "triangles": 11516,
+  "bytes": 1110540
+ },
+ {
+  "id": "mud-patch",
+  "label": "Patch of wet mud on a road",
+  "file": "mud-patch.glb",
+  "height": 0.2348,
+  "size": [
+   3.5763,
+   0.2348,
+   3.4935
+  ],
+  "tags": [
+   "echoes",
+   "mud",
+   "ground",
+   "puddle"
+  ],
+  "notes": "3.4 m across, 5 cm high. Lay it on the road.",
+  "triangles": 622,
+  "bytes": 63336
+ },
+ {
+  "id": "music-box-giant",
+  "label": "Carousel-sized music box: drum and open lid",
+  "file": "music-box-giant.glb",
+  "height": 6.1477,
+  "size": [
+   6.71,
+   6.1477,
+   7.4022
+  ],
+  "tags": [
+   "music box",
+   "giant",
+   "carousel",
+   "factory",
+   "lullaby"
+  ],
+  "notes": "Front faces +Z. Drum 5 m across, top at 1.25 m; the open lid stands behind to about 6 m. The stage is a separate prop: music-box-giant-top at offset [0, 1.3, 0].",
+  "triangles": 52952,
+  "bytes": 5293132
+ },
+ {
+  "id": "music-box-giant-top",
+  "label": "Giant music box: spinning stage with tiny pyjama dancers",
+  "file": "music-box-giant-top.glb",
+  "height": 0.91,
+  "size": [
+   4.6,
+   0.91,
+   4.6
+  ],
+  "tags": [
+   "music box",
+   "giant",
+   "dancers",
+   "pegs",
+   "lullaby"
+  ],
+  "notes": "Put on music-box-giant at offset [0, 1.3, 0] and spin about y. 10 brass pegs at radius 1.75; nine tiny kids (0.42 m), the green one with a dino hood at the front (+Z), the peg to its left empty. Centre plinth top at 0.22.",
+  "triangles": 18292,
+  "bytes": 1780396
+ },
+ {
+  "id": "music-box-giant-top-empty",
+  "label": "Giant music box: stage with bare pegs",
+  "file": "music-box-giant-top-empty.glb",
+  "height": 0.42,
+  "size": [
+   4.6,
+   0.42,
+   4.6
+  ],
+  "tags": [
+   "music box",
+   "giant",
+   "pegs",
+   "lullaby"
+  ],
+  "notes": "Same as music-box-giant-top without the dancers.",
+  "triangles": 17344,
+  "bytes": 1670608
+ },
+ {
+  "id": "music-box-small",
+  "label": "Grandpa’s walnut music box",
+  "file": "music-box-small.glb",
+  "height": 0.3394,
+  "size": [
+   0.391,
+   0.3394,
+   0.2694
+  ],
+  "tags": [
+   "music box",
+   "wooden",
+   "walnut",
+   "mechanism",
+   "grandpa"
+  ],
+  "notes": "Front +Z. Open velvet-lined lid, brass pinned cylinder, steel comb and butterfly winding key. Original dancer stage top [0,.168,.01] preserved.",
+  "triangles": 7128,
+  "bytes": 920836
+ },
+ {
+  "id": "music-notes",
+  "label": "Floating music notes (white and pink)",
+  "file": "music-notes.glb",
+  "height": 2.2575,
+  "size": [
+   3.41,
+   2.2575,
+   3.41
+  ],
+  "tags": [
+   "music",
+   "notes",
+   "lullaby",
+   "effect"
+  ],
+  "notes": "Six notes in a ring about 2.6 m across and 2.2 m tall. Put it on a figure at chest height and spin it slowly about y.",
+  "triangles": 2604,
+  "bytes": 252400
+ },
+ {
+  "id": "name-stamp",
+  "label": "Rubber name stamp with a wooden knob",
+  "file": "name-stamp.glb",
+  "height": 0.35,
+  "size": [
+   0.32,
+   0.35,
+   0.16
+  ],
+  "tags": [
+   "ep3",
+   "stamp",
+   "rubber",
+   "desk"
+  ],
+  "notes": "0.34 m tall (oversized), rubber face down. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.28,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 240,
+  "bytes": 26372
+ },
+ {
+  "id": "nana-armchair",
+  "label": "Nana's armchair: worn dusty-rose wing chair with a lace doily",
+  "file": "nana-armchair.glb",
+  "height": 1.545,
+  "size": [
+   1.2,
+   1.545,
+   0.96
+  ],
+  "tags": [
+   "ep3",
+   "armchair",
+   "chair",
+   "seat",
+   "old",
+   "living room"
+  ],
+  "notes": "Faces +Z. 1.2 m wide, 1.55 m tall, seat top at 0.57 m, 0.05 m forward of centre. Draft.",
+  "triangles": 2496,
+  "bytes": 243924
+ },
+ {
+  "id": "oven-mitt",
+  "label": "Oven mitt, red with white dots (worn over the hand)",
+  "file": "oven-mitt.glb",
+  "height": 0.52,
+  "size": [
+   0.46,
+   0.52,
+   0.376
+  ],
+  "tags": [
+   "ep3",
+   "oven",
+   "mitt",
+   "glove",
+   "kitchen"
+  ],
+  "notes": "0.52 m (oversized), cuff at the top, thumb on +X. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.4,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 1008,
+  "bytes": 100124
+ },
+ {
+  "id": "pack-red-cans",
+  "label": "Dad's backpack, open, full of red cans",
+  "file": "pack-red-cans.glb",
+  "height": 0.8418,
+  "size": [
+   0.62,
+   0.8418,
+   0.6891
+  ],
+  "tags": [
+   "echoes",
+   "backpack",
+   "pack",
+   "cans",
+   "red"
+  ],
+  "notes": "Front faces +Z. Draft.",
+  "triangles": 1020,
+  "bytes": 103504
+ },
+ {
+  "id": "pen-blue",
+  "label": "Blue pen (oversized, tip down)",
+  "file": "pen-blue.glb",
+  "height": 0.315,
+  "size": [
+   0.0457,
+   0.315,
+   0.048
+  ],
+  "tags": [
+   "ep3",
+   "pen",
+   "write",
+   "sign"
+  ],
+  "notes": "0.32 m, tip at the bottom. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.2,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 120,
+  "bytes": 14972
+ },
+ {
+  "id": "plush-sheep",
+  "label": "White plush sheep",
+  "file": "plush-sheep.glb",
+  "height": 0.425,
+  "size": [
+   0.34,
+   0.425,
+   0.373
+  ],
+  "tags": [
+   "sheep",
+   "plush",
+   "toy",
+   "sleep"
+  ],
+  "notes": "Faces +Z. 0.43 m tall, 0.34 m wide.",
+  "grip": {
+   "at": [
+    0,
+    0.34,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 996,
+  "bytes": 98828
+ },
+ {
+  "id": "rusty-wheel",
+  "label": "Rusty Ferris wheel (wheel only, turns about its centre)",
+  "file": "rusty-wheel.glb",
+  "height": 14.1819,
+  "size": [
+   14.2,
+   14.1819,
+   1.3
+  ],
+  "tags": [
+   "echoes",
+   "ferris",
+   "wheel",
+   "fairground",
+   "rust",
+   "abandoned"
+  ],
+  "notes": "Faces +Z. 13 m across; centre is 6.5 m up: give it pivot [0, 6.5, 0] and spinAxis z. Cabins are fixed to the rim (they do not hang). Draft.",
+  "triangles": 1344,
+  "bytes": 135356
+ },
+ {
+  "id": "shimmer",
+  "label": "Wind trap: a faint mini tornado",
+  "file": "shimmer.glb",
+  "height": 3.2,
+  "size": [
+   2.2246,
+   3.2,
+   2.0406
+  ],
+  "tags": [
+   "echoes",
+   "effect",
+   "trap",
+   "shimmer",
+   "air",
+   "wind",
+   "tornado",
+   "anomaly"
+  ],
+  "notes": "1.9 m across at the top, 3.2 m tall, mostly see-through. Spin about y, about 1 turn a second.",
+  "triangles": 1704,
+  "bytes": 169608
+ },
+ {
+  "id": "sign-quiet",
+  "label": "Fence warning sign, rusted and overgrown: THE QUIET, KEEP OUT",
+  "file": "sign-quiet.glb",
+  "height": 2.6771,
+  "size": [
+   1.7853,
+   2.6771,
+   0.5
+  ],
+  "tags": [
+   "echoes",
+   "sign",
+   "fence",
+   "warning",
+   "rust",
+   "overgrown"
+  ],
+  "notes": "Front faces +Z. 2.6 m tall. Rusted face art, ivy up the post and over one corner.",
+  "triangles": 767,
+  "bytes": 649032
+ },
+ {
+  "id": "sign-sleepovers",
+  "label": "Notice sign: sleepovers are banned",
+  "file": "sign-sleepovers.glb",
+  "height": 2.52,
+  "size": [
+   1.36,
+   2.52,
+   0.5
+  ],
+  "tags": [
+   "sign",
+   "street",
+   "law",
+   "lullaby"
+  ],
+  "notes": "Front faces +Z. 2.5 m tall, board 1.3 x 1 m at head height. Face art: assets/art/sign-sleepovers.png.",
+  "triangles": 38,
+  "bytes": 49200
+ },
+ {
+  "id": "sign-town-law",
+  "label": "Town law sign: bedtime lights out 8:00 PM",
+  "file": "sign-town-law.glb",
+  "height": 2.52,
+  "size": [
+   1.36,
+   2.52,
+   0.5
+  ],
+  "tags": [
+   "sign",
+   "street",
+   "law",
+   "lullaby"
+  ],
+  "notes": "Front faces +Z. 2.5 m tall, board 1.3 x 1 m at head height. Face art: assets/art/sign-town-law.png.",
+  "triangles": 38,
+  "bytes": 61596
+ },
+ {
+  "id": "slip-back",
+  "label": "Delivery slip, back: the same teddy and \"For Nana\"",
+  "file": "slip-back.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 43976
+ },
+ {
+  "id": "slip-front",
+  "label": "Delivery slip, front, unsigned",
+  "file": "slip-front.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 10528
+ },
+ {
+  "id": "slip-signed",
+  "label": "Delivery slip, front, signed",
+  "file": "slip-signed.glb",
+  "height": 0.5,
+  "size": [
+   0.38,
+   0.5,
+   0.0215
+  ],
+  "tags": [
+   "ep3",
+   "card",
+   "get well",
+   "paper"
+  ],
+  "notes": "Upright, front faces +Z, 0.38 x 0.5 m (oversized).  Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.08,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 14,
+  "bytes": 12912
+ },
+ {
+  "id": "star-blast",
+  "label": "Star impact at night: dome of light, shock ring, dust",
+  "file": "star-blast.glb",
+  "height": 71.4548,
+  "size": [
+   54,
+   71.4548,
+   54
+  ],
+  "tags": [
+   "echoes",
+   "effect",
+   "explosion",
+   "blast",
+   "impact",
+   "shockwave",
+   "night"
+  ],
+  "notes": "70 m tall, 52 m across. Cold white and blue, layered see-through glow. Key scale up over 0.5 to 0.9 s with a flash cue and an impact camera move.",
+  "triangles": 7832,
+  "bytes": 764388
+ },
+ {
+  "id": "storm-bolt",
+  "label": "Lightning strike, forked, 46 m",
+  "file": "storm-bolt.glb",
+  "height": 53.3144,
+  "size": [
+   25.515,
+   53.3144,
+   8.1838
+  ],
+  "tags": [
+   "echoes",
+   "effect",
+   "storm",
+   "lightning",
+   "bolt",
+   "thunder"
+  ],
+  "notes": "Stands on its strike point. Glows. Show for about 0.1 s together with a lights flash cue.",
+  "triangles": 3476,
+  "bytes": 336260
+ },
+ {
+  "id": "suitcase-small",
+  "label": "Small brown suitcase",
+  "file": "suitcase-small.glb",
+  "height": 0.495,
+  "size": [
+   0.6,
+   0.495,
+   0.22
+  ],
+  "tags": [
+   "ep3",
+   "suitcase",
+   "luggage",
+   "travel"
+  ],
+  "notes": "0.6 x 0.49 x 0.2 m. Draft.",
+  "grip": {
+   "at": [
+    0,
+    0.47,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 648,
+  "bytes": 65564
+ },
+ {
+  "id": "taxi-yellow",
+  "label": "Yellow taxi, parked (rigid)",
+  "file": "taxi-yellow.glb",
+  "height": 1.691,
+  "size": [
+   2,
+   1.691,
+   4.26
+  ],
+  "tags": [
+   "ep3",
+   "taxi",
+   "car",
+   "cab",
+   "vehicle",
+   "street"
+  ],
+  "notes": "Nose faces +Z. 4.2 m long, 1.8 wide, 1.7 tall. Wheels do not turn. Draft.",
+  "triangles": 1824,
+  "bytes": 181304
+ },
+ {
+  "id": "test-paper-zero",
+  "label": "Test paper with a red zero (lying flat)",
+  "file": "test-paper-zero.glb",
+  "height": 0.0125,
+  "size": [
+   0.42,
+   0.0125,
+   0.56
+  ],
+  "tags": [
+   "ep3",
+   "test",
+   "paper",
+   "zero",
+   "school"
+  ],
+  "notes": "0.42 x 0.56 m (oversized), lies flat, top of the page toward -Z. Draft.",
+  "triangles": 14,
+  "bytes": 18864
+ },
+ {
+  "id": "tin-can",
+  "label": "Tin can",
+  "file": "tin-can.glb",
+  "height": 0.26,
+  "size": [
+   0.212,
+   0.26,
+   0.212
+  ],
+  "tags": [
+   "echoes",
+   "can",
+   "tin",
+   "trap finder"
+  ],
+  "notes": "Upright, 0.26 m. Held at the bottom.",
+  "grip": {
+   "at": [
+    0,
+    0.1,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 256,
+  "bytes": 26908
+ },
+ {
+  "id": "tin-can-flat",
+  "label": "Tin can crushed flat",
+  "file": "tin-can-flat.glb",
+  "height": 0.048,
+  "size": [
+   0.34,
+   0.048,
+   0.34
+  ],
+  "tags": [
+   "echoes",
+   "can",
+   "tin",
+   "trap finder"
+  ],
+  "notes": "Lies flat, 0.34 m across.",
+  "triangles": 132,
+  "bytes": 15060
+ },
+ {
+  "id": "tin-can-flat-red",
+  "label": "Tin can crushed flat, painted red",
+  "file": "tin-can-flat-red.glb",
+  "height": 0.048,
+  "size": [
+   0.34,
+   0.048,
+   0.34
+  ],
+  "tags": [
+   "echoes",
+   "can",
+   "tin",
+   "trap finder"
+  ],
+  "notes": "Lies flat, 0.34 m across.",
+  "triangles": 132,
+  "bytes": 15084
+ },
+ {
+  "id": "tin-can-red",
+  "label": "Tin can, painted red",
+  "file": "tin-can-red.glb",
+  "height": 0.26,
+  "size": [
+   0.212,
+   0.26,
+   0.212
+  ],
+  "tags": [
+   "echoes",
+   "can",
+   "tin",
+   "trap finder"
+  ],
+  "notes": "Upright, 0.26 m. Held at the bottom.",
+  "grip": {
+   "at": [
+    0,
+    0.1,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "triangles": 256,
+  "bytes": 26932
+ },
+ {
+  "id": "wall-shelf",
+  "label": "Wooden wall shelf",
+  "file": "wall-shelf.glb",
+  "height": 0.25,
+  "size": [
+   1.2,
+   0.25,
+   0.3
+  ],
+  "tags": [
+   "shelf",
+   "bedroom",
+   "wood"
+  ],
+  "notes": "Front faces +Z, back edge against the wall. Top of the plank is 0.25 m above the base.",
+  "triangles": 60,
+  "bytes": 8040
+ },
+ {
+  "id": "window-boards",
+  "label": "Boarded-up window planks",
+  "file": "window-boards.glb",
+  "height": 1.4839,
+  "size": [
+   1.7117,
+   1.4839,
+   0.075
+  ],
+  "tags": [
+   "window",
+   "boards",
+   "planks",
+   "nailed"
+  ],
+  "notes": "Front faces +Z. 1.7 m wide, 1.5 m tall, 5 cm deep: stand it just in front of a window.",
+  "triangles": 156,
+  "bytes": 18332
+ }
+]

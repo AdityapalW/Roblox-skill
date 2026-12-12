@@ -1,0 +1,4713 @@
+{
+ "id": "lullaby",
+ "title": "Lullaby",
+ "script": "In this world, something walks the streets at midnight, and if you're awake when it passes, it takes you. You see, nobody has ever seen it up close. You only hear it — a tiny tinkling music box song getting closer. We call it Lullaby. So in our town, bedtime is the law. Sleepovers are banned. Some kids sleep in their closets, some families nail the windows shut, and every parent in town sings their kids the exact same lullaby at bedtime. The rule is simple: when you hear the music box, be asleep. My name is Liam, and I'm the best fake sleeper alive. Slow breathing, one arm hanging off the bed, a tiny bit of drool. I've fooled my mom every night for five years. My best friend Noah is the opposite. Noah can't fall asleep ever. He counts sheep until the sheep get bored. Then one night — the night before our big math test — I heard it. Tink, tinkle, tink, tink. I went still. Slow breathing, arm off the bed. The song got louder right outside my window, then softer, moving down the street toward Noah's house. In the morning, Noah's bed was empty. The sheets were still warm. That night I didn't fake sleep, because there's one more thing everybody knows about Lullaby: it never takes sleepwalkers. Sleepwalkers are asleep. So at midnight, when the music started, I got up — arms straight out, feet dragging, head drooping — and I sleepwalked right out my front door. And there it was. Ten feet tall, thin as a lamppost, in a long white nightgown that dragged along the road. Its head was a cracked porcelain doll's head, tilted to one side like it was listening. Its fingers were long and white and jointed like a puppet, and sticking out of its back was a giant rusty crank turning all by itself. Tink, tinker, tink — every turn played one more note of the song. It stopped. Its head turned all the way around toward me. I kept walking, arms out, drooling. It watched me for a long time. Then it turned back around and kept going. I followed it all the way across town to the old Tick and Tune toy factory — the one that closed a hundred years ago. The doors creaked open by themselves. Inside, it was a nightmare made of toys. Marionettes hung from the ceiling, swaying with no strings attached to anything. Rows of teddy bears sat on the conveyor belts, all facing the door. The walls were stacked with music boxes — thousands of them, every single one ticking. And in the middle of the room was the biggest music box I've ever seen — big as a carousel, lid wide open and spinning on top. On little brass pegs were tiny dancers: kids in pajamas shrunk down to the size of my thumb, twirling around and around forever — every kid who'd ever been taken. And right in front was Noah in his dinosaur pajamas. Lullaby reached out with one long finger toward an empty brass peg, and then toward me. It knew. I ran. Its fingers snapped shut right behind my head. I dove behind the giant music box, and that's when I noticed something: its crank was slowing down. Tink... tink... And I remembered my grandpa's old music box. \"Here's the thing about music boxes, Liam,\" he told me once. \"When the song ends, the dancer stops.\" Lullaby came around the corner, and I jumped onto its back, grabbed that rusty crank with both hands, and I turned it backwards. The song played in reverse. Knit, a knit, knit. Lullaby screeched, its arms flailed, and on top of the music box, the dancers stopped spinning and started to grow. One by one, kids popped off their pegs and tumbled onto the floor. And Lullaby got smaller and smaller until it was the size of my thumb, standing on top of its own music box, frozen mid-twirl. Noah sat up on the floor. \"Did I miss the math test?\" We walked 42 kids home that night. And Lullaby? It lives on my shelf now. Every night before bed, I wind it exactly one turn. It does one little twirl. Honestly, it's kind of cute.",
+ "timing": {
+  "mode": "draft",
+  "wpm": 200
+ },
+ "look": {
+  "lighting": "Blue Night",
+  "grade": "Reference",
+  "quality": "Balanced",
+  "style": "plus",
+  "fx": {
+   "grade": {
+    "exposure": 1.6,
+    "black": 0.02,
+    "white": 0.96,
+    "saturation": 1.05,
+    "warm": -0.02
+   }
+  }
+ },
+ "sets": {
+  "street": {
+   "dir": "suburban-autumn",
+   "light": "Blue Night"
+  },
+  "bedroom": {
+   "dir": "bedroom",
+   "light": "Night",
+   "hide": [
+    "Old decor (armchair, photos)"
+   ]
+  },
+  "factory": {
+   "dir": "toy-factory",
+   "light": "Blue Night"
+  }
+ },
+ "cast": {
+  "liam": {
+   "character": "hero",
+   "outfit": "pyjamas-blue-stars-men",
+   "set": "bedroom",
+   "at": [
+    -2.55,
+    0.74,
+    -0.8
+   ]
+  },
+  "noah": {
+   "id": "noah",
+   "outfit": "pyjamas-striped-green-men",
+   "set": "bedroom",
+   "at": [
+    40,
+    -30,
+    40
+   ]
+  },
+  "mom": {
+   "character": "mia",
+   "outfit": "old-woman-floral",
+   "set": "bedroom",
+   "at": [
+    40,
+    -30,
+    40
+   ]
+  },
+  "kid2": {
+   "id": "maya",
+   "outfit": "pyjamas-pink-hearts",
+   "set": "factory",
+   "at": [
+    40,
+    -30,
+    40
+   ]
+  },
+  "kid3": {
+   "id": "owen",
+   "outfit": "pyjamas-blue-stars-men",
+   "set": "factory",
+   "at": [
+    40,
+    -30,
+    40
+   ]
+  }
+ },
+ "props": {
+  "lul": {
+   "id": "drool-bubble",
+   "h": 0.02,
+   "set": "street",
+   "at": [
+    0,
+    0.02,
+    41
+   ],
+   "ry": 3.141592653589793
+  },
+  "lulBody": {
+   "id": "lullaby-body",
+   "on": "lul"
+  },
+  "lulReach": {
+   "id": "lullaby-body-reach",
+   "on": "lul",
+   "visible": false
+  },
+  "lulHead": {
+   "id": "lullaby-head",
+   "on": "lul",
+   "offset": [
+    0,
+    3.22,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0.26
+   ]
+  },
+  "lulCrank": {
+   "id": "lullaby-crank",
+   "on": "lul",
+   "offset": [
+    0,
+    2.35,
+    -0.3
+   ],
+   "spinAxis": "z",
+   "spin": 0.45,
+   "pivot": [
+    0,
+    0.07,
+    0.315
+   ]
+  },
+  "notes": {
+   "id": "music-notes",
+   "on": "lul",
+   "offset": [
+    0,
+    1.5,
+    0
+   ],
+   "spin": 0.12
+  },
+  "peek": {
+   "id": "lullaby-head",
+   "h": 1,
+   "set": "bedroom",
+   "at": [
+    3.2,
+    1.25,
+    -3.75
+   ],
+   "r": [
+    0,
+    0,
+    0.26
+   ],
+   "visible": false
+  },
+  "signLaw": {
+   "id": "sign-town-law",
+   "set": "street",
+   "at": [
+    4.6,
+    0.1,
+    19
+   ],
+   "ry": -1.5707963267948966
+  },
+  "signSleep": {
+   "id": "sign-sleepovers",
+   "set": "street",
+   "at": [
+    4.6,
+    0.1,
+    16.6
+   ],
+   "ry": -1.5707963267948966
+  },
+  "boards": {
+   "id": "window-boards",
+   "set": "street",
+   "at": [
+    14.8,
+    1.15,
+    24.75
+   ],
+   "ry": -1.5707963267948966,
+   "visible": false
+  },
+  "hammer": {
+   "id": "claw-hammer",
+   "h": 0.5,
+   "hold": "mom",
+   "hand": "right",
+   "visible": false
+  },
+  "drool": {
+   "id": "drool-bubble",
+   "h": 0.075,
+   "set": "bedroom",
+   "at": [
+    -2.46,
+    1.2,
+    -2.3
+   ],
+   "visible": false
+  },
+  "clock": {
+   "id": "digital-alarm-clock",
+   "h": 0.3,
+   "set": "bedroom",
+   "at": [
+    -1.42,
+    0.72,
+    -2.72
+   ]
+  },
+  "digits": {
+   "id": "clock-digits-1200-red",
+   "h": 0.193,
+   "on": "clock",
+   "offset": [
+    0,
+    0.059,
+    0.094
+   ]
+  },
+  "sheep": {
+   "id": "plush-sheep",
+   "hold": "noah",
+   "hand": "left"
+  },
+  "hood": {
+   "id": "dino-hood",
+   "h": 0.76,
+   "hold": "noah",
+   "hand": "head",
+   "offset": [
+    0,
+    -0.26,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0
+   ]
+  },
+  "gbox": {
+   "id": "music-box-giant",
+   "set": "factory",
+   "at": [
+    0,
+    0.03,
+    -0.1
+   ]
+  },
+  "gtop": {
+   "id": "music-box-giant-top",
+   "on": "gbox",
+   "offset": [
+    0,
+    1.3,
+    0.1
+   ],
+   "spin": 0.10067114093959731
+  },
+  "gtopEmpty": {
+   "id": "music-box-giant-top-empty",
+   "on": "gbox",
+   "offset": [
+    0,
+    1.3,
+    0.1
+   ],
+   "visible": false
+  },
+  "grandpaBox": {
+   "id": "music-box-small",
+   "h": 0.42,
+   "set": "bedroom",
+   "at": [
+    -1.42,
+    0.72,
+    -2.7
+   ],
+   "visible": false
+  },
+  "shelf": {
+   "id": "wall-shelf",
+   "set": "bedroom",
+   "at": [
+    3.42,
+    1.45,
+    -1.2
+   ],
+   "ry": -1.5707963267948966
+  },
+  "shelfBox": {
+   "id": "music-box-small",
+   "set": "bedroom",
+   "at": [
+    3.4,
+    1.7,
+    -1.2
+   ],
+   "ry": -1.5707963267948966,
+   "visible": false
+  },
+  "tiny": {
+   "id": "drool-bubble",
+   "h": 0.01,
+   "on": "shelfBox",
+   "offset": [
+    -0.036,
+    0.17,
+    0.025
+   ],
+   "scale": 0.07,
+   "visible": false
+  },
+  "tinyBody": {
+   "id": "lullaby-body",
+   "on": "tiny"
+  },
+  "tinyHead": {
+   "id": "lullaby-head",
+   "on": "tiny",
+   "offset": [
+    0,
+    3.22,
+    0
+   ],
+   "r": [
+    0,
+    0,
+    0.26
+   ]
+  },
+  "tinyCrank": {
+   "id": "lullaby-crank",
+   "on": "tiny",
+   "offset": [
+    0,
+    2.35,
+    -0.3
+   ],
+   "spinAxis": "z",
+   "pivot": [
+    0,
+    0.07,
+    0.315
+   ]
+  },
+  "lulHair": {
+   "id": "hair-brown-long-braided-crown",
+   "h": 1.081,
+   "on": "lulHead",
+   "offset": [
+    -0.002,
+    -0.445,
+    -0.233
+   ]
+  },
+  "lulVeil": {
+   "id": "lullaby-veil",
+   "h": 1.2,
+   "on": "lulHead",
+   "offset": [
+    0,
+    -0.5,
+    0
+   ]
+  },
+  "tinyHair": {
+   "id": "hair-brown-long-braided-crown",
+   "h": 1.081,
+   "on": "tinyHead",
+   "offset": [
+    -0.002,
+    -0.445,
+    -0.233
+   ]
+  },
+  "tinyVeil": {
+   "id": "lullaby-veil",
+   "h": 1.2,
+   "on": "tinyHead",
+   "offset": [
+    0,
+    -0.5,
+    0
+   ]
+  },
+  "peekHair": {
+   "id": "hair-brown-long-braided-crown",
+   "h": 1.839,
+   "on": "peek",
+   "offset": [
+    -0.003,
+    -0.757,
+    -0.396
+   ]
+  },
+  "peekVeil": {
+   "id": "lullaby-veil",
+   "h": 2.042,
+   "on": "peek",
+   "offset": [
+    0,
+    -0.851,
+    0
+   ]
+  }
+ },
+ "keys": [
+  {
+   "at": 0,
+   "who": "liam",
+   "pose": {
+    "rx": -1.52,
+    "lift": 0.35,
+    "hX": -0.1
+   },
+   "face": "asleep",
+   "blend": 0.01
+  },
+  {
+   "at": 0,
+   "prop": "lul",
+   "to": [
+    0,
+    0.02,
+    33
+   ],
+   "dur": 5.5,
+   "linear": true,
+   "set": "street"
+  },
+  {
+   "at": "and if you're awake",
+   "prop": "lul",
+   "place": [
+    13.3,
+    0.05,
+    24.75
+   ],
+   "ry": 1.5707963267948966,
+   "dur": 0.01,
+   "set": "street"
+  },
+  {
+   "at": "you see nobody",
+   "prop": "lul",
+   "ry": 3.141592653589793,
+   "dur": 0.01
+  },
+  {
+   "at": "you see nobody",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    20
+   ],
+   "to": [
+    0,
+    0.02,
+    16
+   ],
+   "dur": 2.6,
+   "linear": true,
+   "set": "street"
+  },
+  {
+   "at": "we call it",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    30
+   ],
+   "ry": 3.141592653589793,
+   "dur": 0.01,
+   "set": "street"
+  },
+  {
+   "at": "some kids sleep",
+   "who": "noah",
+   "place": [
+    2,
+    0,
+    -2.1
+   ],
+   "ry": -1.5707963267948966,
+   "pose": {
+    "rLf": 1.5,
+    "lLf": 1.5,
+    "lift": -1.9,
+    "rAo": 0.3,
+    "lAo": 0.3,
+    "hX": 0.3
+   },
+   "face": "asleep",
+   "set": "bedroom"
+  },
+  {
+   "at": "some families nail",
+   "who": "mom",
+   "place": [
+    13.4,
+    0.05,
+    23.9
+   ],
+   "ry": 0.9,
+   "pose": "point",
+   "face": "determined",
+   "set": "street"
+  },
+  {
+   "at": "some families nail",
+   "prop": "boards",
+   "visible": true
+  },
+  {
+   "at": "some families nail",
+   "prop": "hammer",
+   "visible": true
+  },
+  {
+   "at": "some families nail",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    60
+   ],
+   "dur": 0.01,
+   "set": "street"
+  },
+  {
+   "at": "and every parent",
+   "who": "mom",
+   "place": [
+    -1.25,
+    0,
+    -1.5
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "talk",
+   "face": "talk",
+   "set": "bedroom"
+  },
+  {
+   "at": "and every parent",
+   "prop": "hammer",
+   "visible": false
+  },
+  {
+   "at": "and every parent",
+   "prop": "boards",
+   "visible": false
+  },
+  {
+   "at": "and every parent",
+   "who": "noah",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "the rule is simple",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    30
+   ],
+   "ry": 3.141592653589793,
+   "dur": 0.01,
+   "set": "street"
+  },
+  {
+   "at": "my name is liam",
+   "who": "liam",
+   "face": "grin"
+  },
+  {
+   "at": "and i'm the best",
+   "who": "liam",
+   "face": "smug"
+  },
+  {
+   "at": "slow breathing",
+   "who": "liam",
+   "face": "asleep"
+  },
+  {
+   "at": "my name is liam",
+   "who": "mom",
+   "place": [
+    2.6,
+    0,
+    2.2
+   ],
+   "ry": -2.2,
+   "pose": "idle",
+   "face": "smile",
+   "set": "bedroom"
+  },
+  {
+   "at": "one arm hanging",
+   "who": "liam",
+   "pose": {
+    "rx": -1.52,
+    "lift": 0.35,
+    "hX": -0.1,
+    "lAo": 1.15,
+    "lAf": -1
+   }
+  },
+  {
+   "at": "a tiny bit",
+   "prop": "drool",
+   "visible": true
+  },
+  {
+   "at": "my best friend noah",
+   "who": "liam",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "my best friend noah",
+   "who": "mom",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "my best friend noah",
+   "prop": "drool",
+   "visible": false
+  },
+  {
+   "at": "my best friend noah",
+   "who": "noah",
+   "place": "cottage_window",
+   "ry": -0.77,
+   "pose": "idle",
+   "face": "neutral",
+   "set": "street"
+  },
+  {
+   "at": "noah can't fall",
+   "who": "noah",
+   "face": "worried"
+  },
+  {
+   "at": "he counts sheep",
+   "who": "noah",
+   "pose": {
+    "lAf": 1.5
+   },
+   "face": "o"
+  },
+  {
+   "at": "then one night",
+   "who": "noah",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "then one night",
+   "who": "liam",
+   "place": [
+    -2.55,
+    0.74,
+    -0.8
+   ],
+   "ry": 0,
+   "pose": {
+    "rx": -1.52,
+    "lift": 0.35,
+    "hX": -0.1
+   },
+   "face": "smile",
+   "set": "bedroom",
+   "blend": 0.01
+  },
+  {
+   "at": "i heard it",
+   "who": "liam",
+   "face": "o"
+  },
+  {
+   "at": 48.07,
+   "prop": "lul",
+   "ry": 3.141592653589793,
+   "dur": 0.01
+  },
+  {
+   "at": 48.07,
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    31
+   ],
+   "dur": 0.01,
+   "set": "street"
+  },
+  {
+   "at": "i went still",
+   "who": "liam",
+   "face": "asleep",
+   "pose": {
+    "rx": -1.52,
+    "lift": 0.35,
+    "hX": -0.1
+   }
+  },
+  {
+   "at": 50.46,
+   "who": "liam",
+   "pose": {
+    "rx": -1.52,
+    "lift": 0.35,
+    "hX": -0.1,
+    "lAo": 1.15,
+    "lAf": -1
+   }
+  },
+  {
+   "at": "the song got louder",
+   "prop": "peek",
+   "visible": true,
+   "place": [
+    1.3,
+    1.25,
+    -3.75
+   ],
+   "to": [
+    -0.1,
+    1.25,
+    -3.75
+   ],
+   "dur": 2.9,
+   "linear": true,
+   "set": "bedroom"
+  },
+  {
+   "at": "then softer",
+   "prop": "peek",
+   "visible": false
+  },
+  {
+   "at": "moving down the",
+   "prop": "lul",
+   "ry": 3.141592653589793,
+   "dur": 0.01
+  },
+  {
+   "at": "moving down the",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    16
+   ],
+   "to": [
+    0,
+    0.02,
+    4
+   ],
+   "dur": 5,
+   "linear": true,
+   "set": "street"
+  },
+  {
+   "at": "in the morning",
+   "who": "liam",
+   "place": "cottage_window",
+   "ry": -0.53,
+   "pose": "idle",
+   "face": "shock",
+   "set": "street"
+  },
+  {
+   "at": "in the morning",
+   "prop": "sheep",
+   "place": [
+    19.7,
+    4.06,
+    7
+   ],
+   "set": "street"
+  },
+  {
+   "at": "the sheets were",
+   "who": "liam",
+   "face": "sad"
+  },
+  {
+   "at": "that night i",
+   "prop": "sheep",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "that night i",
+   "who": "liam",
+   "place": "bed_sit",
+   "ry": 1.5707963267948966,
+   "pose": "sit",
+   "face": "determined",
+   "set": "bedroom"
+  },
+  {
+   "at": "it never takes",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    30
+   ],
+   "ry": 3.141592653589793,
+   "dur": 0.01,
+   "set": "street"
+  },
+  {
+   "at": "sleepwalkers are asleep",
+   "who": "liam",
+   "face": "smug",
+   "pose": {
+    "base": "sit",
+    "rAf": 2,
+    "rAo": -0.6
+   }
+  },
+  {
+   "at": "i got up",
+   "who": "liam",
+   "place": [
+    -1.3,
+    0,
+    -1.3
+   ],
+   "ry": 1,
+   "pose": {
+    "base": "fwd",
+    "hX": 0.7,
+    "lean": 0.06,
+    "stiff": 1
+   },
+   "face": "asleep",
+   "set": "bedroom"
+  },
+  {
+   "at": "arms straight out",
+   "who": "liam",
+   "to": [
+    0.3,
+    0,
+    0
+   ],
+   "dur": 2,
+   "set": "bedroom"
+  },
+  {
+   "at": "feet dragging",
+   "who": "liam",
+   "to": [
+    2.4,
+    0,
+    1.6
+   ],
+   "dur": 2.4,
+   "set": "bedroom"
+  },
+  {
+   "at": "and i sleepwalked",
+   "prop": "lul",
+   "ry": 3.141592653589793,
+   "dur": 0.01
+  },
+  {
+   "at": "and i sleepwalked",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    40
+   ],
+   "to": [
+    0,
+    0.02,
+    31
+   ],
+   "dur": 5,
+   "linear": true,
+   "set": "street"
+  },
+  {
+   "at": "and i sleepwalked",
+   "who": "liam",
+   "place": [
+    11,
+    0.1,
+    29.5
+   ],
+   "to": [
+    5.4,
+    0.1,
+    29.5
+   ],
+   "dur": 3,
+   "ry": -1.5707963267948966,
+   "pose": {
+    "base": "fwd",
+    "hX": 0.7,
+    "lean": 0.06,
+    "stiff": 1
+   },
+   "face": "asleep",
+   "set": "street"
+  },
+  {
+   "at": "its head turned",
+   "prop": "lulHead",
+   "ry": 4.71238898038469,
+   "dur": 1.6
+  },
+  {
+   "at": "i kept walking",
+   "who": "liam",
+   "to": [
+    5.4,
+    0.1,
+    25.5
+   ],
+   "dur": 3,
+   "set": "street"
+  },
+  {
+   "at": "then it turned back",
+   "prop": "lulHead",
+   "ry": 0,
+   "dur": 1
+  },
+  {
+   "at": "then it turned back",
+   "prop": "lul",
+   "to": [
+    0,
+    0.02,
+    16
+   ],
+   "dur": 7,
+   "linear": true,
+   "set": "street"
+  },
+  {
+   "at": "i followed it",
+   "who": "liam",
+   "to": [
+    2.5,
+    0.05,
+    22
+   ],
+   "dur": 3,
+   "set": "street"
+  },
+  {
+   "at": "to the old tick",
+   "prop": "lul",
+   "ry": 3.141592653589793,
+   "dur": 0.01
+  },
+  {
+   "at": "to the old tick",
+   "prop": "lul",
+   "place": [
+    0,
+    0.02,
+    19.5
+   ],
+   "to": [
+    0,
+    0.02,
+    16.5
+   ],
+   "dur": 4,
+   "linear": true,
+   "set": "factory"
+  },
+  {
+   "at": "to the old tick",
+   "who": "liam",
+   "place": [
+    1.8,
+    0,
+    25
+   ],
+   "to": [
+    1.8,
+    0,
+    22
+   ],
+   "dur": 3.5,
+   "ry": 3.141592653589793,
+   "pose": {
+    "base": "fwd",
+    "hX": 0.7,
+    "lean": 0.06,
+    "stiff": 1
+   },
+   "face": "asleep",
+   "set": "factory"
+  },
+  {
+   "at": "the doors creaked",
+   "prop": "lul",
+   "to": [
+    0,
+    0.03,
+    9
+   ],
+   "dur": 4,
+   "linear": true,
+   "set": "factory"
+  },
+  {
+   "at": "the doors creaked",
+   "who": "liam",
+   "to": [
+    1.6,
+    0,
+    17
+   ],
+   "dur": 3,
+   "set": "factory"
+  },
+  {
+   "at": "inside it was",
+   "who": "liam",
+   "place": [
+    1.6,
+    0.03,
+    12.5
+   ],
+   "ry": 3.141592653589793,
+   "set": "factory"
+  },
+  {
+   "at": "inside it was",
+   "prop": "lul",
+   "place": [
+    -4.2,
+    0.03,
+    2.4
+   ],
+   "ry": 1.5707963267948966,
+   "dur": 0.01,
+   "set": "factory"
+  },
+  {
+   "at": "and in the middle",
+   "who": "liam",
+   "place": [
+    1.6,
+    0.03,
+    7.2
+   ],
+   "ry": 3.141592653589793,
+   "pose": "idle",
+   "face": "shock",
+   "set": "factory"
+  },
+  {
+   "at": "and right in front",
+   "prop": "gtop",
+   "spin": 0
+  },
+  {
+   "at": "lullaby reached out",
+   "prop": "gtop",
+   "spin": 0.1
+  },
+  {
+   "at": "lullaby reached out",
+   "prop": "lulBody",
+   "visible": false
+  },
+  {
+   "at": "lullaby reached out",
+   "prop": "lulReach",
+   "visible": true
+  },
+  {
+   "at": "and then toward me",
+   "prop": "lul",
+   "ry": 0.88,
+   "dur": 0.7
+  },
+  {
+   "at": "it knew",
+   "who": "liam",
+   "face": "shock",
+   "pose": "scared"
+  },
+  {
+   "at": "i ran",
+   "who": "liam",
+   "to": [
+    4.3,
+    0.03,
+    -0.5
+   ],
+   "dur": 1.3,
+   "pose": "jog",
+   "face": "yell",
+   "set": "factory"
+  },
+  {
+   "at": "its fingers snapped",
+   "prop": "lul",
+   "place": [
+    4.3,
+    0.03,
+    1.5
+   ],
+   "ry": 3.141592653589793,
+   "dur": 0.01,
+   "set": "factory"
+  },
+  {
+   "at": "its fingers snapped",
+   "who": "liam",
+   "ry": 3.141592653589793
+  },
+  {
+   "at": 159.58,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 159.58,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": "i dove behind",
+   "who": "liam",
+   "to": [
+    0.6,
+    0.03,
+    -5.4
+   ],
+   "dur": 1.2,
+   "pose": "jog",
+   "set": "factory"
+  },
+  {
+   "at": "and that's when",
+   "who": "liam",
+   "pose": "crouch",
+   "face": "worried",
+   "ry": 1.2
+  },
+  {
+   "at": "its crank was",
+   "prop": "lulCrank",
+   "spin": 0.14
+  },
+  {
+   "at": 166.79,
+   "prop": "lulCrank",
+   "spin": 0.06
+  },
+  {
+   "at": "and i remembered",
+   "prop": "clock",
+   "visible": false
+  },
+  {
+   "at": "and i remembered",
+   "prop": "grandpaBox",
+   "visible": true
+  },
+  {
+   "at": "lullaby came around",
+   "prop": "grandpaBox",
+   "visible": false
+  },
+  {
+   "at": "lullaby came around",
+   "prop": "clock",
+   "visible": true
+  },
+  {
+   "at": 186.94,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 186.94,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 186.94,
+   "prop": "lul",
+   "ry": -1.2207963267948965,
+   "dur": 0.15
+  },
+  {
+   "at": 187.11,
+   "prop": "lulReach",
+   "visible": true
+  },
+  {
+   "at": 187.11,
+   "prop": "lulBody",
+   "visible": false
+  },
+  {
+   "at": 187.11,
+   "prop": "lul",
+   "ry": -1.9207963267948966,
+   "dur": 0.15
+  },
+  {
+   "at": 187.28,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 187.28,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 187.28,
+   "prop": "lul",
+   "ry": -1.2207963267948965,
+   "dur": 0.15
+  },
+  {
+   "at": 187.45,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 187.45,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 187.45,
+   "prop": "lul",
+   "ry": -1.5707963267948966,
+   "dur": 0.2
+  },
+  {
+   "at": "and on top of",
+   "prop": "gtop",
+   "spin": 0
+  },
+  {
+   "at": 191.4,
+   "prop": "gtop",
+   "visible": false
+  },
+  {
+   "at": 191.4,
+   "prop": "gtopEmpty",
+   "visible": true
+  },
+  {
+   "at": 191.4,
+   "who": "noah",
+   "place": [
+    -1.2,
+    0.03,
+    5.6
+   ],
+   "ry": 0.2,
+   "scale": 0.15,
+   "dur": 0.01,
+   "pose": "fall",
+   "face": "o",
+   "set": "factory"
+  },
+  {
+   "at": 191.45,
+   "who": "noah",
+   "scale": 1,
+   "dur": 0.45
+  },
+  {
+   "at": 191.9,
+   "who": "noah",
+   "pose": {
+    "rLf": 1.5,
+    "lLf": 1.5,
+    "lift": -1.9,
+    "rAo": 0.3,
+    "lAo": 0.3
+   },
+   "face": "shock"
+  },
+  {
+   "at": 191.9,
+   "who": "kid2",
+   "place": [
+    1,
+    0.03,
+    6.2
+   ],
+   "ry": 0,
+   "scale": 0.15,
+   "dur": 0.01,
+   "pose": "fall",
+   "face": "o",
+   "set": "factory"
+  },
+  {
+   "at": 191.95,
+   "who": "kid2",
+   "scale": 1,
+   "dur": 0.45
+  },
+  {
+   "at": 192.4,
+   "who": "kid2",
+   "pose": {
+    "rLf": 1.5,
+    "lLf": 1.5,
+    "lift": -1.9,
+    "rAo": 0.3,
+    "lAo": 0.3
+   },
+   "face": "shock"
+  },
+  {
+   "at": 192.4,
+   "who": "kid3",
+   "place": [
+    2.6,
+    0.03,
+    5
+   ],
+   "ry": -0.2,
+   "scale": 0.15,
+   "dur": 0.01,
+   "pose": "fall",
+   "face": "o",
+   "set": "factory"
+  },
+  {
+   "at": 192.45,
+   "who": "kid3",
+   "scale": 1,
+   "dur": 0.45
+  },
+  {
+   "at": 192.9,
+   "who": "kid3",
+   "pose": {
+    "rLf": 1.5,
+    "lLf": 1.5,
+    "lift": -1.9,
+    "rAo": 0.3,
+    "lAo": 0.3
+   },
+   "face": "shock"
+  },
+  {
+   "at": 191.4,
+   "prop": "sheep",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "factory"
+  },
+  {
+   "at": "and lullaby got",
+   "who": "liam",
+   "place": [
+    2.6,
+    0.03,
+    -7.2
+   ],
+   "ry": -1.5707963267948966,
+   "pose": "fall",
+   "face": "shock",
+   "set": "factory",
+   "ride": null
+  },
+  {
+   "at": 195.68,
+   "who": "liam",
+   "pose": "crouch"
+  },
+  {
+   "at": "and lullaby got",
+   "prop": "lulCrank",
+   "spin": 0
+  },
+  {
+   "at": "and lullaby got",
+   "prop": "lul",
+   "scale": 0.11,
+   "dur": 3.2
+  },
+  {
+   "at": "standing on top",
+   "prop": "lul",
+   "place": [
+    0,
+    1.56,
+    0
+   ],
+   "ry": 0,
+   "dur": 0.01,
+   "set": "factory"
+  },
+  {
+   "at": "standing on top",
+   "prop": "notes",
+   "visible": false
+  },
+  {
+   "at": "noah sat up",
+   "who": "noah",
+   "pose": {
+    "rLf": 1.5,
+    "lLf": 1.5,
+    "lift": -1.9,
+    "rAo": 0.3,
+    "lAo": 0.3
+   },
+   "face": "o"
+  },
+  {
+   "at": "did i miss",
+   "who": "noah",
+   "face": "talk"
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "liam",
+   "scale": 1,
+   "dur": 0.01
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "liam",
+   "place": [
+    -0.5,
+    0.02,
+    36
+   ],
+   "to": [
+    -0.5,
+    0.02,
+    29
+   ],
+   "dur": 3,
+   "ry": 3.141592653589793,
+   "pose": "idle",
+   "face": "happy",
+   "set": "street"
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "noah",
+   "scale": 1,
+   "dur": 0.01
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "noah",
+   "place": [
+    0.5,
+    0.02,
+    36
+   ],
+   "to": [
+    0.5,
+    0.02,
+    29
+   ],
+   "dur": 3,
+   "ry": 3.141592653589793,
+   "pose": "wave",
+   "face": "happy",
+   "set": "street"
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "kid2",
+   "scale": 1,
+   "dur": 0.01
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "kid2",
+   "place": [
+    -1.3,
+    0.02,
+    37.2
+   ],
+   "to": [
+    -1.3,
+    0.02,
+    30.200000000000003
+   ],
+   "dur": 3,
+   "ry": 3.141592653589793,
+   "pose": "idle",
+   "face": "happy",
+   "set": "street"
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "kid3",
+   "scale": 1,
+   "dur": 0.01
+  },
+  {
+   "at": "we walked 42 kids",
+   "who": "kid3",
+   "place": [
+    1.3,
+    0.02,
+    37.2
+   ],
+   "to": [
+    1.3,
+    0.02,
+    30.200000000000003
+   ],
+   "dur": 3,
+   "ry": 3.141592653589793,
+   "pose": "idle",
+   "face": "happy",
+   "set": "street"
+  },
+  {
+   "at": "we walked 42 kids",
+   "prop": "lul",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "dur": 0.01,
+   "set": "factory"
+  },
+  {
+   "at": "and lullaby it lives",
+   "prop": "shelfBox",
+   "visible": true
+  },
+  {
+   "at": "and lullaby it lives",
+   "prop": "tiny",
+   "visible": true
+  },
+  {
+   "at": "and lullaby it lives",
+   "who": "liam",
+   "place": [
+    2.3,
+    0,
+    -2
+   ],
+   "ry": 0.94,
+   "pose": "idle",
+   "face": "smile",
+   "set": "bedroom"
+  },
+  {
+   "at": "and lullaby it lives",
+   "who": "noah",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "and lullaby it lives",
+   "who": "kid2",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "and lullaby it lives",
+   "who": "kid3",
+   "place": [
+    40,
+    -30,
+    40
+   ],
+   "set": "bedroom"
+  },
+  {
+   "at": "every night before",
+   "who": "liam",
+   "pose": "point",
+   "face": "grin"
+  },
+  {
+   "at": 211.49,
+   "prop": "tinyCrank",
+   "spin": 1
+  },
+  {
+   "at": 212.49,
+   "prop": "tinyCrank",
+   "spin": 0
+  },
+  {
+   "at": "it does one little",
+   "prop": "tiny",
+   "ry": 6.283185307179586,
+   "dur": 1.3
+  },
+  {
+   "at": "honestly it's kind",
+   "who": "liam",
+   "pose": "idle",
+   "face": "happy",
+   "ry": -0.6
+  },
+  {
+   "at": "lullaby came around",
+   "who": "liam",
+   "place": [
+    1.2,
+    0.03,
+    -5
+   ],
+   "ry": 3.141592653589793,
+   "pose": "crouch",
+   "face": "determined",
+   "set": "factory"
+  },
+  {
+   "at": "lullaby came around",
+   "prop": "lul",
+   "ry": -1.5707963267948966,
+   "dur": 0.01
+  },
+  {
+   "at": "lullaby came around",
+   "prop": "lul",
+   "place": [
+    6.5,
+    0.03,
+    -7.2
+   ],
+   "to": [
+    0.5,
+    0.03,
+    -7.2
+   ],
+   "dur": 1.9,
+   "set": "factory"
+  },
+  {
+   "at": "lullaby came around",
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": "lullaby came around",
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 176.729,
+   "who": "liam",
+   "to": [
+    1.5,
+    0.95,
+    -7.2
+   ],
+   "dur": 0.38,
+   "ry": -1.5707963267948966,
+   "pose": {
+    "rAf": 2.4,
+    "lAf": 2.4,
+    "rLf": -0.5,
+    "lLf": 0.7,
+    "lean": 0.35
+   },
+   "face": "yell",
+   "set": "factory"
+  },
+  {
+   "at": 177.13,
+   "who": "liam",
+   "ride": "lul",
+   "offset": [
+    0,
+    0.95,
+    -1
+   ],
+   "pose": {
+    "rAf": 2.2,
+    "lAf": 2.2,
+    "rLf": 0.8,
+    "lLf": 0.8,
+    "lean": 0.12
+   },
+   "face": "determined",
+   "blend": 0.1
+  },
+  {
+   "at": "and i turned it",
+   "prop": "lulCrank",
+   "spin": -1.3
+  },
+  {
+   "at": "and i turned it",
+   "prop": "notes",
+   "spin": -0.6
+  },
+  {
+   "at": "and i turned it",
+   "who": "liam",
+   "face": "yell"
+  },
+  {
+   "at": 182.199,
+   "prop": "lul",
+   "ry": 10.995574287564276,
+   "dur": 2.88
+  },
+  {
+   "at": 185.07,
+   "prop": "lulReach",
+   "visible": true
+  },
+  {
+   "at": 185.07,
+   "prop": "lulBody",
+   "visible": false
+  },
+  {
+   "at": 185.07,
+   "prop": "lul",
+   "ry": 10.545574287564277,
+   "dur": 0.15
+  },
+  {
+   "at": 185.24,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 185.24,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 185.24,
+   "prop": "lul",
+   "ry": 11.445574287564275,
+   "dur": 0.15
+  },
+  {
+   "at": 185.41,
+   "prop": "lulReach",
+   "visible": true
+  },
+  {
+   "at": 185.41,
+   "prop": "lulBody",
+   "visible": false
+  },
+  {
+   "at": 185.41,
+   "prop": "lul",
+   "ry": 10.545574287564277,
+   "dur": 0.15
+  },
+  {
+   "at": 185.58,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 185.58,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 185.58,
+   "prop": "lul",
+   "ry": 11.445574287564275,
+   "dur": 0.15
+  },
+  {
+   "at": 185.75,
+   "prop": "lulReach",
+   "visible": true
+  },
+  {
+   "at": 185.75,
+   "prop": "lulBody",
+   "visible": false
+  },
+  {
+   "at": 185.75,
+   "prop": "lul",
+   "ry": 10.545574287564277,
+   "dur": 0.15
+  },
+  {
+   "at": 185.92,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 185.92,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 185.92,
+   "prop": "lul",
+   "ry": 11.445574287564275,
+   "dur": 0.15
+  },
+  {
+   "at": 186.09,
+   "prop": "lulReach",
+   "visible": true
+  },
+  {
+   "at": 186.09,
+   "prop": "lulBody",
+   "visible": false
+  },
+  {
+   "at": 186.09,
+   "prop": "lul",
+   "ry": 10.545574287564277,
+   "dur": 0.15
+  },
+  {
+   "at": 186.26,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 186.26,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 186.26,
+   "prop": "lul",
+   "ry": 11.445574287564275,
+   "dur": 0.15
+  },
+  {
+   "at": 186.43,
+   "prop": "lulReach",
+   "visible": false
+  },
+  {
+   "at": 186.43,
+   "prop": "lulBody",
+   "visible": true
+  },
+  {
+   "at": 186.43,
+   "prop": "lul",
+   "ry": 10.995574287564276,
+   "dur": 0.2
+  }
+ ],
+ "graphics": [
+  {
+   "at": "we call it",
+   "until": "so in our town",
+   "type": "title",
+   "text": "LULLABY"
+  },
+  {
+   "at": "he counts sheep",
+   "type": "pill",
+   "over": "noah",
+   "text": "sheep #4,812",
+   "dur": 2.2
+  },
+  {
+   "at": "we walked 42 kids",
+   "until": "and lullaby it lives",
+   "type": "number",
+   "over": "liam",
+   "text": "42",
+   "color": "gold"
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "set": "street",
+   "point": [
+    0,
+    2.5,
+    36
+   ],
+   "dist": 10,
+   "yaw": 2.891592653589793,
+   "pitch": -0.06,
+   "move": "push",
+   "K": 0.84
+  },
+  {
+   "at": "something walks the streets",
+   "set": "street",
+   "point": [
+    0,
+    3.2,
+    37
+   ],
+   "dist": 5.5,
+   "yaw": 3.441592653589793,
+   "pitch": -0.22,
+   "move": "push",
+   "K": 0.72
+  },
+  {
+   "at": "streets at midnight",
+   "set": "street",
+   "point": [
+    0,
+    3.2,
+    37
+   ],
+   "dist": 3.41,
+   "yaw": 3.441592653589793,
+   "pitch": -0.22,
+   "move": "push",
+   "K": 0.59
+  },
+  {
+   "at": "and if you're awake",
+   "set": "street",
+   "point": [
+    14.2,
+    2.6,
+    24.75
+   ],
+   "dist": 6.5,
+   "yaw": 3.641592653589793,
+   "pitch": -0.02,
+   "move": "push",
+   "K": 1.87
+  },
+  {
+   "at": "it takes you",
+   "set": "street",
+   "point": [
+    13.5,
+    3.4,
+    24.75
+   ],
+   "dist": 3,
+   "yaw": 3.291592653589793,
+   "pitch": -0.1,
+   "move": "slideR",
+   "K": 1.49
+  },
+  {
+   "at": "you see nobody",
+   "set": "street",
+   "camera": "Suburban Street night",
+   "move": "zoomIn",
+   "K": 4
+  },
+  {
+   "at": "you only hear it",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    16.4
+   ],
+   "dist": 4.7,
+   "yaw": 0.5,
+   "pitch": 0,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "tiny tinkling music",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    16.4
+   ],
+   "dist": 4.62,
+   "yaw": 0.5,
+   "pitch": 0,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "song getting closer",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    16.4
+   ],
+   "dist": 4.32,
+   "yaw": 0.5,
+   "pitch": -0.14,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "we call it",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    30
+   ],
+   "dist": 2.8,
+   "yaw": 3.441592653589793,
+   "pitch": -0.15,
+   "move": "creep"
+  },
+  {
+   "at": "so in our town",
+   "set": "street",
+   "point": [
+    4.6,
+    2,
+    19
+   ],
+   "dist": 3.6,
+   "yaw": -1.3207963267948966,
+   "pitch": -0.05,
+   "move": "slideR",
+   "K": 2.42
+  },
+  {
+   "at": "bedtime is the",
+   "set": "street",
+   "point": [
+    4.6,
+    2,
+    19
+   ],
+   "dist": 2.23,
+   "yaw": -1.3207963267948966,
+   "pitch": -0.05,
+   "move": "push",
+   "K": 0.61
+  },
+  {
+   "at": "sleepovers are banned",
+   "set": "street",
+   "point": [
+    4.6,
+    2,
+    16.6
+   ],
+   "dist": 3.4,
+   "yaw": -1.7707963267948965,
+   "pitch": -0.05,
+   "move": "fall",
+   "K": 2.18,
+   "cut": "flash"
+  },
+  {
+   "at": "some kids sleep",
+   "set": "bedroom",
+   "point": [
+    2,
+    0.9,
+    -2.1
+   ],
+   "dist": 3.6,
+   "yaw": -1.2207963267948965,
+   "pitch": 0.3,
+   "move": "push",
+   "K": 1.78
+  },
+  {
+   "at": "some families nail",
+   "set": "street",
+   "point": [
+    14,
+    1.5,
+    24.4
+   ],
+   "dist": 4.4,
+   "yaw": -2.171,
+   "pitch": 0.04,
+   "move": "push",
+   "K": 1.29
+  },
+  {
+   "at": "and every parent",
+   "set": "bedroom",
+   "point": [
+    -1.9,
+    1.2,
+    -1.6
+   ],
+   "dist": 3.8,
+   "yaw": 0.55,
+   "pitch": 0.12,
+   "move": "push",
+   "K": 1.09
+  },
+  {
+   "at": "sings their kids",
+   "set": "bedroom",
+   "point": [
+    -1.25,
+    1.62,
+    -1.5
+   ],
+   "dist": 2.1,
+   "yaw": -1.2707963267948965,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 0.42
+  },
+  {
+   "at": "exact same lullaby",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 2.2,
+   "yaw": 0.25,
+   "pitch": 1.15,
+   "move": "push",
+   "K": 1.33
+  },
+  {
+   "at": "the rule is simple",
+   "set": "street",
+   "point": [
+    0,
+    3,
+    30
+   ],
+   "dist": 5,
+   "yaw": 2.741592653589793,
+   "pitch": -0.2,
+   "move": "slideL",
+   "K": 2.12
+  },
+  {
+   "at": "when you hear the",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    30
+   ],
+   "dist": 2.8,
+   "yaw": 3.291592653589793,
+   "pitch": -0.1,
+   "move": "creep"
+  },
+  {
+   "at": "music box be",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    30
+   ],
+   "dist": 1.74,
+   "yaw": 3.291592653589793,
+   "pitch": -0.1,
+   "move": "push",
+   "K": 6.83
+  },
+  {
+   "at": "my name is liam",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    0.9,
+    -1.95
+   ],
+   "dist": 2.45,
+   "yaw": 0,
+   "pitch": 1.2,
+   "fov": 60,
+   "move": "pull",
+   "K": 7.14
+  },
+  {
+   "at": "and i'm the best",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 2,
+   "yaw": 0.25,
+   "pitch": 1.15,
+   "move": "fall",
+   "K": 1.22
+  },
+  {
+   "at": "fake sleeper alive",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 1.24,
+   "yaw": 0.25,
+   "pitch": 1.15,
+   "move": "push",
+   "K": 0.47
+  },
+  {
+   "at": "slow breathing",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    0.95,
+    -1.9
+   ],
+   "dist": 3,
+   "yaw": 0.3,
+   "pitch": 1,
+   "move": "push",
+   "K": 3.02
+  },
+  {
+   "at": "one arm hanging",
+   "set": "bedroom",
+   "point": [
+    -2.3,
+    0.9,
+    -1.9
+   ],
+   "dist": 2.45,
+   "yaw": 0,
+   "pitch": 1.2,
+   "fov": 60,
+   "move": "push",
+   "K": 1.17
+  },
+  {
+   "at": "a tiny bit",
+   "set": "bedroom",
+   "point": [
+    -2.5,
+    1.1,
+    -2.45
+   ],
+   "dist": 1.5,
+   "yaw": 0.15,
+   "pitch": 1.1,
+   "move": "push",
+   "K": 4.52
+  },
+  {
+   "at": "i've fooled my mom",
+   "set": "bedroom",
+   "point": [
+    2.6,
+    1.5,
+    2.2
+   ],
+   "dist": 3,
+   "yaw": -2,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 3.73
+  },
+  {
+   "at": "every night for",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    0.9,
+    -1.95
+   ],
+   "dist": 2.45,
+   "yaw": 0,
+   "pitch": 1.2,
+   "fov": 60,
+   "move": "slideL",
+   "K": 2.45
+  },
+  {
+   "at": "then one night",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    0.9,
+    -1.95
+   ],
+   "dist": 2.45,
+   "yaw": 0,
+   "pitch": 1.2,
+   "fov": 60,
+   "move": "push",
+   "K": 0.57
+  },
+  {
+   "at": "the night before",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 2,
+   "yaw": 0.25,
+   "pitch": 1.15,
+   "move": "push",
+   "K": 1.72,
+   "light": "Roblox Storm"
+  },
+  {
+   "at": "i heard it",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 1.9,
+   "yaw": -0.25,
+   "pitch": 1.15,
+   "move": "snap",
+   "light": "Moonlit Memory"
+  },
+  {
+   "at": 48.07,
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    31.4
+   ],
+   "dist": 4.7,
+   "yaw": 0.45,
+   "pitch": 0,
+   "move": "slideR",
+   "K": 2
+  },
+  {
+   "at": "i went still",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 1.9,
+   "yaw": 0.25,
+   "pitch": 1.15,
+   "move": "push",
+   "K": 0.35,
+   "light": "Moonlit Memory"
+  },
+  {
+   "at": 50.46,
+   "set": "bedroom",
+   "point": [
+    -2.3,
+    0.9,
+    -1.9
+   ],
+   "dist": 2.45,
+   "yaw": 0,
+   "pitch": 1.2,
+   "fov": 60,
+   "move": "push",
+   "K": 0.56,
+   "light": "Moonlit Memory"
+  },
+  {
+   "at": "the song got louder",
+   "set": "bedroom",
+   "camera": "Bedroom Window and moon",
+   "move": "zoomIn",
+   "K": 4,
+   "light": "Moonlit Memory"
+  },
+  {
+   "at": "then softer",
+   "set": "bedroom",
+   "point": [
+    -2.55,
+    1,
+    -2.45
+   ],
+   "dist": 1.9,
+   "yaw": -0.25,
+   "pitch": 1.15,
+   "move": "rise",
+   "K": 1.62,
+   "light": "Moonlit Memory"
+  },
+  {
+   "at": "moving down the",
+   "set": "street",
+   "camera": "Suburban Street night",
+   "move": "zoomIn",
+   "K": 5
+  },
+  {
+   "at": "that night i",
+   "set": "bedroom",
+   "on": "liam",
+   "dist": 2.8,
+   "yaw": 0.3,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "move": "slideL",
+   "K": 4.02
+  },
+  {
+   "at": "because there's one",
+   "set": "bedroom",
+   "on": "liam",
+   "dist": 2.9,
+   "yaw": -0.25,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "slideR",
+   "K": 1.81
+  },
+  {
+   "at": "more thing everybody",
+   "set": "bedroom",
+   "on": "liam",
+   "dist": 1.8,
+   "yaw": -0.25,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "push",
+   "K": 0.5
+  },
+  {
+   "at": "knows about lullaby",
+   "set": "bedroom",
+   "on": "liam",
+   "dist": 2.47,
+   "yaw": -0.25,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "push",
+   "K": 0.36,
+   "pitch": -0.14
+  },
+  {
+   "at": "it never takes",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    30
+   ],
+   "dist": 7,
+   "yaw": 3.641592653589793,
+   "pitch": -0.15,
+   "move": "orbitL",
+   "K": 3
+  },
+  {
+   "at": "sleepwalkers are asleep",
+   "set": "bedroom",
+   "on": "liam",
+   "dist": 2.2,
+   "yaw": 0.2,
+   "off": [
+    0,
+    0.05,
+    0
+   ],
+   "move": "push",
+   "K": 0.5
+  },
+  {
+   "at": "so at midnight",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.88,
+    -2.72
+   ],
+   "dist": 1.5,
+   "yaw": 0.9,
+   "pitch": 0.25,
+   "move": "rise",
+   "K": 1.6
+  },
+  {
+   "at": "the music started",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.88,
+    -2.72
+   ],
+   "dist": 1.5,
+   "yaw": 0.9,
+   "pitch": 0.25,
+   "move": "push",
+   "K": 0.4
+  },
+  {
+   "at": "i got up",
+   "set": "bedroom",
+   "point": [
+    -1.3,
+    1.3,
+    -1.3
+   ],
+   "dist": 3.2,
+   "yaw": 0,
+   "pitch": 0.05,
+   "move": "slideL",
+   "K": 1.41
+  },
+  {
+   "at": "arms straight out",
+   "set": "bedroom",
+   "point": [
+    -0.4,
+    1.3,
+    -0.6
+   ],
+   "dist": 3.4,
+   "yaw": -0.5,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 3.44
+  },
+  {
+   "at": "feet dragging",
+   "set": "bedroom",
+   "point": [
+    1.4,
+    1.1,
+    0.9
+   ],
+   "dist": 3.6,
+   "yaw": -1.9,
+   "pitch": 0.6,
+   "move": "push",
+   "K": 4.84
+  },
+  {
+   "at": "and i sleepwalked",
+   "set": "street",
+   "point": [
+    8,
+    1.4,
+    29.5
+   ],
+   "dist": 7,
+   "yaw": -1.9207963267948966,
+   "pitch": 0.02,
+   "move": "push",
+   "K": 6.25
+  },
+  {
+   "at": "out my front",
+   "set": "street",
+   "point": [
+    8,
+    1.4,
+    29.5
+   ],
+   "dist": 4.34,
+   "yaw": -1.9207963267948966,
+   "pitch": 0.02,
+   "move": "push",
+   "K": 5.12
+  },
+  {
+   "at": "and there it was",
+   "set": "street",
+   "point": [
+    0.8,
+    2.6,
+    30.6
+   ],
+   "dist": 8.5,
+   "yaw": 3.691592653589793,
+   "pitch": -0.08,
+   "move": "push",
+   "K": 5.02,
+   "light": "Lightning Flash"
+  },
+  {
+   "at": "ten feet tall",
+   "set": "street",
+   "point": [
+    0,
+    2,
+    31
+   ],
+   "dist": 6.5,
+   "yaw": 2.541592653589793,
+   "pitch": -0.3,
+   "move": "craneUp",
+   "K": 4
+  },
+  {
+   "at": "thin as a lamppost",
+   "set": "street",
+   "point": [
+    0,
+    2.3,
+    31
+   ],
+   "dist": 9,
+   "yaw": 2.4707963267948965,
+   "pitch": -0.1,
+   "move": "push",
+   "K": 4.61
+  },
+  {
+   "at": "in a long white",
+   "set": "street",
+   "point": [
+    0,
+    1,
+    31
+   ],
+   "dist": 4.6,
+   "yaw": 2.641592653589793,
+   "pitch": 0.12,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "nightgown that dragged",
+   "set": "street",
+   "point": [
+    0,
+    1,
+    31
+   ],
+   "dist": 4.2,
+   "yaw": 2.641592653589793,
+   "pitch": 0.12,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "along the road",
+   "set": "street",
+   "point": [
+    0,
+    1,
+    31
+   ],
+   "dist": 4.2,
+   "yaw": 2.641592653589793,
+   "pitch": -0.14,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "its head was",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 3,
+   "yaw": 3.3415926535897933,
+   "pitch": -0.12,
+   "move": "creep"
+  },
+  {
+   "at": "porcelain doll's head",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 1.86,
+   "yaw": 3.3415926535897933,
+   "pitch": -0.12,
+   "move": "push",
+   "K": 4.36
+  },
+  {
+   "at": "tilted to one side",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 2.4,
+   "yaw": 2.791592653589793,
+   "pitch": -0.05,
+   "move": "creep"
+  },
+  {
+   "at": "like it was",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 1.49,
+   "yaw": 2.791592653589793,
+   "pitch": -0.05,
+   "move": "push",
+   "K": 4.14
+  },
+  {
+   "at": "its fingers were",
+   "set": "street",
+   "point": [
+    -0.52,
+    1.15,
+    31
+   ],
+   "dist": 2.4,
+   "yaw": -2.121,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 0.96
+  },
+  {
+   "at": "jointed like a puppet",
+   "set": "street",
+   "point": [
+    0.52,
+    1.15,
+    31
+   ],
+   "dist": 2.4,
+   "yaw": 2.121,
+   "pitch": 0.05,
+   "move": "rise",
+   "K": 3
+  },
+  {
+   "at": "and sticking out",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    31.4
+   ],
+   "dist": 4.63,
+   "yaw": 0.5,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 0.6
+  },
+  {
+   "at": "of its back",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    31.4
+   ],
+   "dist": 5.31,
+   "yaw": 0.5,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 5.65
+  },
+  {
+   "at": "giant rusty crank",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    31.4
+   ],
+   "dist": 4.59,
+   "yaw": 0.5,
+   "pitch": -0.14,
+   "move": "push",
+   "K": 4.42
+  },
+  {
+   "at": "turning all by itself",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    31.5
+   ],
+   "dist": 4.44,
+   "yaw": -0.3,
+   "pitch": 0,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": 95.59,
+   "set": "street",
+   "point": [
+    0,
+    2.2,
+    31
+   ],
+   "dist": 6.48,
+   "yaw": 0.35,
+   "pitch": 0.05,
+   "move": "orbitR",
+   "K": 3
+  },
+  {
+   "at": "every turn played",
+   "set": "street",
+   "point": [
+    0,
+    3.2,
+    31
+   ],
+   "dist": 3.4,
+   "yaw": 3.741592653589793,
+   "pitch": -0.2,
+   "move": "push",
+   "K": 0.75
+  },
+  {
+   "at": "more note of",
+   "set": "street",
+   "point": [
+    0,
+    3.2,
+    31
+   ],
+   "dist": 3.1,
+   "yaw": 3.741592653589793,
+   "pitch": -0.2,
+   "move": "push",
+   "K": 7.14
+  },
+  {
+   "at": "it stopped",
+   "set": "street",
+   "point": [
+    1.5,
+    2.2,
+    30.5
+   ],
+   "dist": 9,
+   "yaw": 2.0707963267948966,
+   "pitch": -0.02,
+   "move": "slideR",
+   "K": 1.02
+  },
+  {
+   "at": "its head turned",
+   "set": "street",
+   "point": [
+    0,
+    3.45,
+    31
+   ],
+   "dist": 2.6,
+   "yaw": 1.8707963267948966,
+   "pitch": -0.08,
+   "move": "push",
+   "K": 7.14,
+   "light": "Lightning Flash"
+  },
+  {
+   "at": "toward me",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 2.4,
+   "yaw": 1.4707963267948965,
+   "pitch": -0.05,
+   "move": "push",
+   "K": 3.2,
+   "cut": "glitch"
+  },
+  {
+   "at": "i kept walking",
+   "set": "street",
+   "on": "liam",
+   "dist": 3.2,
+   "yaw": 0.3,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "move": "push",
+   "K": 0.78,
+   "shake": 0.01
+  },
+  {
+   "at": "arms out drooling",
+   "set": "street",
+   "on": "liam",
+   "dist": 2.9,
+   "yaw": -0.25,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "push",
+   "K": 1.16,
+   "shake": 0.01
+  },
+  {
+   "at": "it watched me",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 3,
+   "yaw": 0.8707963267948966,
+   "pitch": -0.1,
+   "move": "push",
+   "K": 0.35,
+   "cut": "glitch"
+  },
+  {
+   "at": "for a long time",
+   "set": "street",
+   "point": [
+    0,
+    3.5,
+    31
+   ],
+   "dist": 2.3,
+   "yaw": 1.1207963267948966,
+   "pitch": -0.02,
+   "move": "creep",
+   "cut": "glitch"
+  },
+  {
+   "at": "then it turned back",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    28
+   ],
+   "dist": 9,
+   "yaw": 2.4707963267948965,
+   "pitch": -0.05,
+   "move": "pull",
+   "K": 7.14
+  },
+  {
+   "at": "around and kept",
+   "set": "street",
+   "point": [
+    0,
+    2.6,
+    28
+   ],
+   "dist": 5.58,
+   "yaw": 2.4707963267948965,
+   "pitch": -0.05,
+   "move": "push",
+   "K": 5.84
+  },
+  {
+   "at": "i followed it",
+   "set": "street",
+   "camera": "Suburban Street night",
+   "move": "zoomIn",
+   "K": 3,
+   "shake": 0.01
+  },
+  {
+   "at": "to the old tick",
+   "set": "factory",
+   "camera": "Factory front outside",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "the one that closed",
+   "set": "factory",
+   "point": [
+    0,
+    6.2,
+    14.6
+   ],
+   "dist": 11,
+   "yaw": 0.3,
+   "pitch": -0.3,
+   "move": "push",
+   "K": 1.15
+  },
+  {
+   "at": "a hundred years",
+   "set": "factory",
+   "point": [
+    0,
+    6.2,
+    14.6
+   ],
+   "dist": 6.82,
+   "yaw": 0.3,
+   "pitch": -0.3,
+   "move": "push",
+   "K": 0.7
+  },
+  {
+   "at": "the doors creaked",
+   "set": "factory",
+   "point": [
+    0,
+    2.6,
+    14
+   ],
+   "dist": 9,
+   "yaw": 0.1,
+   "pitch": -0.12,
+   "move": "push",
+   "K": 0.91,
+   "shake": 0.01
+  },
+  {
+   "at": "inside it was",
+   "set": "factory",
+   "camera": "Factory from the door",
+   "move": "zoomIn",
+   "K": 3,
+   "cut": "black",
+   "blackFor": 0.35
+  },
+  {
+   "at": "a nightmare made",
+   "set": "factory",
+   "point": [
+    0,
+    3,
+    2
+   ],
+   "dist": 10.5,
+   "yaw": 0.35,
+   "pitch": 0.1,
+   "move": "orbitL",
+   "K": 2
+  },
+  {
+   "at": "marionettes hung",
+   "set": "factory",
+   "point": [
+    0,
+    5,
+    6
+   ],
+   "dist": 7,
+   "yaw": 0.15,
+   "pitch": -0.35,
+   "move": "push",
+   "K": 5.78
+  },
+  {
+   "at": "swaying with no",
+   "set": "factory",
+   "point": [
+    -2.2,
+    5.6,
+    5
+   ],
+   "dist": 3.2,
+   "yaw": 0.5,
+   "pitch": -0.3,
+   "move": "orbitR",
+   "K": 3
+  },
+  {
+   "at": "attached to anything",
+   "set": "factory",
+   "point": [
+    2.4,
+    5,
+    4.5
+   ],
+   "dist": 2.6,
+   "yaw": -0.4,
+   "pitch": -0.35,
+   "move": "slideL",
+   "K": 2
+  },
+  {
+   "at": "rows of teddy bears",
+   "set": "factory",
+   "camera": "Factory conveyor bears",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "sat on the conveyor",
+   "set": "factory",
+   "point": [
+    6.6,
+    1.5,
+    3
+   ],
+   "dist": 4.5,
+   "yaw": -0.9,
+   "pitch": 0.1,
+   "move": "slideR",
+   "K": 3
+  },
+  {
+   "at": "all facing the door",
+   "set": "factory",
+   "point": [
+    -6.6,
+    1.5,
+    6.2
+   ],
+   "dist": 3.4,
+   "yaw": 0.25,
+   "pitch": 0.05,
+   "move": "pull",
+   "K": 7.14
+  },
+  {
+   "at": "the walls were stacked",
+   "set": "factory",
+   "camera": "Factory shelves",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "thousands of them",
+   "set": "factory",
+   "point": [
+    10.6,
+    3.6,
+    -3
+   ],
+   "dist": 6,
+   "yaw": -2.0707963267948966,
+   "pitch": 0,
+   "move": "slideL",
+   "K": 4
+  },
+  {
+   "at": "every single one",
+   "set": "factory",
+   "point": [
+    0,
+    3.6,
+    -13.6
+   ],
+   "dist": 4,
+   "yaw": 0.3,
+   "pitch": 0,
+   "move": "push",
+   "K": 0.72
+  },
+  {
+   "at": "and in the middle",
+   "set": "factory",
+   "point": [
+    0,
+    2.6,
+    0
+   ],
+   "dist": 13,
+   "yaw": 0.12,
+   "pitch": 0.08,
+   "move": "push",
+   "K": 6.59
+  },
+  {
+   "at": "was the biggest music",
+   "set": "factory",
+   "point": [
+    0,
+    2.2,
+    0
+   ],
+   "dist": 9,
+   "yaw": -0.5,
+   "pitch": -0.05,
+   "move": "orbitL",
+   "K": 3
+  },
+  {
+   "at": "box i've ever",
+   "set": "factory",
+   "point": [
+    0,
+    2.2,
+    0
+   ],
+   "dist": 5.58,
+   "yaw": -0.5,
+   "pitch": -0.05,
+   "move": "orbitL",
+   "K": 3
+  },
+  {
+   "at": "big as a carousel",
+   "set": "factory",
+   "camera": "Factory music box high",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "lid wide open",
+   "set": "factory",
+   "point": [
+    0,
+    3.6,
+    -1.5
+   ],
+   "dist": 8,
+   "yaw": 0.4,
+   "pitch": 0,
+   "move": "craneUp",
+   "K": 3
+  },
+  {
+   "at": "spinning on top",
+   "set": "factory",
+   "point": [
+    0,
+    3.6,
+    -1.5
+   ],
+   "dist": 4.96,
+   "yaw": 0.4,
+   "pitch": 0,
+   "move": "craneUp",
+   "K": 3
+  },
+  {
+   "at": "on little brass pegs",
+   "set": "factory",
+   "point": [
+    0,
+    1.85,
+    1.75
+   ],
+   "dist": 2.6,
+   "yaw": 0.2,
+   "pitch": 0.25,
+   "move": "push",
+   "K": 3.76
+  },
+  {
+   "at": "were tiny dancers",
+   "set": "factory",
+   "point": [
+    0,
+    1.85,
+    1.75
+   ],
+   "dist": 1.61,
+   "yaw": 0.2,
+   "pitch": 0.25,
+   "move": "push",
+   "K": 0.83
+  },
+  {
+   "at": "kids in pajamas",
+   "set": "factory",
+   "point": [
+    0,
+    1.8,
+    0
+   ],
+   "dist": 4.6,
+   "yaw": 0,
+   "pitch": 0.4,
+   "move": "orbitL",
+   "K": 4
+  },
+  {
+   "at": "to the size of",
+   "set": "factory",
+   "point": [
+    1.75,
+    1.9,
+    0
+   ],
+   "dist": 2,
+   "yaw": 1.5707963267948966,
+   "pitch": 0.2,
+   "move": "push",
+   "K": 1.04
+  },
+  {
+   "at": "twirling around and",
+   "set": "factory",
+   "point": [
+    0,
+    1.8,
+    0
+   ],
+   "dist": 5.5,
+   "yaw": -0.7,
+   "pitch": 0.55,
+   "move": "orbitR",
+   "K": 5
+  },
+  {
+   "at": "every kid who'd",
+   "set": "factory",
+   "on": "liam",
+   "dist": 2.2,
+   "yaw": 0.2,
+   "off": [
+    0,
+    0.05,
+    0
+   ],
+   "move": "push",
+   "K": 0.83
+  },
+  {
+   "at": "ever been taken",
+   "set": "factory",
+   "on": "liam",
+   "dist": 2.9,
+   "yaw": -0.2,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "push",
+   "K": 4
+  },
+  {
+   "at": "and right in front",
+   "set": "factory",
+   "point": [
+    0,
+    1.95,
+    1.75
+   ],
+   "dist": 2.4,
+   "yaw": 0,
+   "pitch": 0.15,
+   "move": "push",
+   "K": 4.91
+  },
+  {
+   "at": "was noah in his",
+   "set": "factory",
+   "point": [
+    0,
+    1.95,
+    1.75
+   ],
+   "dist": 1.8,
+   "yaw": 0.1,
+   "pitch": 0.1,
+   "move": "push",
+   "K": 1.76
+  },
+  {
+   "at": "lullaby reached out",
+   "set": "factory",
+   "point": [
+    -3.6,
+    2.4,
+    2.3
+   ],
+   "dist": 7,
+   "yaw": 0.45,
+   "pitch": 0,
+   "move": "push",
+   "K": 3.93
+  },
+  {
+   "at": "with one long",
+   "set": "factory",
+   "point": [
+    -3.6,
+    2.4,
+    2.3
+   ],
+   "dist": 5.9,
+   "yaw": 0.45,
+   "pitch": 0,
+   "move": "push",
+   "K": 4.07
+  },
+  {
+   "at": "toward an empty",
+   "set": "factory",
+   "point": [
+    -3.2,
+    2.2,
+    2.3
+   ],
+   "dist": 6.5,
+   "yaw": 0.3,
+   "pitch": 0.1,
+   "move": "push",
+   "K": 1.57
+  },
+  {
+   "at": "and then toward me",
+   "set": "factory",
+   "point": [
+    -3.2,
+    2.4,
+    3
+   ],
+   "dist": 6.5,
+   "yaw": -0.69,
+   "pitch": 0,
+   "move": "snap"
+  },
+  {
+   "at": "it knew",
+   "set": "factory",
+   "on": "liam",
+   "dist": 2.9,
+   "yaw": 0.1,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "snap",
+   "light": "Lightning Flash"
+  },
+  {
+   "at": "i ran",
+   "set": "factory",
+   "on": "liam",
+   "dist": 4.5,
+   "yaw": 0.6,
+   "off": [
+    0,
+    -0.3,
+    0
+   ],
+   "move": "shake",
+   "K": 4
+  },
+  {
+   "at": "its fingers snapped",
+   "set": "factory",
+   "point": [
+    4.3,
+    2,
+    0.3
+   ],
+   "dist": 5.6,
+   "yaw": 2.741592653589793,
+   "pitch": -0.05,
+   "move": "shake",
+   "K": 3
+  },
+  {
+   "at": 159.58,
+   "set": "factory",
+   "on": "liam",
+   "dist": 2.9,
+   "yaw": 0.3,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "snap"
+  },
+  {
+   "at": "i dove behind",
+   "set": "factory",
+   "on": "liam",
+   "dist": 5,
+   "yaw": 0.9,
+   "off": [
+    0,
+    -0.3,
+    0
+   ],
+   "move": "shake",
+   "K": 3
+  },
+  {
+   "at": "and that's when",
+   "set": "factory",
+   "on": "liam",
+   "dist": 2.6,
+   "yaw": 0.2,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "move": "push",
+   "K": 0.9
+  },
+  {
+   "at": "its crank was",
+   "set": "factory",
+   "point": [
+    4.3,
+    2.6,
+    1.9
+   ],
+   "dist": 4.76,
+   "yaw": 0.45,
+   "pitch": 0,
+   "move": "push",
+   "K": 0.99
+  },
+  {
+   "at": 166.79,
+   "set": "factory",
+   "point": [
+    4.3,
+    2.6,
+    1.9
+   ],
+   "dist": 4.8,
+   "yaw": -0.3,
+   "pitch": 0,
+   "move": "push",
+   "K": 0.31
+  },
+  {
+   "at": "and i remembered",
+   "set": "bedroom",
+   "camera": "Bedroom Nightstand insert",
+   "light": "Interior Warm",
+   "grade": "Story",
+   "move": "zoomIn",
+   "K": 3,
+   "cut": "flash"
+  },
+  {
+   "at": "here's the thing",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.86,
+    -2.7
+   ],
+   "dist": 1.5,
+   "yaw": 0.5,
+   "pitch": 0.35,
+   "light": "Interior Warm",
+   "grade": "Story",
+   "move": "rise",
+   "K": 1.5
+  },
+  {
+   "at": "music boxes liam",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.86,
+    -2.7
+   ],
+   "dist": 1.5,
+   "yaw": 0.5,
+   "pitch": 0.35,
+   "light": "Interior Warm",
+   "grade": "Story",
+   "move": "push",
+   "K": 4.28
+  },
+  {
+   "at": "he told me once",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.86,
+    -2.7
+   ],
+   "dist": 1.5,
+   "yaw": -0.2,
+   "pitch": 0.3,
+   "light": "Interior Warm",
+   "grade": "Story",
+   "move": "push",
+   "K": 4.09
+  },
+  {
+   "at": "when the song ends",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.86,
+    -2.68
+   ],
+   "dist": 1.5,
+   "yaw": 0.15,
+   "pitch": 0.5,
+   "light": "Interior Warm",
+   "grade": "Story",
+   "move": "push",
+   "K": 4.78
+  },
+  {
+   "at": "the dancer stops",
+   "set": "bedroom",
+   "point": [
+    -1.42,
+    0.86,
+    -2.68
+   ],
+   "dist": 1.5,
+   "yaw": 0.15,
+   "pitch": 0.5,
+   "light": "Interior Warm",
+   "grade": "Story",
+   "move": "push",
+   "K": 0.44
+  },
+  {
+   "at": "and on top of",
+   "set": "factory",
+   "camera": "Factory music box high",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "the dancers stopped",
+   "set": "factory",
+   "point": [
+    0,
+    1.9,
+    1.75
+   ],
+   "dist": 2.4,
+   "yaw": 0.15,
+   "pitch": 0.25,
+   "move": "push",
+   "K": 1.3
+  },
+  {
+   "at": "and started to",
+   "set": "factory",
+   "point": [
+    0,
+    1.9,
+    1.75
+   ],
+   "dist": 1.49,
+   "yaw": 0.15,
+   "pitch": 0.25,
+   "move": "push",
+   "K": 1.03
+  },
+  {
+   "at": 191.4,
+   "set": "factory",
+   "point": [
+    0.6,
+    1,
+    5.4
+   ],
+   "dist": 7.5,
+   "yaw": 0.25,
+   "pitch": 0.22,
+   "move": "push",
+   "K": 0.63,
+   "cut": "flash"
+  },
+  {
+   "at": "popped off their",
+   "set": "factory",
+   "point": [
+    0.6,
+    1,
+    5.4
+   ],
+   "dist": 4.65,
+   "yaw": 0.25,
+   "pitch": 0.22,
+   "move": "push",
+   "K": 1.17,
+   "cut": "flash"
+  },
+  {
+   "at": "and tumbled onto",
+   "set": "factory",
+   "on": "kid2",
+   "dist": 3,
+   "yaw": 0.3,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "move": "push",
+   "K": 6.77
+  },
+  {
+   "at": "and lullaby got",
+   "set": "factory",
+   "point": [
+    0.5,
+    2.3,
+    -7.2
+   ],
+   "dist": 6.5,
+   "yaw": 3.391592653589793,
+   "pitch": 0.05,
+   "move": "craneDown",
+   "K": 4
+  },
+  {
+   "at": "until it was the",
+   "set": "factory",
+   "point": [
+    0.5,
+    0.35,
+    -7.2
+   ],
+   "dist": 2.38,
+   "yaw": 3.391592653589793,
+   "pitch": 0.3,
+   "move": "push",
+   "K": 0.67
+  },
+  {
+   "at": "size of my thumb standing",
+   "set": "factory",
+   "point": [
+    0.5,
+    0.35,
+    -7.2
+   ],
+   "dist": 1.36,
+   "yaw": 3.391592653589793,
+   "pitch": 0.3,
+   "move": "push",
+   "K": 0.38
+  },
+  {
+   "at": "standing on top",
+   "set": "factory",
+   "point": [
+    0,
+    1.8,
+    0
+   ],
+   "dist": 3.4,
+   "yaw": 0.2,
+   "pitch": 0.3,
+   "move": "push",
+   "K": 4.63
+  },
+  {
+   "at": "its own music",
+   "set": "factory",
+   "point": [
+    0,
+    1.8,
+    0
+   ],
+   "dist": 2.11,
+   "yaw": 0.2,
+   "pitch": 0.3,
+   "move": "push",
+   "K": 3.46
+  },
+  {
+   "at": "frozen",
+   "set": "factory",
+   "point": [
+    0,
+    1.85,
+    0
+   ],
+   "dist": 2,
+   "yaw": -0.25,
+   "pitch": 0.15,
+   "move": "orbitL",
+   "K": 3
+  },
+  {
+   "at": "noah sat up",
+   "set": "factory",
+   "on": "noah",
+   "dist": 3,
+   "yaw": 0.25,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "move": "push",
+   "K": 0.89
+  },
+  {
+   "at": "did i miss",
+   "set": "factory",
+   "on": "noah",
+   "dist": 2.9,
+   "yaw": -0.2,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "push",
+   "K": 1.45
+  },
+  {
+   "at": "we walked 42 kids",
+   "set": "street",
+   "point": [
+    0,
+    1.3,
+    31.5
+   ],
+   "dist": 9.5,
+   "yaw": 3.142,
+   "pitch": 0.03,
+   "light": "Autumn Sunrise",
+   "move": "pull",
+   "K": 2
+  },
+  {
+   "at": "home that night",
+   "set": "street",
+   "point": [
+    0,
+    1.3,
+    31.5
+   ],
+   "dist": 7,
+   "yaw": 3.142,
+   "pitch": 0.03,
+   "light": "Autumn Sunrise",
+   "move": "push",
+   "K": 2
+  },
+  {
+   "at": "and lullaby it lives",
+   "set": "bedroom",
+   "point": [
+    3.3,
+    1.75,
+    -1.1
+   ],
+   "dist": 3.2,
+   "yaw": -1.0707963267948966,
+   "pitch": 0.05,
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 0.6
+  },
+  {
+   "at": "it lives on my",
+   "set": "bedroom",
+   "point": [
+    3.4,
+    1.9,
+    -1.2
+   ],
+   "dist": 1.1,
+   "yaw": -1.4207963267948966,
+   "pitch": 0.12,
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 5.04
+  },
+  {
+   "at": "every night before",
+   "set": "bedroom",
+   "point": [
+    3.2,
+    1.6,
+    -0.9
+   ],
+   "dist": 2.6,
+   "yaw": -0.8707963267948966,
+   "pitch": 0.05,
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 0.94
+  },
+  {
+   "at": 211.49,
+   "set": "bedroom",
+   "point": [
+    3.4,
+    1.9,
+    -1.2
+   ],
+   "dist": 0.9,
+   "yaw": -1.8207963267948966,
+   "pitch": 0.1,
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 0.85
+  },
+  {
+   "at": "it does one little",
+   "set": "bedroom",
+   "point": [
+    3.4,
+    1.92,
+    -1.2
+   ],
+   "dist": 0.75,
+   "yaw": -1.4707963267948965,
+   "pitch": 0.15,
+   "light": "Interior Warm",
+   "move": "pull",
+   "K": 5.84
+  },
+  {
+   "at": "honestly it's kind",
+   "set": "bedroom",
+   "point": [
+    2.3,
+    1.62,
+    -2
+   ],
+   "dist": 2.4,
+   "yaw": -0.9,
+   "pitch": 0,
+   "light": "Interior Warm",
+   "move": "slideR",
+   "K": 3.51
+  },
+  {
+   "at": "my best friend noah",
+   "set": "street",
+   "camera": "Cottage Bedroom · Doorway wide",
+   "light": "Interior Warm",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "noah can't fall",
+   "set": "street",
+   "on": "noah",
+   "dist": 2.4,
+   "yaw": -0.15,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 2
+  },
+  {
+   "at": "he counts sheep",
+   "set": "street",
+   "on": "noah",
+   "dist": 2.6,
+   "yaw": 0.2,
+   "off": [
+    0,
+    0.05,
+    0
+   ],
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 2
+  },
+  {
+   "at": "until the sheep",
+   "set": "street",
+   "on": "noah",
+   "dist": 2.4,
+   "yaw": -0.3,
+   "off": [
+    0,
+    -0.2,
+    0
+   ],
+   "light": "Interior Warm",
+   "move": "push",
+   "K": 2
+  },
+  {
+   "at": "in the morning",
+   "set": "street",
+   "camera": "Cottage Bedroom · Window and bed",
+   "light": "Interior Day",
+   "move": "zoomIn",
+   "K": 3,
+   "cut": "flash"
+  },
+  {
+   "at": "noah's bed was empty",
+   "set": "street",
+   "camera": "Cottage Bedroom · Quilt insert",
+   "light": "Interior Day",
+   "move": "zoomIn",
+   "K": 3
+  },
+  {
+   "at": "the sheets were",
+   "set": "street",
+   "on": "liam",
+   "dist": 2.3,
+   "yaw": 0.9,
+   "off": [
+    0,
+    0.15,
+    0
+   ],
+   "light": "Interior Day",
+   "move": "push",
+   "K": 2
+  },
+  {
+   "at": 76.87,
+   "set": "street",
+   "point": [
+    0.8,
+    2.6,
+    30.6
+   ],
+   "dist": 8.5,
+   "yaw": 3.691592653589793,
+   "pitch": -0.08,
+   "move": "push",
+   "K": 5.02
+  },
+  {
+   "at": 100.1,
+   "set": "street",
+   "point": [
+    0,
+    3.45,
+    31
+   ],
+   "dist": 2.6,
+   "yaw": 1.8707963267948966,
+   "pitch": -0.08,
+   "move": "push",
+   "K": 7.14
+  },
+  {
+   "at": 157.21,
+   "set": "factory",
+   "on": "liam",
+   "dist": 2.9,
+   "yaw": 0.1,
+   "off": [
+    0,
+    0.3,
+    0
+   ],
+   "move": "snap"
+  },
+  {
+   "at": "lullaby came around",
+   "set": "factory",
+   "point": [
+    2.2,
+    2.2,
+    -7
+   ],
+   "dist": 5.4,
+   "yaw": 3.241592653589793,
+   "pitch": 0.02,
+   "fov": 58,
+   "move": "slideL",
+   "K": 3,
+   "cut": "flash"
+  },
+  {
+   "at": 176.729,
+   "set": "factory",
+   "point": [
+    1.1,
+    2,
+    -6.6
+   ],
+   "dist": 5,
+   "yaw": 3.2615926535897932,
+   "pitch": 0,
+   "fov": 58,
+   "move": "snap"
+  },
+  {
+   "at": 177.48,
+   "set": "factory",
+   "point": [
+    1.2,
+    2.4,
+    -7.2
+   ],
+   "dist": 3.4,
+   "yaw": 2.991592653589793,
+   "pitch": -0.12,
+   "move": "push",
+   "K": 3,
+   "shake": 0.012
+  },
+  {
+   "at": "grabbed that rusty",
+   "set": "factory",
+   "point": [
+    1.25,
+    2.75,
+    -7.2
+   ],
+   "dist": 2.4,
+   "yaw": 3.3415926535897933,
+   "pitch": 0.05,
+   "move": "push",
+   "K": 3
+  },
+  {
+   "at": "with both hands",
+   "set": "factory",
+   "point": [
+    1.3,
+    2.55,
+    -7.2
+   ],
+   "dist": 2.3,
+   "yaw": 4.141592653589793,
+   "pitch": 0.1,
+   "move": "push",
+   "K": 2
+  },
+  {
+   "at": "and i turned it",
+   "set": "factory",
+   "point": [
+    1.2,
+    2.5,
+    -7.2
+   ],
+   "dist": 3,
+   "yaw": 3.391592653589793,
+   "pitch": 0,
+   "move": "shake",
+   "K": 4
+  },
+  {
+   "at": "the song played",
+   "set": "factory",
+   "point": [
+    0.5,
+    2.3,
+    -7.2
+   ],
+   "dist": 6,
+   "yaw": 3.141592653589793,
+   "pitch": 0.05,
+   "fov": 58,
+   "move": "orbitL",
+   "K": 4,
+   "cut": "glitch"
+  },
+  {
+   "at": "knit a knit knit",
+   "set": "factory",
+   "point": [
+    0.5,
+    2.4,
+    -7.2
+   ],
+   "dist": 4.4,
+   "yaw": 3.641592653589793,
+   "pitch": -0.18,
+   "move": "shake",
+   "K": 5,
+   "cut": "glitch"
+  },
+  {
+   "at": "lullaby screeched",
+   "set": "factory",
+   "point": [
+    0.5,
+    2.5,
+    -7.2
+   ],
+   "dist": 6.2,
+   "yaw": 2.791592653589793,
+   "pitch": -0.1,
+   "fov": 58,
+   "move": "shake",
+   "K": 6
+  },
+  {
+   "at": "its arms flailed",
+   "set": "factory",
+   "point": [
+    0.9,
+    2.7,
+    -7.2
+   ],
+   "dist": 3.4,
+   "yaw": 3.741592653589793,
+   "pitch": -0.15,
+   "move": "shake",
+   "K": 6,
+   "cut": "glitch"
+  }
+ ],
+ "sounds": [
+  {
+   "at": 0.3,
+   "sfx": "tink",
+   "db": -8
+  },
+  {
+   "at": 1.2,
+   "sfx": "tink2",
+   "db": -8
+  },
+  {
+   "at": 2.1,
+   "sfx": "tink",
+   "db": -8
+  },
+  {
+   "at": "it takes you",
+   "sfx": "boom",
+   "db": -12
+  },
+  {
+   "at": "a tiny tinkling",
+   "sfx": "tink",
+   "db": -8
+  },
+  {
+   "at": "music box song",
+   "sfx": "tink2",
+   "db": -8
+  },
+  {
+   "at": "getting closer",
+   "sfx": "tink",
+   "db": -8
+  },
+  {
+   "at": "sleepovers are banned",
+   "sfx": "thud",
+   "db": -8
+  },
+  {
+   "at": "some families nail",
+   "sfx": "knock",
+   "db": -8
+  },
+  {
+   "at": "windows shut",
+   "sfx": "knock",
+   "db": -8
+  },
+  {
+   "at": "when you hear the",
+   "sfx": "tink",
+   "db": -8
+  },
+  {
+   "at": "be asleep",
+   "sfx": "tink2",
+   "db": -8
+  },
+  {
+   "at": "a tiny bit",
+   "sfx": "plop",
+   "db": -8
+  },
+  {
+   "at": 48.07,
+   "sfx": "tink",
+   "db": -5
+  },
+  {
+   "at": 48.49,
+   "sfx": "tink2",
+   "db": -5
+  },
+  {
+   "at": 49.02,
+   "sfx": "tink",
+   "db": -5
+  },
+  {
+   "at": 49.37,
+   "sfx": "tink2",
+   "db": -5
+  },
+  {
+   "at": "the song got louder",
+   "sfx": "tink",
+   "db": -3
+  },
+  {
+   "at": "right outside my",
+   "sfx": "tink2",
+   "db": -3
+  },
+  {
+   "at": "then softer",
+   "sfx": "tink",
+   "db": -12
+  },
+  {
+   "at": "moving down the",
+   "sfx": "tink2",
+   "db": -16
+  },
+  {
+   "at": "then softer",
+   "sfx": "heartbeat",
+   "db": -10
+  },
+  {
+   "at": "so at midnight",
+   "sfx": "ding",
+   "db": -10
+  },
+  {
+   "at": "when the music started",
+   "sfx": "tink",
+   "db": -8
+  },
+  {
+   "at": 70.44,
+   "sfx": "tink2",
+   "db": -8
+  },
+  {
+   "at": "and there it was",
+   "sfx": "boom",
+   "db": -8
+  },
+  {
+   "at": "that dragged along",
+   "sfx": "scrape",
+   "db": -14
+  },
+  {
+   "at": 95.59,
+   "sfx": "tink",
+   "db": -5
+  },
+  {
+   "at": 96.04,
+   "sfx": "tink2",
+   "db": -5
+  },
+  {
+   "at": 96.49,
+   "sfx": "tink",
+   "db": -5
+  },
+  {
+   "at": "one more note",
+   "sfx": "tink2",
+   "db": -8
+  },
+  {
+   "at": "it stopped",
+   "sfx": "thud",
+   "db": -10
+  },
+  {
+   "at": "its head turned",
+   "sfx": "scrape",
+   "db": -8
+  },
+  {
+   "at": "it watched me",
+   "sfx": "heartbeat",
+   "db": -6
+  },
+  {
+   "at": "the doors creaked",
+   "sfx": "scrape",
+   "db": -4
+  },
+  {
+   "at": 116.82,
+   "sfx": "chain",
+   "db": -10
+  },
+  {
+   "at": "inside it was",
+   "sfx": "boom",
+   "db": -10
+  },
+  {
+   "at": "swaying with no",
+   "sfx": "squeak",
+   "db": -14
+  },
+  {
+   "at": 131.55,
+   "sfx": "tink",
+   "db": -10
+  },
+  {
+   "at": 131.8,
+   "sfx": "tink2",
+   "db": -10
+  },
+  {
+   "at": 132.05,
+   "sfx": "tink",
+   "db": -10
+  },
+  {
+   "at": 132.3,
+   "sfx": "tink2",
+   "db": -10
+  },
+  {
+   "at": 132.55,
+   "sfx": "tink",
+   "db": -10
+  },
+  {
+   "at": 132.8,
+   "sfx": "tink2",
+   "db": -10
+  },
+  {
+   "at": "and right in front",
+   "sfx": "ding",
+   "db": -8
+  },
+  {
+   "at": "and then toward me",
+   "sfx": "whoosh",
+   "db": -8
+  },
+  {
+   "at": "it knew",
+   "sfx": "boom",
+   "db": -8
+  },
+  {
+   "at": 159.58,
+   "sfx": "clink",
+   "db": -3
+  },
+  {
+   "at": "i dove behind",
+   "sfx": "whoosh",
+   "db": -8
+  },
+  {
+   "at": 166.79,
+   "sfx": "tink",
+   "db": -4
+  },
+  {
+   "at": 167.79,
+   "sfx": "tink",
+   "db": -7
+  },
+  {
+   "at": "the dancer stops",
+   "sfx": "tink",
+   "db": -6
+  },
+  {
+   "at": "and i jumped onto",
+   "sfx": "whoosh",
+   "db": -8
+  },
+  {
+   "at": "and i turned it",
+   "sfx": "scrape",
+   "db": -6
+  },
+  {
+   "at": 183.8,
+   "sfx": "tinkrev",
+   "db": -4
+  },
+  {
+   "at": 184.2,
+   "sfx": "tinkrev",
+   "db": -4
+  },
+  {
+   "at": 184.55,
+   "sfx": "tinkrev",
+   "db": -4
+  },
+  {
+   "at": 184.9,
+   "sfx": "tinkrev",
+   "db": -4
+  },
+  {
+   "at": "lullaby screeched",
+   "sfx": "squeak",
+   "db": -2
+  },
+  {
+   "at": "its arms flailed",
+   "sfx": "squeak",
+   "db": -4
+  },
+  {
+   "at": 191.4,
+   "sfx": "pop",
+   "db": -4
+  },
+  {
+   "at": 191.85,
+   "sfx": "thud",
+   "db": -10
+  },
+  {
+   "at": 191.9,
+   "sfx": "pop",
+   "db": -4
+  },
+  {
+   "at": 192.35,
+   "sfx": "thud",
+   "db": -10
+  },
+  {
+   "at": 192.4,
+   "sfx": "pop",
+   "db": -4
+  },
+  {
+   "at": 192.85,
+   "sfx": "thud",
+   "db": -10
+  },
+  {
+   "at": "and lullaby got",
+   "sfx": "whoosh",
+   "db": -6
+  },
+  {
+   "at": "until it was the",
+   "sfx": "plop",
+   "db": -8
+  },
+  {
+   "at": "standing on top",
+   "sfx": "tink",
+   "db": -4
+  },
+  {
+   "at": 211.49,
+   "sfx": "clink",
+   "db": -8
+  },
+  {
+   "at": "it does one little",
+   "sfx": "tink",
+   "db": -4
+  },
+  {
+   "at": 213.73,
+   "sfx": "tink2",
+   "db": -4
+  },
+  {
+   "at": 76.9,
+   "sfx": "boom",
+   "db": -5
+  },
+  {
+   "at": 100.13,
+   "sfx": "boom",
+   "db": -5
+  },
+  {
+   "at": 157.24,
+   "sfx": "boom",
+   "db": -5
+  },
+  {
+   "at": 185.22,
+   "sfx": "boom",
+   "db": -5
+  },
+  {
+   "at": "i heard it",
+   "sfx": "lampoff",
+   "db": -4
+  },
+  {
+   "at": "it stopped",
+   "sfx": "heartbeat",
+   "db": -7
+  },
+  {
+   "at": "i kept walking",
+   "sfx": "heartbeat",
+   "db": -7
+  },
+  {
+   "at": "lullaby reached out",
+   "sfx": "heartbeat",
+   "db": -7
+  },
+  {
+   "at": "and that's when",
+   "sfx": "heartbeat",
+   "db": -7
+  },
+  {
+   "at": "the song got louder",
+   "sfx": "heartbeat",
+   "db": -7
+  },
+  {
+   "at": "inside it was",
+   "sfx": "chain",
+   "db": -10
+  },
+  {
+   "at": "marionettes hung",
+   "sfx": "squeak",
+   "db": -12
+  },
+  {
+   "at": 177.13,
+   "sfx": "thud",
+   "db": -4
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "two-sets-test",
+  "title": "Two sets test",
+  "script": "This is the street. Liam waves hello. Then we cut to the classroom. Mia is already at her desk. And back outside again.",
+  "timing": {"mode": "draft", "wpm": 200},
+  "look": {"lighting": "Blue Sky Day", "grade": "Reference", "quality": "Balanced"},
+  "sets": {
+    "street": {"dir": "suburban"},
+    "class": {"dir": "classroom", "light": "Daylight"}
+  },
+  "cast": {
+    "hero": {"character": "hero", "set": "street", "at": [-0.8, 0.02, 10]},
+    "mia": {"character": "mia", "set": "class", "at": "desk_r1c2", "ry": 3.17}
+  },
+  "keys": [
+    {"at": "liam waves", "who": "hero", "pose": "wave", "face": "grin"},
+    {"at": "mia is", "who": "mia", "pose": "wave", "face": "happy"},
+    {"at": "and back", "who": "hero", "pose": "cheer", "face": "happy"}
+  ],
+  "shots": [
+    {"at": 0, "set": "street", "on": "hero", "off": [0, -0.6, 0], "dist": 6.5, "yaw": 0.25, "pitch": 0.06, "move": "push", "K": 1.18},
+    {"at": "liam waves", "set": "street", "on": "hero", "dist": 2.8, "yaw": -0.15, "move": "push", "K": 4.56},
+    {"at": "then we cut", "set": "class", "camera": "Classroom wide 16:9", "move": "zoomIn", "K": 8.33},
+    {"at": "mia is", "set": "class", "on": "mia", "off": [0, -0.4, 0], "dist": 3.2, "yaw": 0.2, "move": "push", "K": 1.4},
+    {"at": "and back", "set": "street", "on": "hero", "off": [0, -0.6, 0], "dist": 6.5, "yaw": -0.3, "pitch": 0.06, "move": "orbitL"}
+  ]
+}

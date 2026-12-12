@@ -1,0 +1,166 @@
+{
+ "video": "R21",
+ "shots": 123,
+ "location_labels": [
+  [
+   "gold town street",
+   22
+  ],
+  [
+   "gold plaza",
+   15
+  ],
+  [
+   "icy plaza",
+   10
+  ],
+  [
+   "gold bridge",
+   9
+  ],
+  [
+   "starry plaza",
+   7
+  ],
+  [
+   "gold street",
+   4
+  ],
+  [
+   "gold town",
+   4
+  ],
+  [
+   "golden town street",
+   3
+  ],
+  [
+   "snowy bridge",
+   3
+  ],
+  [
+   "snowy plaza",
+   3
+  ],
+  [
+   "moon and snowy plaza",
+   3
+  ],
+  [
+   "icy steps",
+   3
+  ],
+  [
+   "glowing planet in space",
+   2
+  ],
+  [
+   "snowy tree",
+   2
+  ],
+  [
+   "orange town street",
+   2
+  ],
+  [
+   "moon and planet",
+   2
+  ],
+  [
+   "gold town plaza",
+   2
+  ],
+  [
+   "starry sky",
+   2
+  ],
+  [
+   "snowy moon bridge",
+   2
+  ],
+  [
+   "icy bridge",
+   2
+  ],
+  [
+   "icy snow plaza",
+   2
+  ],
+  [
+   "space with planet and ring",
+   1
+  ],
+  [
+   "icy blue field",
+   1
+  ],
+  [
+   "icy planet surface",
+   1
+  ],
+  [
+   "icy planet",
+   1
+  ],
+  [
+   "sun and moon platform",
+   1
+  ],
+  [
+   "icy platform",
+   1
+  ],
+  [
+   "planet and gold plaza",
+   1
+  ],
+  [
+   "blue-grey plaza",
+   1
+  ],
+  [
+   "icy snowy field",
+   1
+  ],
+  [
+   "icy alley",
+   1
+  ],
+  [
+   "icy bridge railing",
+   1
+  ],
+  [
+   "gold street crowd",
+   1
+  ],
+  [
+   "snowy bubble-field plaza",
+   1
+  ],
+  [
+   "gold bridge over snow",
+   1
+  ],
+  [
+   "starry",
+   1
+  ],
+  [
+   "space",
+   1
+  ],
+  [
+   "gold town and snowy plaza",
+   1
+  ],
+  [
+   "icy moon bridge",
+   1
+  ],
+  [
+   "neon",
+   1
+  ]
+ ]
+}
