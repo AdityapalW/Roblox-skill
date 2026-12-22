@@ -2,7 +2,7 @@
 // every change is applied to the episode object, re-staged in the engine, and saved back to the file.
 //   /?ep=<id>   Click a shot or an action (green diamond) to edit it in the panel. Drag a shot's left edge or a
 //   diamond to retime it: it snaps to a word, and the time is stored as that phrase. ⌘Z undoes. Space plays.
-import { createEngine, MOVES, GRAPHICS } from '../engine/index.js';
+import { createEngine, MOVES, CUTS, GRAPHICS } from '../engine/index.js';
 import { FACE_NAMES, POSE_NAMES } from '../engine/actor.js';
 import { lightingPresets } from '../engine/studio/project';
 import { createAudio, SFX, MUSIC } from '../engine/audio.js';
@@ -134,6 +134,7 @@ function panel() {
       field('Aim sideways', num(s.off?.[0] ?? 0, v => commit(x => { const o = [...(S(x).off || [0, 0, 0])]; o[0] = v ?? 0; S(x).off = o; }))));
     P.append(field('Move', select_(s.move ?? 'push', MOVES, v => commit(x => { S(x).move = v; }))),
       field('Move strength', num(s.K ?? 4, v => commit(x => set(S(x), 'K', v)), 0.5)),
+      field('Cut effect', select_(s.cut ?? '', [['', 'none'], ...CUTS], v => commit(x => set(S(x), 'cut', v)))),
       field('Lighting', select_(s.light ?? '', [['', 'the set’s own'], ...lightingPresets], v => commit(x => set(S(x), 'light', v)))));
   } else if (sel?.kind === 'key' && ep.keys?.[sel.i]?.prop) {
     const k = ep.keys[sel.i], K = x => x.keys[sel.i], setKey = k.set ?? engine.shotAt((engine.keys.find(x => x.index === sel.i)?.t ?? 0) + 1e-3).set.key;

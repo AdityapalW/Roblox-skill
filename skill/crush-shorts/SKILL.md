@@ -202,27 +202,35 @@ Keep it sweet: crushes, embarrassment and jealousy played for laughs, everyone d
 ## 6. In our engine
 ```jsonc
 // hook, episode timeline (already ×1.4); swap the phrases for the script's own
-"shots":  [{ "at": 0,    "on": "girl", "dist": 4, "fov": 40, "move": "crash" },
-           { "at": 2.94, "on": "lead", "dist": 6, "move": "push", "K": 2, "cut": "glitch" }],
+"shots":  [{ "at": 0,    "on": "girl", "dist": 4, "fov": 40, "move": "push", "K": 2, "cut": "land" },
+           { "at": 2.94, "on": "lead", "dist": 6, "move": "push", "K": 2, "cut": "tear" }],
 "sounds": [{ "at": 0,    "sfx": "hookhit", "db": -7 },
-           { "at": 1.94, "sfx": "riser",   "db": -21 },
-           { "at": 2.94, "sfx": "glitch",  "db": -15 }],
+           { "at": 1.70, "sfx": "riser",   "db": -21 },
+           { "at": 2.70, "sfx": "glitch",  "db": -15 }],
 "sound":  { "under": 18 }
 ```
-The `riser` starts at the cut minus its own length. `exposure`, `lights: flash` and `cut: flash` make the white hits.
+The `riser` starts at the tear's start (cut minus 0.24) minus its own length. `exposure`, `lights: flash` and `cut: flash` make the white hits.
+
+**The two crush cuts** (`engine/cutfx.js`, built 2026-12-22 from the measured frames). Both bend the finished picture and leave
+the captions sharp; the camera move carries on underneath, so pair them with `push`, not with `snap` or `crash`.
+- `"cut": "land"`: the hook snap. Starts at 0.53 size, tilted and blurred, and stops dead on the shot. 0.35 s on the episode
+  timeline (0.25 s finished). Works on any shot, not only the first. Rule graphics over heads fly in with the picture.
+- `"cut": "tear"`: the glitch. Seven held states of mirrored slabs, torn rows and split colours, 0.56 s on the timeline (0.4 s
+  finished). It **starts 0.24 s before the cut** and ends 0.32 s after it, as in the references: put the `glitch` sound at the cut
+  minus 0.24 and end the `riser` there too.
+- Change them with `cutDur` (seconds) and, for `tear`, `cutLead` (seconds before the cut). In the editor, pick the cut under "Cut effect"; `cutDur` and `cutLead` are typed in the episode file.
+- The old `"cut": "glitch"` (coloured bars) is unchanged, because `lullaby` uses it.
 
 **What the engine cannot do yet** (checked 2026-12-22; say so instead of faking it):
-1. The hook snap. `snap` overshoots by 9% and `crash` lands in 0.14 s; neither has blur. `crash` is the cleaner stand-in.
-2. A real glitch. `cut: "glitch"` draws coloured bars for 0.22 s; the references tear the picture itself for 0.35 s.
-3. Comic marks (hearts, sweat drops, "?", tears), smoke puffs, chat bubbles that stack up, an incoming-call screen.
-4. Red cheeks, a red face and glowing red eyes are not in the face list.
-5. Captions with one capital word that smear in.
+1. Comic marks (hearts, sweat drops, "?", tears), smoke puffs, chat bubbles that stack up, an incoming-call screen.
+2. Red cheeks, a red face and glowing red eyes are not in the face list.
+3. Captions with one capital word that smear in.
 
 ## 7. Check before showing the owner
 1. Frame 0 is blurred and moving, and the first word is already being said?
 2. By 0.25 s (finished film) is the strangest image of the story sharp and readable?
 3. Does one thing change inside the first shot, with its own sound?
-4. Does the `riser` stop exactly on the glitch, and is the next shot calm?
+4. Does the `riser` stop exactly where the glitch starts, and is the next shot calm?
 5. Is every time multiplied by 1.4 on the episode timeline?
 6. Does each `drop` start on a face-change frame, with the voice carrying on over it?
 7. Does every hit have something reacting 1–4 frames later?

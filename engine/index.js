@@ -15,7 +15,8 @@
 //   keys       { at, who, pose, face, to (walk there), place (appear there), ry, set }  set defaults to the shot's set
 //   sound      see engine/audio.js (music bed + sound effects)
 //   props      see engine/props.js        graphics   [{ at, until, type, over, text, ... }]  (the kit's rule UI, below)
-//   shots      may add  cut: 'flash' | 'black' | 'dip' | 'glitch'    look.captions: a kit caption preset (default classic)
+//   shots      may add  cut: 'flash' | 'black' | 'dip' | 'glitch' | 'land' | 'tear'  (the last two bend the picture: engine/cutfx.js)
+//   look       captions: a kit caption preset (default classic)
 //   shots      on: may be a prop (engine/props.js). exposure: 1.3 (multiplier)   tone: 'flashback' | 'dream' | 'cold' | 'dread' | { grade values }
 //   lights     [{ at, type: 'flash' | 'flicker' | 'exposure' | 'lamps', ... }]  light cues (see update())    look.fx.fill: 1  night fill light
 import { makeAtmosphere } from './atmosphere.js';
@@ -34,6 +35,7 @@ import { SFX, MUSIC } from './audio.js';
 import { lookFx, builderLook, contactShadows, bakedLight } from './looks.js';
 import { wearHair } from './hair.js';
 import { castLook } from './wardrobe-catalog.js';
+import { makePictureFx, landing } from './cutfx.js';
 import { applyCastOutfit, keepOriginalHead } from './cast-outfit.js';
 
 const SPACING = 600, FILL = 2.4;   // fill 1 lifts a face in a Blue Night interior from about 20 to about 55 of 255
@@ -47,7 +49,9 @@ export const TONES = {
 // rule graphics (engine/kit/overlay.js) by how they are timed: over a character until `until` (held), over a character for
 // `dur` seconds (pop), over a character from `at` to `until` (over), or on the whole frame from `at` to `until` (timed)
 export const GRAPHICS = { number: 'held', pill: 'pop', bubble: 'pop', textfx: 'pop', mascot: 'over', banner: 'timed', title: 'timed', card: 'timed', clock: 'timed', page: 'timed', note: 'timed', photo: 'timed', peephole: 'timed' };
-// cut effects on the 2D layer, from the kit's runtime: shot option cut: 'flash' | 'black' (blackFor s) | 'dip' | 'glitch'; whip moves add streaks
+// every cut effect a shot may name. The first four are drawn on the 2D layer, from the kit's runtime ('black' holds for blackFor s; whip
+// moves add streaks); 'land' and 'tear' bend the picture itself (engine/cutfx.js)
+export const CUTS = ['flash', 'black', 'dip', 'glitch', 'land', 'tear'];
 function cutFx(g, sh, t, VW, VH) {
   const age = t - sh.t0;
   if (sh.cut === 'flash' && age < 0.16) { g.fillStyle = `rgba(255,255,255,${1 - age / 0.16})`; g.fillRect(0, 0, VW, VH); }
@@ -69,7 +73,7 @@ export async function createEngine(W = 540, H = 960) {
   let stage, camera, atmosphere, actors = {}, props = {}, worldSpec = '', blobs, worldGrade, lookOver = {};
   // the look in force: the episode's, with anything setLook() put on top. Options (style, fx) apply without a rebuild.
   const applyLook = () => { engine.look = { ...(engine.episode?.look || {}), ...lookOver }; engine.fx = lookFx(engine.look); if (stage) { stage.setFx?.(engine.fx); stage.quality(engine.look.quality || stage.project.quality, false); } };
-  const OV = createOverlay(), ui = uiApi(OV), _hp = new T.Vector3();
+  const OV = createOverlay(), ui = uiApi(OV), _hp = new T.Vector3(), pictureFx = makePictureFx(W, H);
   // where a graphic sits: `above` kit studs over the top of an actor's head, in picture pixels (null when behind the camera)
   const projectHead = (actor, t, above) => { actor.headPos(_hp); _hp.y += 0.34 + above * STUD * 0.35; _hp.project(camera); return _hp.z > 1 || _hp.z < -1 ? null : { x: (_hp.x + 1) / 2 * W, y: (1 - _hp.y) / 2 * H }; };
   const setInfo = {};   // set library info by dir (marks, cameras); engine.forgetSet(dir) after saving a new mark
@@ -114,6 +118,7 @@ export async function createEngine(W = 540, H = 960) {
         if (s.on && !cast[s.on] && !ep.props?.[s.on]) throw new Error(`${what}: no cast member or prop "${s.on}" (have: ${[...Object.keys(cast), ...Object.keys(ep.props || {})].join(', ')})`);
         if (s.tone && typeof s.tone === 'string' && !TONES[s.tone]) throw new Error(`${what}: unknown tone "${s.tone}" (have: ${Object.keys(TONES).join(', ')})`);
         if (s.move && !MOVES.includes(s.move)) throw new Error(`${what}: unknown move "${s.move}"`);
+        if (s.cut && !CUTS.includes(s.cut)) throw new Error(`${what}: unknown cut "${s.cut}" (have: ${CUTS.join(', ')})`);
         if (s.camera) { const c = set.cameras[s.camera]; if (!c) throw new Error(`${what}: no camera "${s.camera}" in ${set.dir} (have: ${Object.keys(set.cameras).join(', ') || 'none'})`); Object.assign(sh, cameraShot(c.p, c.target), { camera: undefined }); }
         if (sh.point) { sh.at = pos(sh.point, set, what); sh.on = undefined; }
         return sh;
@@ -253,10 +258,13 @@ export async function createEngine(W = 540, H = 960) {
       engine.pose(t);
       stage.draw(renderer, camera);
       ctx.drawImage(renderer.domElement, 0, 0, W, H);
+      // a landing carries the rule graphics in with the picture (they sit on heads); captions never move
+      const sh = engine.shotAt(t), land = landing(sh, t); if (land) OV.draw(ctx, W, H, t, projectHead);
+      pictureFx(ctx, engine.shots, t);
       // 2D layer: caption, rule graphics, cut effects (order as in the kit's runtime)
-      const sh = engine.shotAt(t), classic = !engine.look.captions || engine.look.captions === 'classic';
-      if (classic) { drawCaption(capG, W, H, captionAt(engine.words, t)); OV.draw(capG, W, H, t, projectHead); cutFx(capG, sh, t, W, H); }
-      else { capG.clearRect(0, 0, W, H); cutFx(capG, sh, t, W, H); OV.draw(capG, W, H, t, projectHead); OV.drawCaption(capG, W, H, OV.caption(engine.words, t)); }
+      const graphics = g => { if (!land) OV.draw(g, W, H, t, projectHead); }, classic = !engine.look.captions || engine.look.captions === 'classic';
+      if (classic) { drawCaption(capG, W, H, captionAt(engine.words, t)); graphics(capG); cutFx(capG, sh, t, W, H); }
+      else { capG.clearRect(0, 0, W, H); cutFx(capG, sh, t, W, H); graphics(capG); OV.drawCaption(capG, W, H, OV.caption(engine.words, t)); }
       ctx.drawImage(capG.canvas, 0, 0);
     },
     // world point under a spot of the picture (nx, ny in 0..1 from the top left), ignoring the cast; null for sky

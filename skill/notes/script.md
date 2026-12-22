@@ -223,7 +223,7 @@ Every role in the script states its gender and its job or situation. Pick from t
 - **Movement**: `to` (walks there), `place` (appears there), `ry` (turns).
 - **Camera moves** (`engine/kit/cam.js`): push pull orbitL orbitR slideL slideR craneUp craneDown rise fall zoomIn zoomOut
   shake snap snapOut crash whipIn whipOut arcL arcR dollyZoom dollyZoomOut handheld impact reveal trackL trackR creep.
-  Cut effects: flash, black, dip, glitch.
+  Cut effects: flash, black, dip, glitch, land (blurred zoom landing), tear (the picture breaks across the cut).
 - **Graphics** (`engine/kit/overlay.js`): seen working: `number` (held over a head), `pill` (pops over a head), `banner`,
   `title`. Wired but unseen: bubble, textfx, mascot, card, clock, page, note, photo, peephole.
 - **Props** (`engine/props.js`, 378 library ids at `GET /api/props`): placed in a set or held in a hand or on the head;
