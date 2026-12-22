@@ -77,7 +77,8 @@ Add to this file whenever the owner corrects a draft; do not wait for the end of
   Do a full sound pass on every episode without being asked, then let the owner tune levels.
 - Sounds must be the real thing, not a stand-in: a whistle is a whistle (not a music-box note), crickets are crickets
   and they stop on the line that says they stop.
-- New effects are made in code (`tools/make_sfx_echoes.py`), free, and named in `engine/audio.js`.
+- New effects are made in code (`tools/make_sfx_echoes.py`), free, and named in `engine/audio.js`. For crush videos the
+  owner makes them with ElevenLabs instead (2026-12-22): prompts and levels are in `skill/crush-shorts/SKILL.md`.
 
 ## 8. The render
 - 1.4x, 1080 wide, "better lighting and glow": look `max`, quality `Cinematic`, rim 0.8, env 0.7, daytime bloom 0.22.

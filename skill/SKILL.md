@@ -64,7 +64,11 @@ Engine features added after Lullaby (2026-12-11). All are opt-in; worked example
   readable; the sky stays dark, but walls near the subject brighten too, so indoors try 0.5 first. More exposure does
   not fix a dark night shot. The checker reports a followed face under 40 of 255 or a frame under 30.
 
-## 5. Learning from every episode
+## 5. Crush and romance-comedy shorts  (`skill/crush-shorts/SKILL.md`)
+For a girlfriend, boyfriend, date or fake-dating story, read this skill as well: the first three seconds frame by frame,
+the ElevenLabs sound kit (prompts, levels, placement), a motion table, and nine reference videos scene by scene.
+
+## 6. Learning from every episode
 After each episode, add what worked and what broke to `skill/lessons.md` (one line each, dated, with the episode id).
 When the same lesson shows up twice, move it into the section above that it belongs to as a rule, and add a check for
 it where one is possible (the shot checker, an asset check, a script check). Remove rules that later episodes prove wrong.
