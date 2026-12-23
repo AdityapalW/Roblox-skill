@@ -1,0 +1,46 @@
+<script type="module">
+import * as T from 'three'
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js'
+import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js'
+import {Actor} from '/engine/actor.js'
+import {Rig} from '/engine/studio/rig.ts'
+import {portraitFace} from '/engine/portrait-faces.js'
+window.run=async id=>{
+ const load=new GLTFLoader(),whiteLashes=id!=='laura'
+ const model=(await load.loadAsync('./'+id+'/sculpted/'+id+'.glb')).scene
+ const remove=[]
+ model.traverse(o=>{if(o.name.startsWith('Laura_'))remove.push(o)})
+ remove.forEach(o=>o.removeFromParent())
+ const map=portraitFace({portrait:'maya',speech:[],whiteLashes},'smile',1,false,false)
+ const face=new T.Mesh(new T.PlaneGeometry(.91,.91),new T.MeshBasicMaterial({map,transparent:true,depthWrite:false}))
+ face.name='face';face.userData={animePortrait:true,whiteLashes}
+ face.position.set(0,.37,.453)
+ model.getObjectByName('Head').add(face)
+ const bytes=await new GLTFExporter().parseAsync(model,{binary:true})
+ const root=(await load.parseAsync(bytes,'')).scene
+ const rig=new Rig(root,root), actor=new Actor(id,{node:root,rig},[0,0,0])
+ const scene=new T.Scene(),cam=new T.OrthographicCamera(-.94,.94,.94,-.94,.01,40)
+ scene.background=new T.Color(0x555461)
+ scene.add(root,new T.HemisphereLight(0xffffff,0xe8dcee,1.8))
+ const light=new T.DirectionalLight(0xfff3dd,2);light.position.set(3,5,6);scene.add(light)
+ const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true})
+ renderer.setSize(320,320)
+ const sheet=document.createElement('canvas');sheet.width=1280;sheet.height=320
+ const ctx=sheet.getContext('2d')
+ const snapshots=new Set()
+ for(const [i,mood] of ['smile','beaming','gasp','worried','talk','asleep'].entries()){
+  actor.T.face.add(i,mood);actor.update(i+.22);root.updateMatrixWorld(true)
+  const target=rig.face.mesh.getWorldPosition(new T.Vector3())
+  cam.position.copy(target).add(new T.Vector3(0,0,8));cam.lookAt(target)
+  renderer.render(scene,cam)
+  snapshots.add(rig.face.mesh.material.map.uuid)
+  if(i<4)ctx.drawImage(renderer.domElement,i*320,0)
+ }
+ if(snapshots.size<5)throw Error('Static face')
+ const meshes=[]
+ root.traverse(o=>{if(o.isMesh)meshes.push([o.name,o.material.name,o.isSkinnedMesh?[...new Set(Array.from(o.geometry.attributes.skinIndex.array).filter((_,i)=>i%4===0).map(i=>o.skeleton.bones[i].name))]:o.parent.name])})
+ const data=await new Promise(resolve=>{const f=new FileReader();f.onload=()=>resolve(f.result);f.readAsDataURL(new Blob([bytes]))})
+ renderer.dispose()
+ return {data,preview:sheet.toDataURL(),meshes}
+}
+</script>
