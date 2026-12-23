@@ -22,7 +22,7 @@
 const FONT_COMIC = '"Chalkboard SE", "Comic Sans MS", "Marker Felt", Poppins, sans-serif';
 const FONT_HAND = '"Bradley Hand", "Noteworthy", "Segoe Print", "Comic Sans MS", cursive';
 
-// ---------- caption presets (sizes in 1080-wide pixels; y = baseline centre from the top of a 1920 frame) ----------
+// ---------- caption presets (sizes and y live in a 1080x1920 frame; both scale with the picture HEIGHT, so 16:9 keeps the same share of the frame) ----------
 export const CAPTION_STYLES = {
   classic: { mode: 'word', size: 112, y: 1222, stroke: 13, weight: 700, pop: 0.10, shadow: true, lower: true },
   mystery: { mode: 'word', size: 104, y: 1267, stroke: 14, weight: 700, pop: 0.12, shadow: true },
@@ -30,12 +30,13 @@ export const CAPTION_STYLES = {
   drama:   { mode: 'word', size: 108, y: 420,  stroke: 18, weight: 700, pop: 0.12, shadow: true },
   comedy:  { mode: 'chunk', size: 92, small: 58, y: 1385, stroke: 14, weight: 700, pop: 0.10, shadow: true, caps: true, maxWords: 4 },
   anime:   { mode: 'word', size: 64,  y: 1000, stroke: 6,  weight: 700, pop: 0, fade: 0.08, shadow: true, font: FONT_COMIC },
+  outline: { mode: 'chunk', size: 74, small: 74, y: 1385, stroke: 12, weight: 700, pop: 0.08, shadow: true, maxWords: 9, plain: true, noFold: true },   // ep13 (owner, 2026-12-20, opt-in): phrase captions of up to 9 words on two equal lines, sentence case; plain: numbers stay white
 };
 const COLORS = { green: '#4cff4c', red: '#ff3b3b', yellow: '#ffe14a' };
 const clean = w => String(w).replace(/\[[^\]]*\]/g, '').replace(/^[^A-Za-z0-9'$]+|[^A-Za-z0-9'$%]+$/g, '');
 
 // comedy: words grouped into 2–4 word chunks, breaking after punctuation; each chunk shows from its first word to the next chunk
-function chunks(words, max) {
+function chunks(words, max, noFold) {
   const out = []; let cur = [];
   words.forEach((w, i) => {
     cur.push(i);
@@ -44,6 +45,7 @@ function chunks(words, max) {
   });
   if (cur.length) out.push(cur);
   // fold a lone trailing word into the previous chunk when it fits
+  if (noFold) return out;   // ep13 (opt-in): a one-word sentence ("Wait.") keeps its own caption
   return out.reduce((a, c) => { const p = a[a.length - 1]; if (c.length === 1 && p && p.length < max) p.push(...c); else a.push(c); return a; }, []);
 }
 
@@ -61,7 +63,7 @@ export function createOverlay() {
   // ---------- captions ----------
   O.caption = (words, t) => {
     if (style.mode === 'chunk') {
-      chunkCache ??= chunks(words, style.maxWords);
+      chunkCache ??= chunks(words, style.maxWords, style.noFold);
       for (let k = 0; k < chunkCache.length; k++) {
         const c = chunkCache[k], s = words[c[0]].s, last = words[c[c.length - 1]], nx = chunkCache[k + 1];
         const end = nx ? Math.min(words[nx[0]].s, last.e + 0.6) : last.e + 0.4;
@@ -77,7 +79,7 @@ export function createOverlay() {
   };
   O.drawCaption = (g, VW, VH, cap) => {
     if (!cap || !cap.words.length) return;
-    const S = VW / 1080, Y = style.y * VH / 1920, st = style;
+    const S = VH / 1920, Y = style.y * VH / 1920, st = style;
     const pop = st.pop ? 1 + st.pop * (1 - Math.min(1, cap.age / 0.08)) : 1;
     const alpha = st.fade ? Math.min(1, cap.age / st.fade) : 1;
     g.save(); g.globalAlpha = alpha; g.translate(VW / 2, Y); g.scale(pop, pop);
@@ -90,7 +92,7 @@ export function createOverlay() {
     if (st.mode === 'chunk') {
       // two lines: the shorter half small, the half holding the punch (coloured / longest) word big
       const W = cap.words.map(w => st.caps ? w.toUpperCase() : w), n = W.length;
-      const colorOf = w => COLORS[colorMap[w.toLowerCase()]] || (/^\$?\d/.test(w) ? COLORS.green : null);
+      const colorOf = w => COLORS[colorMap[w.toLowerCase()]] || (!st.plain && /^\$?\d/.test(w) ? COLORS.green : null);
       let punch = W.findIndex(w => colorOf(w)); if (punch < 0) punch = W.reduce((b, w, i) => (w.length > W[b].length ? i : b), 0);
       const split = n === 1 ? 0 : Math.max(1, Math.min(n - 1, punch >= Math.ceil(n / 2) ? Math.ceil(n / 2) - (n > 3 ? 0 : 0) : Math.ceil(n / 2)));
       const lines = n === 1 ? [[], W] : [W.slice(0, split), W.slice(split)];
@@ -112,7 +114,7 @@ export function createOverlay() {
 
   // ---------- rule UI ----------
   O.draw = (g, VW, VH, t, project) => {
-    const S = VW / 1080;
+    const S = VH / 1920;   // the x offsets below were laid out for 9:16; in 16:9 they sit further in from the edges (skill/notes/landscape.md)
     for (const it of items) {
       if (t < it.t0 || t > it.t1) continue;
       const u = t - it.t0, out = it.t1 - t;

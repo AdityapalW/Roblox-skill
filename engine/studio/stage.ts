@@ -220,6 +220,7 @@ function intersectsCamera(mesh:T.Mesh,point:T.Vector3,clearance:number){
 }
 
 export class Stage {
+  cinematicDraw?: (renderer:T.WebGLRenderer,camera:T.PerspectiveCamera)=>boolean;
   renderer:T.WebGLRenderer;
   scene=new T.Scene();
   editor=new T.PerspectiveCamera(49,1,.06,240);
@@ -745,6 +746,7 @@ export class Stage {
       this.rim.position.copy(shot.focus).addScaledVector(ahead,10).addScaledVector(right,side*5);this.rim.position.y+=3.2;
       this.rim.intensity=p.edge+f.rim*Math.max(.7,p.key*.5);
     }
+    if(this.cinematicDraw?.(renderer,camera))return;
     // depth of field: full on close shots, fading out by 7 m (the references blur the background in 4 shots of 10)
     const blur=f.dof&&shot&&camera===this.film?f.dof*T.MathUtils.clamp((7-shot.dist)/3.5,0,1):0;
     const aperture=blur>0?blur:this.filmAperture;

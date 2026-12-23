@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Set review</title>
+<!-- Every set with a picture and a Retire box. Pictures: public/set-thumbs/<dir>.jpg (tools/set_thumbs.mjs).
+     Retired list: assets/sets/retired.json through /api/retired-sets. Nothing is deleted; a retired set still loads. -->
+<style>
+  html,body{margin:0;background:#15161a;color:#e8e8ec;font:13px system-ui}
+  header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px 16px;background:#15161aee;border-bottom:1px solid #2a2b33}
+  header b{font-size:15px} #count,#save{color:#9a9ba6} #save.bad{color:#ff7b7b} header a{color:#9a9ba6;margin-left:auto}
+  button{font:inherit;padding:4px 10px;border-radius:5px;border:1px solid #3a3b44;background:#26272e;color:inherit;cursor:pointer} button.on{background:#4f7fd0;border-color:#4f7fd0}
+  main{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;padding:14px 16px}
+  .card{background:#1d1e24;border:1px solid #2a2b33;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+  .card.retired{opacity:.45} .card.retired img{filter:grayscale(1)}
+  .pic{display:block;aspect-ratio:9/16;background:#0d0e11;position:relative}
+  .pic img{position:relative;width:100%;height:100%;object-fit:cover;display:block} .pic span{position:absolute;inset:0;display:grid;place-items:center;color:#5c5d66}
+  .body{padding:8px 9px 9px;display:flex;flex-direction:column;gap:5px}
+  .name{font-weight:600;line-height:1.25} .dir{color:#8a8b96;font-size:11px;word-break:break-all}
+  .tags{display:flex;flex-wrap:wrap;gap:4px} .tag{font-size:11px;padding:1px 6px;border-radius:9px;background:#2a2b33;color:#b6b7c2}
+  .tag.ours{background:#3b2f5c} .tag.lush{background:#24504a} .tag.ep{background:#5a4416;color:#ffe2a8} .tag.test{background:#26272e;color:#7d7e88}
+  label{display:flex;align-items:center;gap:6px;cursor:pointer;margin-top:2px} label.locked{cursor:not-allowed;color:#7d7e88}
+</style></head>
+<body>
+<header><b>Set review</b><span id="count">loading…</span>
+  <span><button data-f="all" class="on">All</button> <button data-f="used">In use</button> <button data-f="unused">Unused</button> <button data-f="retired">Retired</button></span>
+  <span id="save"></span><a href="/sets.html">set page</a></header>
+<main id="grid"></main>
+<script type="module">
+const TESTS = new Set(['look-test', 'props-test', 'two-sets-test', 'bake-test', 'engine-gaps']);   // engine checks, not films
+const $ = id => document.getElementById(id), get = async (u, d) => { try { const r = await fetch(u); return r.ok ? await r.json() : d; } catch { return d; } };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const [sets, episodes, saved] = await Promise.all([get('/api/sets', []), get('/api/episodes', []), get('/api/retired-sets', { retired: [] })]);
+const retired = new Set(saved.retired || []), used = {}, source = {};
+for (const id of episodes) {   // which sets each episode loads
+  const ep = await get(`/episodes/${id}/episode.json`, {});
+  const dirs = [ep.set?.dir ?? ep.set, ...Object.values(ep.sets || {}).map(s => s?.dir)].filter(d => typeof d === 'string');
+  for (const d of new Set(dirs)) (used[d] ??= []).push(id);
+}
+for (const s of sets.filter(s => s.ours)) {   // our sets: where they came from, and rooms placed inside another set
+  const j = await get(`/assets/sets/${s.dir}/set.json`, {});
+  source[s.dir] = j.source?.project === 'Lush Studio' ? 'lush' : 'ours';
+  if (j.placement?.dir) for (const id of used[j.placement.dir] || []) (used[s.dir] ??= []).includes(id) || used[s.dir].push(id);
+}
+const real = d => (used[d] || []).filter(id => !TESTS.has(id));
+let filter = 'all';
+function draw() {
+  const show = sets.filter(s => filter === 'all' || (filter === 'used' ? real(s.dir).length : filter === 'unused' ? !real(s.dir).length && !retired.has(s.dir) : retired.has(s.dir)));
+  $('grid').innerHTML = show.map(s => {
+    const eps = used[s.dir] || [], lock = real(s.dir).length > 0 && !retired.has(s.dir), src = source[s.dir] || 'studio';
+    return `<div class="card${retired.has(s.dir) ? ' retired' : ''}">
+      <a class="pic" href="/sets.html?set=${esc(s.dir)}" target="_blank" title="open in the set page"><span>no picture</span><img loading="lazy" src="/set-thumbs/${esc(s.dir)}.jpg" alt="" onerror="this.remove()"></a>
+      <div class="body"><div class="name">${esc(s.name)}</div><div class="dir">${esc(s.dir)}</div>
+        <div class="tags"><span class="tag ${src}">${src}</span>${eps.map(id => `<span class="tag ${TESTS.has(id) ? 'test' : 'ep'}">${esc(id)}</span>`).join('')}</div>
+        <label class="${lock ? 'locked' : ''}" title="${lock ? 'used by ' + esc(real(s.dir).join(', ')) + ': cannot retire while an episode uses it' : ''}">
+          <input type="checkbox" data-dir="${esc(s.dir)}" ${retired.has(s.dir) ? 'checked' : ''} ${lock ? 'disabled' : ''}> Retire</label></div></div>`;
+  }).join('');
+  const inUse = sets.filter(s => real(s.dir).length).length;
+  $('count').textContent = `${sets.length} sets · ${inUse} in use · ${retired.size} retired`;
+}
+$('grid').addEventListener('change', async e => {
+  const d = e.target.dataset.dir; if (!d) return;
+  e.target.checked ? retired.add(d) : retired.delete(d); draw();
+  $('save').className = ''; $('save').textContent = 'saving…';
+  try {
+    const r = await fetch('/api/retired-sets', { method: 'POST', body: JSON.stringify({ retired: [...retired] }) });
+    if (!r.ok) throw new Error(await r.text()); $('save').textContent = 'saved';
+  } catch (err) { $('save').className = 'bad'; $('save').textContent = 'not saved: ' + err.message; }
+});
+for (const b of document.querySelectorAll('header button')) b.onclick = () => { filter = b.dataset.f; document.querySelectorAll('header button').forEach(x => x.classList.toggle('on', x === b)); draw(); };
+draw();
+</script>
+</body></html>

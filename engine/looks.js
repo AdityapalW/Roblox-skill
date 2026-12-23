@@ -18,6 +18,10 @@ export const LOOKS = {
   deep: { grade: { exposure: 0.94, black: 0.035, white: 0.96, saturation: 1.2, warm: 0.035 } },
   // the recommended bundle: everything cheap
   plus: { follow: true, env: 0.6, rim: 0.6, practicals: true, aa: true, contact: 0.5, dof: 1, grade: { exposure: 0.94, black: 0.035, white: 0.96, saturation: 1.2, warm: 0.035 } },
+  // The owner's "cinematic lighting" for landscape films (2026-12-17): `max` with a deeper grade and more depth of field.
+  // Named `landscape`, not `cinematic`, because that word already means the episode preset and the per-shot `cinematic` block.
+  // engine/index.js puts it on every 16:9 picture; the episode keeps its `lighting` time of day, its `fx` and its per-shot rigs.
+  landscape: { follow: true, env: 0.7, rim: 0.7, practicals: true, aa: true, contact: 0.35, ao: 0.9, dof: 1.3, grade: { exposure: 0.92, black: 0.045, white: 0.95, saturation: 1.08, contrast: 1.06, warm: 0.02 } },
   // plus ambient occlusion: for final renders when the chip has room
   max: { follow: true, env: 0.6, rim: 0.6, practicals: true, aa: true, contact: 0.35, ao: 0.8, dof: 1, grade: { exposure: 0.94, black: 0.035, white: 0.96, saturation: 1.2, warm: 0.035 } },
 };

@@ -37,6 +37,8 @@ const libraries = {
 const body = req => new Promise((ok, bad) => { const parts = []; req.on('data', c => parts.push(c)); req.on('end', () => ok(Buffer.concat(parts).toString())); req.on('error', bad); });
 // POST /world (sets + cast + look) → that world as a studio project, cached by content. Nobody edits the cache.
 // GET /api/episodes → ids. POST /api/episodes/<id> → writes episodes/<id>/episode.json (the editor's save).
+// GET|POST /api/episodes/<id>/music → list / upload the episode's music files (episodes/<id>/music/).
+// GET|POST /api/episodes/<id>/media → list / upload the episode's images (episodes/<id>/media/), for image plate shots.
 // GET /api/characters → every saved preset. POST /api/characters/<name> → writes characters/<name>.json.
 const api = {
   name: 'library-api',
@@ -57,7 +59,33 @@ const api = {
           return json(existsSync('characters') ? readdirSync('characters').filter(f => f.endsWith('.json')).sort().map(f => JSON.parse(readFileSync(join('characters', f), 'utf8'))) : []);
         if (req.method === 'GET' && path === '/api/episodes') return json(readdirSync('episodes').filter(d => existsSync(join('episodes', d, 'episode.json'))).sort());
         const epi = /^\/api\/episodes\/([a-z0-9-]{1,60})$/.exec(path);
+        // music for an episode (2026-12-14, ep7): GET → the uploaded files' urls; POST ?name=<file> with the file's bytes → episodes/<id>/music/<file>
+        // images for an episode (2026-12-17): the same for jpg / png / webp → episodes/<id>/media/<file> (image plate shots)
+        const med = /^\/api\/episodes\/([a-z0-9-]{1,60})\/media$/.exec(path), IMAGE = /\.(jpe?g|png|webp)$/i;
+        if (med && req.method === 'GET') { const d = join('episodes', med[1], 'media'); return json(existsSync(d) ? readdirSync(d).filter(f => IMAGE.test(f)).sort().map(f => `/episodes/${med[1]}/media/${f}`) : []); }
+        if (med && req.method === 'POST') {
+          const name = (new URLSearchParams((req.url || '').split('?')[1] || '').get('name') || 'image.jpg').replace(/[^\w.-]+/g, '_').slice(-80);
+          if (!IMAGE.test(name)) { res.statusCode = 400; return res.end('image files only: jpg, png, webp'); }
+          const chunks = []; for await (const c of req) chunks.push(c);
+          const d = join('episodes', med[1], 'media'); mkdirSync(d, { recursive: true }); writeFileSync(join(d, name), Buffer.concat(chunks));
+          return json({ url: `/episodes/${med[1]}/media/${name}` });
+        }
+        const mus = /^\/api\/episodes\/([a-z0-9-]{1,60})\/music$/.exec(path), AUDIO = /\.(mp3|wav|m4a|ogg|aac|flac)$/i;
+        if (mus && req.method === 'GET') { const d = join('episodes', mus[1], 'music'); return json(existsSync(d) ? readdirSync(d).filter(f => AUDIO.test(f)).sort().map(f => `/episodes/${mus[1]}/music/${f}`) : []); }
+        if (mus && req.method === 'POST') {
+          const name = (new URLSearchParams((req.url || '').split('?')[1] || '').get('name') || 'music.mp3').replace(/[^\w.-]+/g, '_').slice(-80);
+          if (!AUDIO.test(name)) { res.statusCode = 400; return res.end('audio files only: mp3, wav, m4a, ogg, aac, flac'); }
+          const chunks = []; for await (const c of req) chunks.push(c);
+          const d = join('episodes', mus[1], 'music'); mkdirSync(d, { recursive: true }); writeFileSync(join(d, name), Buffer.concat(chunks));
+          return json({ url: `/episodes/${mus[1]}/music/${name}` });
+        }
         if (req.method === 'POST' && epi) { const text = await body(req); JSON.parse(text); mkdirSync(join('episodes', epi[1]), { recursive: true }); writeFileSync(join('episodes', epi[1], 'episode.json'), text.endsWith('\n') ? text : text + '\n'); return json({ saved: epi[1] }); }
+        // set review page (set-review.html): GET → { retired: [dir] }; POST { retired } → assets/sets/retired.json. Nothing is deleted.
+        if (path === '/api/retired-sets') {
+          const file = join(library.OURS, 'sets', 'retired.json');
+          if (req.method === 'POST') { const retired = [...new Set(JSON.parse(await body(req)).retired || [])].filter(d => /^[a-z0-9-]{1,60}$/.test(d)).sort(); writeFileSync(file, JSON.stringify({ retired, updated: new Date().toISOString() }, null, 1) + '\n'); return json({ retired }); }
+          return json(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : { retired: [] });
+        }
         // both libraries, ours (assets/) marked `ours: true`: see tools/library.mjs
         if (req.method === 'GET' && path === '/api/props') return json(library.props());   // { id, pack, label, url, height, tags, notes, grip?, ours? }
         if (req.method === 'GET' && path === '/api/sets') return json(library.sets());     // { dir, name, ours? }

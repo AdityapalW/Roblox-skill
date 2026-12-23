@@ -1,0 +1,50 @@
+// The owner's environment steps on one set of a draft episode: one locked camera, the plain version, then the ten keywords one at a time, before | after, with the frame rate of each.
+//   node tools/draft-env.mjs <episode id> --set <key> --cam "x,y,z, lookx,looky,lookz, fov" [--t seconds] [--light "Night"]
+//       writes episodes/<id>/review/env/<set>-NN-<keyword>.jpg, <set>-plain-vs-final.jpg, <set>-before-env.jpg (the picture without env.js | with it) and <set>-report.txt
+//       --name <word>  puts another word than the set's key in the file names (one set by day and by night)
+//   --quick    plain, final and their frame rates only          --no-fps   no frame rates (does not wait for the other pages to finish)
+//   --list     no pictures: what this camera sees, largest first, with the names a spec can pick
+// All steps come from one page load. Outside the Bash sandbox, with the dev server on 5230; in the background, output to a file. Notes: episodes/crush-notes/environment.md
+import fs from 'node:fs'; import path from 'node:path'; import { withPage, ROOT } from './draft-page.mjs';
+const a = process.argv.slice(2), opt = k => { const i = a.indexOf('--' + k); return i >= 0 ? a[i + 1] : undefined; }, flag = k => a.includes('--' + k), id = a[0], set = opt('set'), cam = opt('cam')?.split(/[\s,]+/).filter(Boolean).map(Number), quick = flag('quick'), tag = opt('name') ?? set;
+if (!id || id.startsWith('--') || !set || cam?.length !== 7 || cam.some(Number.isNaN)) { console.error('usage: node tools/draft-env.mjs <episode id> --set <key> --cam "x,y,z, lookx,looky,lookz, fov" [--t s] [--light name] [--quick | --list] [--no-fps]'); process.exit(2); }
+const out = path.join(ROOT, 'episodes', id, 'review/env'), save = (f, url) => { fs.mkdirSync(out, { recursive: true }); fs.writeFileSync(path.join(out, f), Buffer.from(url.split(',')[1], 'base64')); console.log(`wrote episodes/${id}/review/env/${f}`); }, started = Date.now();
+const code = await withPage(`/render.html?ep=${id}&w=720&h=1280`, async (p, errors, solo) => {
+  await p.waitForFunction(() => window.READY === true || window.ERROR, null, { timeout: 240000 }); const err = await p.evaluate(() => window.ERROR); if (err) { console.log('DOES NOT LOAD\n' + err.slice(0, 1200)); return 1; }
+  // one shot for the whole film: this set, this camera, no cut effects, no captions. Everyone stands where the film has them at that moment.
+  const info = await p.evaluate(async ({ set, cam, t, light, list }) => {
+    const E = window.engine, S = E.sets[set]; if (!S) return { error: `no set "${set}" (have: ${Object.keys(E.sets).join(', ')})` };
+    const from = E.shots.find(s => s.set === S && (t === undefined || (t >= s.t0 && t < s.t1))) ?? E.shots.find(s => s.set === S); t ??= from ? from.t0 + Math.min(0.6, (from.t1 - from.t0) / 2) : 0;
+    const [x, y, z, lx, ly, lz, fov] = cam, look = [lx, ly, lz], shot = { dist: 4, yaw: 0, pitch: 0, move: 'push', K: 0, ...(from ?? {}), set: S, index: 0, t0: 0, t1: E.duration, on: undefined, camera: undefined, cut: undefined, cinematic: undefined, point: look, at: [lx + S.x, ly, lz], fov, path: [{ at: 0, pos: [x, y, z], look, fov }], ...(light ? { light } : {}) };
+    E.shots = [shot]; E.words = []; window.AT = t; const mod = E.env?.look ? null : await import('/episodes/crush-00-shared/env.js'); if (mod && !list) return { error: 'the episode has no env.js made with makeEnv: add env: \'/episodes/<id>/env.js\' to S.write' };
+    E.render(t); E.render(t); if (list) return { list: (E.env?.look ? E.env : mod.makeEnv({})(E, E.stage)).look(E.stage.film) };
+    const rep = E.env.report(set); if (!rep) return { error: `env.js has no spec for "${set}" (have: ${Object.keys(E.env.spec).join(', ')})` };
+    window.pics = {}; window.faces = {}; window.small = {}; window.info = {}; const g = Object.assign(document.createElement('canvas'), { width: 180, height: 320 }).getContext('2d', { willReadFrequently: true });
+    // n -1: without env.js · 0 plain · 1 to 10. Keeps the picture, how much of it changed since `before`, and how bright each face is
+    window.take = (n, before) => { E.env.set(n); E.render(AT); E.render(AT); pics[n] = E.canvas.toDataURL('image/jpeg', 0.93); g.drawImage(E.canvas, 0, 0, 180, 320); const d = small[n] = g.getImageData(0, 0, 180, 320).data, b = small[before]; let moved = 0, lum = 0; for (let i = 0; i < d.length; i += 4) { lum += (d[i] * 0.2126 + d[i + 1] * 0.7152 + d[i + 2] * 0.0722) / 57600; if (b && Math.abs(d[i] - b[i]) + Math.abs(d[i + 1] - b[i + 1]) + Math.abs(d[i + 2] - b[i + 2]) > 12) moved++; }
+      faces[n] = {}; const V = E.stage.film.position.constructor; for (const [k, q] of Object.entries(E.actors)) { const h = q.headPos(new V()); if (h.y < -5 || !q.root.visible) continue; h.project(E.stage.film); if (h.z > 1 || Math.abs(h.x) > 0.95 || Math.abs(h.y) > 0.95) continue; const cx = Math.round((h.x + 1) * 90), cy = Math.round((1 - h.y) * 160); let s = 0, c = 0; for (let y = cy - 6; y <= cy + 6; y++) for (let x = cx - 5; x <= cx + 5; x++) { const i = (y * 180 + x) * 4; if (i >= 0 && i < d.length) { s += d[i] * 0.2126 + d[i + 1] * 0.7152 + d[i + 2] * 0.0722; c++; } } faces[n][k] = Math.round(s / c); }
+      return { moved: b ? moved / 576 : null, lum: Math.round(lum), faces: faces[n] }; };
+    window.later = n => { E.env.set(n); E.render(AT + 0.5); pics[n + 'b'] = E.canvas.toDataURL('image/jpeg', 0.93); };
+    const one = Object.assign(document.createElement('canvas'), { width: 1, height: 1 }).getContext('2d', { willReadFrequently: true }), sync = () => { one.drawImage(E.canvas, 0, 0, 1, 1); one.getImageData(0, 0, 1, 1); };
+    window.speed = n => { E.env.set(n); for (let i = 0; i < 4; i++) { E.render(AT + i / 60); sync(); } const N = 18, s = performance.now(); for (let i = 0; i < N; i++) { E.render(AT + 0.1 + i / 60); sync(); } return Math.round(1000 / ((performance.now() - s) / N)); };
+    window.board = async (items, w) => { const h = Math.round(w * 16 / 9), c = Object.assign(document.createElement('canvas'), { width: w * items.length + 8 * (items.length - 1), height: h + 40 }), q = c.getContext('2d'); q.fillStyle = '#111'; q.fillRect(0, 0, c.width, c.height); for (const [i, [k, label]] of items.entries()) { const im = new Image(); im.src = pics[k]; await im.decode(); q.drawImage(im, i * (w + 8), 40, w, h); q.fillStyle = '#fff'; q.font = '600 19px system-ui'; q.fillText(label, i * (w + 8) + 8, 27, w - 14); } return c.toDataURL('image/jpeg', 0.9); };
+    return { rep, t, light: E.stage.project.lighting, problems: E.env.problems };
+  }, { set, cam, t: opt('t') === undefined ? undefined : +opt('t'), light: opt('light'), list: flag('list') });
+  if (info.error) { console.log(info.error); return 1; } if (info.list) { console.log('share of the picture | material | mesh | group | colour | surface\n' + info.list.slice(0, 60).join('\n')); return 0; }
+  const { rep } = info, steps = rep.filter(r => r.on), lines = [], print = s => { lines.push(s); console.log(s); };
+  print(`${id} / ${set}: camera ${cam.join(', ')} at ${info.t.toFixed(2)} s, light ${info.light}`); for (const m of info.problems) print('PROBLEM ' + m);
+  const base = await p.evaluate(() => take(-1)), got = { 0: await p.evaluate(() => take(0, -1)) }, chain = [0]; if (!quick) for (const s of steps) { const prev = chain.at(-1); got[s.n] = await p.evaluate(([n, b]) => take(n, b), [s.n, prev]); if ([2, 6, 7].includes(s.n)) await p.evaluate(n => later(n), s.n); chain.push(s.n); }
+  if (chain.at(-1) !== 10) { got[10] = await p.evaluate(b => take(10, b), chain.at(-1)); if (quick) chain.push(10); }
+  const fps = {}; if (!flag('no-fps')) await solo(async () => { const list = [...new Set([...chain, 10])]; for (const n of list) fps[n] = await p.evaluate(n => speed(n), n); });
+  const rate = n => fps[n] ? `  ${fps[n]} fps` : '', name = n => n ? rep[n - 1].name : 'plain';
+  for (const r of rep) if (!r.on) print(`${r.n} ${r.name}: SKIPPED${r.why ? ', ' + r.why : ' (the spec does not ask for it: give the reason in skip: { ' + r.keyword + ': \'...\' })'}`);
+  print(`0 plain:${rate(0)}  brightness ${got[0].lum}`);
+  if (!quick) for (const [i, n] of chain.entries()) if (n) { const q = got[n], r = rep[n - 1], b = chain[i - 1]; print(`${n} ${r.name}:${rate(n)}  changes ${q.moved.toFixed(1)} % of the picture, brightness ${got[b].lum} to ${q.lum}, faces ${Object.entries(q.faces).map(([k, f]) => `${k} ${got[b].faces[k]} to ${f}`).join(', ') || 'none in view'}${r.found !== null ? `, found ${r.found}` : ''}${q.moved < 0.3 ? '  << hardly visible from this camera' : ''}${fps[n] && fps[n] < 40 ? '  << UNDER 40 FPS: optimise this step first' : ''}`);
+    save(`${tag}-${String(n).padStart(2, '0')}-${r.keyword}.jpg`, await p.evaluate(([l, w]) => board(l, w), [[[b, `before: ${b}. ${name(b)}${rate(b)}`], [n, `after: ${n}. ${r.name}${rate(n)}`], ...([2, 6, 7].includes(n) ? [[n + 'b', 'the same, half a second later']] : [])], 540])); }
+  print(`faces without env.js ${JSON.stringify(base.faces)}, final ${JSON.stringify(got[10].faces)}; whole picture ${base.lum} to ${got[10].lum}`); for (const [k, f] of Object.entries(got[10].faces)) if (Math.abs(f - base.faces[k]) > 0.14 * base.faces[k]) print(`WARNING ${k}'s face is ${f > base.faces[k] ? 'brighter' : 'darker'} than without env.js by ${Math.abs(f - base.faces[k])} of 255: a keyword may not wash out or darken a face`);
+  if (fps[10]) print(`final: ${fps[10]} fps at 720 x 1280${fps[10] < 40 ? '  << UNDER 40 FPS' : ''}`);
+  save(`${tag}-plain-vs-final.jpg`, await p.evaluate(([l, w]) => board(l, w), [[[0, `plain${rate(0)}`], [10, `${steps.length} keywords${rate(10)}`]], 720]));
+  save(`${tag}-before-env.jpg`, await p.evaluate(([l, w]) => board(l, w), [[[-1, 'without env.js'], [10, `with env.js${rate(10)}`]], 540]));
+  if (errors.length) print('page errors ' + [...new Set(errors)].slice(0, 6).join(' | ')); fs.writeFileSync(path.join(out, `${tag}-report.txt`), lines.join('\n') + '\n'); console.log(`${((Date.now() - started) / 1000).toFixed(0)} s`); return errors.length ? 1 : 0;
+}, { width: 720, height: 1280 });
+process.exit(code);

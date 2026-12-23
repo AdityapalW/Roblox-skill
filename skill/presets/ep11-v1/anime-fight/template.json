@@ -1,0 +1,5323 @@
+{
+ "id": "ep11",
+ "stormRevision": true,
+ "preset": "cinematic",
+ "title": "ep11: the old man under the statue (skeleton draft)",
+ "script": "In this world, everybody laughed at the old man until the demon came. By noon, our strongest fighter was planted in the ground like a turnip. And the old man hadn't even stood up yet. The statue is the knight who killed the Demon King. Twenty years ago he won the war. Then he vanished. Nobody ever found him. Dax is the strongest fighter we have. He'll tell you himself. Every morning he grabs the old man's cane and throws it across the square. Everybody laughs. My name is Liam. I'm the one who picks the cane up. He pays me in advice. Never swing first, he told me. The one who swings first is the one who's afraid. I thought that was just something weak men say. It was a perfect morning. Then something fell out of the sky. It hit the road like a bomb. Out of the dust walked a demon. Horns. One red eye. Every step shook the ground. The guards took one look and left their posts. Dax had fought monsters. He had never seen one like this. So he walked right up to it. This is my village, he said. And he swung first. The demon didn't even look at him. One hit. Dax went into the ground head first, up to his shoulders. Then it looked at me. I couldn't move. It raised its hand. It never landed. An old hand was holding the demon's wrist. Wrinkled. Thin. Not even shaking. The demon went very still. You, it said. You killed my father. The old man looked up at the statue. They made me too tall, he said. The demon swung first. It shook the whole valley. The old man didn't move. The demon tried to run. The old man swung once. [pause 1.2] When the dust cleared, he picked up his cane and sat back down. Nobody in my village laughs at him now. He never swung first, and he only ever had to swing once.",
+ "timing": {
+  "mode": "draft",
+  "wpm": 165
+ },
+ "look": {
+  "lighting": "Autumn Sunrise",
+  "grade": "Reference",
+  "quality": "Balanced",
+  "style": "max",
+  "fx": {
+   "fill": 1,
+   "bake": 1,
+   "tone": "agx",
+   "rim": 0.8,
+   "env": 0.7,
+   "grade": {
+    "exposure": 0.98,
+    "black": 0.023,
+    "white": 0.98,
+    "saturation": 1.04,
+    "warm": 0.022,
+    "bloom": 0.13
+   }
+  }
+ },
+ "sound": {
+  "music": null
+ },
+ "sets": {
+  "town": {
+   "dir": "fantasy-town",
+   "light": "Autumn Sunrise"
+  }
+ },
+ "cast": {
+  "liam": {
+   "id": "liam",
+   "glb": "/episodes/ep8/cast/liam/liam.glb",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "elderSit": {
+   "id": "theo",
+   "glb": "/episodes/ep11/stage-assets/elder-sit.glb",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "elder": {
+   "id": "dot",
+   "glb": "/episodes/ep11/stage-assets/elder-robe.glb",
+   "set": "town",
+   "at": [
+    0,
+    0.18,
+    37.78
+   ],
+   "ry": 0
+  },
+  "rage": {
+   "id": "bruno",
+   "glb": "/episodes/ep11/elder-rig/angry-rig.glb",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "demon": {
+   "id": "rex",
+   "glb": "/episodes/ep11/demon-production/demon.glb",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "dax": {
+   "id": "brock",
+   "hair": "hair-blond-short-spiky",
+   "outfit": "look-ep7-guard",
+   "outfitColors": {
+    "bareHead": true
+   },
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "kidA": {
+   "id": "kai",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "kidB": {
+   "id": "owen",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "g1": {
+   "id": "mateo",
+   "outfit": "look-ep7-guard",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "g2": {
+   "id": "noah",
+   "outfit": "look-ep7-guard",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "v1": {
+   "id": "maya",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "v2": {
+   "id": "lina",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "v3": {
+   "id": "gus",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  },
+  "v4": {
+   "id": "ellis",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ]
+  }
+ },
+ "props": {
+  "fountain": {
+   "part": "Fountain",
+   "set": "town"
+  },
+  "statue": {
+   "id": "ep11-knight-statue",
+   "h": 4.2,
+   "set": "town",
+   "at": [
+    0,
+    1.1700000000000002,
+    36
+   ],
+   "ry": 0
+  },
+  "plinth": {
+   "shape": "box",
+   "size": [
+    2.4,
+    1.1,
+    2.4
+   ],
+   "color": "#6f6c65",
+   "set": "town",
+   "at": [
+    0,
+    0.07,
+    36
+   ],
+   "ry": 0
+  },
+  "step": {
+   "shape": "box",
+   "size": [
+    1.9,
+    0.3,
+    0.8
+   ],
+   "color": "#66635c",
+   "set": "town",
+   "at": [
+    0,
+    0.07,
+    37.55
+   ],
+   "ry": 0
+  },
+  "sword": {
+   "id": "ep11-statue-sword",
+   "h": 2.5,
+   "set": "town",
+   "at": [
+    0,
+    1.17,
+    36.72
+   ],
+   "ry": 0
+  },
+  "cane": {
+   "id": "ep11-cane",
+   "hold": "elder",
+   "hand": "right"
+  },
+  "crowd": {
+   "crowd": [
+    "v1",
+    "v2",
+    "v3",
+    "v4"
+   ],
+   "count": 9,
+   "area": [
+    4,
+    3
+   ],
+   "set": "town",
+   "at": [
+    4.8,
+    0.07,
+    33.8
+   ],
+   "ry": -0.879,
+   "bob": 0.03,
+   "seed": 5
+  },
+  "hole": {
+   "shape": "box",
+   "size": [
+    1.5,
+    0.03,
+    1.5
+   ],
+   "color": "#1d1a16",
+   "set": "town",
+   "at": [
+    -0.59,
+    0.07,
+    53.15
+   ],
+   "ry": 0.4,
+   "visible": false
+  },
+  "hips": {
+   "shape": "box",
+   "size": [
+    0.62,
+    0.3,
+    0.34
+   ],
+   "color": "#1b1b1f",
+   "set": "town",
+   "at": [
+    -0.59,
+    0.07,
+    53.15
+   ],
+   "visible": false
+  },
+  "legL": {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.95,
+    0.27
+   ],
+   "color": "#1b1b1f",
+   "set": "town",
+   "at": [
+    -0.78,
+    0.35000000000000003,
+    53.15
+   ],
+   "rot": [
+    0.12,
+    0,
+    0.1
+   ],
+   "visible": false
+  },
+  "legR": {
+   "shape": "box",
+   "size": [
+    0.27,
+    0.95,
+    0.27
+   ],
+   "color": "#1b1b1f",
+   "set": "town",
+   "at": [
+    -0.39999999999999997,
+    0.35000000000000003,
+    53.15
+   ],
+   "rot": [
+    -0.2,
+    0,
+    -0.14
+   ],
+   "visible": false
+  },
+  "shoeL": {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.16,
+    0.44
+   ],
+   "color": "#b3261e",
+   "set": "town",
+   "at": [
+    -0.87,
+    1.27,
+    53.309999999999995
+   ],
+   "rot": [
+    0.12,
+    0,
+    0.1
+   ],
+   "visible": false
+  },
+  "shoeR": {
+   "shape": "box",
+   "size": [
+    0.3,
+    0.16,
+    0.44
+   ],
+   "color": "#b3261e",
+   "set": "town",
+   "at": [
+    -0.26999999999999996,
+    1.26,
+    53.03
+   ],
+   "rot": [
+    -0.2,
+    0,
+    -0.14
+   ],
+   "visible": false
+  },
+  "meteor": {
+   "id": "falling-star",
+   "h": 16,
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "tint": {
+    "color": "#ff8a2a",
+    "amount": 2.6
+   },
+   "visible": false
+  },
+  "crashBlast": {
+   "id": "star-blast",
+   "h": 9,
+   "set": "town",
+   "at": [
+    0,
+    0.07,
+    60
+   ],
+   "tint": {
+    "color": "#ffb27a",
+    "amount": 1.3
+   },
+   "visible": false
+  },
+  "crater": {
+   "shape": "box",
+   "size": [
+    4.2,
+    0.02,
+    4.2
+   ],
+   "color": "#2a241c",
+   "set": "town",
+   "at": [
+    0,
+    0.065,
+    60
+   ],
+   "ry": 0.4,
+   "visible": false
+  },
+  "blastRing": {
+   "id": "star-blast",
+   "h": 7,
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "tint": {
+    "color": "#fff0d8",
+    "amount": 1.6
+   },
+   "visible": false
+  },
+  "endBlast": {
+   "id": "star-blast",
+   "h": 10,
+   "set": "town",
+   "at": [
+    -2.59,
+    0.07,
+    40.4
+   ],
+   "tint": {
+    "color": "#fff4e0",
+    "amount": 2
+   },
+   "visible": false
+  },
+  "crater2": {
+   "shape": "box",
+   "size": [
+    3.4,
+    0.02,
+    3.4
+   ],
+   "color": "#2a241c",
+   "set": "town",
+   "at": [
+    -2.59,
+    0.066,
+    40.4
+   ],
+   "ry": 1.1,
+   "visible": false
+  },
+  "hitDust": {
+   "id": "star-blast",
+   "h": 2.6,
+   "set": "town",
+   "at": [
+    -0.59,
+    0.07,
+    53.15
+   ],
+   "tint": {
+    "color": "#b89b74",
+    "amount": 1
+   },
+   "visible": false
+  },
+  "aura1": {
+   "id": "ep7-aura-streaks",
+   "h": 4.2,
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "tint": {
+    "color": "#ff3a1a",
+    "amount": 2.2
+   },
+   "visible": false
+  },
+  "aura2": {
+   "id": "ep7-aura-ground",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "tint": {
+    "color": "#ff4a1a",
+    "amount": 2
+   },
+   "visible": false
+  },
+  "embers": {
+   "id": "ep7-aura-flare",
+   "h": 4.5,
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "tint": {
+    "color": "#ffb060",
+    "amount": 2.4
+   },
+   "visible": false
+  },
+  "clouds": {
+   "id": "ep11-storm-clouds",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "treeA": {
+   "id": "cypress-tree",
+   "h": 7,
+   "set": "town",
+   "at": [
+    -3.6,
+    0.07,
+    58.5
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "treeB": {
+   "id": "cypress-tree",
+   "h": 6.4,
+   "set": "town",
+   "at": [
+    3.7,
+    0.07,
+    61.5
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "treeC": {
+   "id": "cypress-tree",
+   "h": 6.8,
+   "set": "town",
+   "at": [
+    -3.4,
+    0.07,
+    48.5
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "treeD": {
+   "id": "cypress-tree",
+   "h": 7.2,
+   "set": "town",
+   "at": [
+    3.5,
+    0.07,
+    46
+   ],
+   "pivot": [
+    0,
+    0,
+    0
+   ]
+  },
+  "scrap0": {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.02,
+    0.26
+   ],
+   "color": "#e8dcc2",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap1": {
+   "shape": "box",
+   "size": [
+    0.28,
+    0.02,
+    0.36
+   ],
+   "color": "#2c3f86",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap2": {
+   "shape": "box",
+   "size": [
+    0.22000000000000003,
+    0.02,
+    0.26
+   ],
+   "color": "#e8dcc2",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap3": {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.02,
+    0.36
+   ],
+   "color": "#2c3f86",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap4": {
+   "shape": "box",
+   "size": [
+    0.28,
+    0.02,
+    0.26
+   ],
+   "color": "#e8dcc2",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap5": {
+   "shape": "box",
+   "size": [
+    0.22000000000000003,
+    0.02,
+    0.36
+   ],
+   "color": "#2c3f86",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap6": {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.02,
+    0.26
+   ],
+   "color": "#e8dcc2",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap7": {
+   "shape": "box",
+   "size": [
+    0.28,
+    0.02,
+    0.36
+   ],
+   "color": "#2c3f86",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap8": {
+   "shape": "box",
+   "size": [
+    0.22000000000000003,
+    0.02,
+    0.26
+   ],
+   "color": "#e8dcc2",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "scrap9": {
+   "shape": "box",
+   "size": [
+    0.34,
+    0.02,
+    0.36
+   ],
+   "color": "#2c3f86",
+   "set": "town",
+   "at": [
+    0,
+    -40,
+    0
+   ],
+   "visible": false
+  },
+  "rock0": {
+   "shape": "box",
+   "size": [
+    0.308,
+    0.22,
+    0.22
+   ],
+   "color": "#55472f",
+   "set": "town",
+   "at": [
+    0.116,
+    0.04,
+    53.293
+   ],
+   "ry": 0.2,
+   "rot": [
+    0.5,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock1": {
+   "shape": "box",
+   "size": [
+    0.406,
+    0.29000000000000004,
+    0.29000000000000004
+   ],
+   "color": "#6d5a3c",
+   "set": "town",
+   "at": [
+    -0.062,
+    0.04,
+    53.816
+   ],
+   "ry": 0.8999999999999999,
+   "rot": [
+    0.09999999999999998,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock2": {
+   "shape": "box",
+   "size": [
+    0.504,
+    0.36,
+    0.36
+   ],
+   "color": "#55472f",
+   "set": "town",
+   "at": [
+    -0.619,
+    0.04,
+    54.13
+   ],
+   "ry": 1.5999999999999999,
+   "rot": [
+    -0.30000000000000004,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock3": {
+   "shape": "box",
+   "size": [
+    0.602,
+    0.43000000000000005,
+    0.43000000000000005
+   ],
+   "color": "#6d5a3c",
+   "set": "town",
+   "at": [
+    -1.07,
+    0.04,
+    53.687
+   ],
+   "ry": 2.3,
+   "rot": [
+    0.5,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock4": {
+   "shape": "box",
+   "size": [
+    0.308,
+    0.22,
+    0.22
+   ],
+   "color": "#55472f",
+   "set": "town",
+   "at": [
+    -1.431,
+    0.04,
+    53.27
+   ],
+   "ry": 3,
+   "rot": [
+    0.09999999999999998,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock5": {
+   "shape": "box",
+   "size": [
+    0.406,
+    0.29000000000000004,
+    0.29000000000000004
+   ],
+   "color": "#6d5a3c",
+   "set": "town",
+   "at": [
+    -1.421,
+    0.04,
+    52.631
+   ],
+   "ry": 3.7,
+   "rot": [
+    -0.30000000000000004,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock6": {
+   "shape": "box",
+   "size": [
+    0.504,
+    0.36,
+    0.36
+   ],
+   "color": "#55472f",
+   "set": "town",
+   "at": [
+    -0.811,
+    0.04,
+    52.465
+   ],
+   "ry": 4.3999999999999995,
+   "rot": [
+    0.5,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock7": {
+   "shape": "box",
+   "size": [
+    0.602,
+    0.43000000000000005,
+    0.43000000000000005
+   ],
+   "color": "#6d5a3c",
+   "set": "town",
+   "at": [
+    -0.269,
+    0.04,
+    52.363
+   ],
+   "ry": 5.1,
+   "rot": [
+    0.09999999999999998,
+    0,
+    0.45
+   ],
+   "visible": false
+  },
+  "rock8": {
+   "shape": "box",
+   "size": [
+    0.308,
+    0.22,
+    0.22
+   ],
+   "color": "#55472f",
+   "set": "town",
+   "at": [
+    0.278,
+    0.04,
+    52.695
+   ],
+   "ry": 5.8,
+   "rot": [
+    -0.30000000000000004,
+    0,
+    0.45
+   ],
+   "visible": false
+  }
+ },
+ "keys": [
+  {
+   "at": 0,
+   "who": "elder",
+   "set": "town",
+   "scale": 0.773,
+   "dur": 0.001
+  },
+  {
+   "at": 0,
+   "who": "elderSit",
+   "set": "town",
+   "scale": 0.773,
+   "dur": 0.001
+  },
+  {
+   "at": 0,
+   "who": "rage",
+   "set": "town",
+   "scale": 0.91,
+   "dur": 0.001
+  },
+  {
+   "at": 0,
+   "who": "demon",
+   "set": "town",
+   "scale": 1.84,
+   "dur": 0.001
+  },
+  {
+   "at": 0,
+   "who": "kidA",
+   "set": "town",
+   "scale": 0.8,
+   "dur": 0.001
+  },
+  {
+   "at": 0,
+   "who": "kidB",
+   "set": "town",
+   "scale": 0.78,
+   "dur": 0.001
+  },
+  {
+   "at": 0,
+   "prop": "fountain",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": 0,
+   "who": "elder",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": 0,
+   "who": "rage",
+   "set": "town",
+   "place": [
+    0.04,
+    0.07,
+    40.22
+   ],
+   "ry": 2.128,
+   "pose": {
+    "base": "idle",
+    "lean": 0.12
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "everybody laughed at the",
+   "who": "rage",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": 0,
+   "prop": "cane",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "everybody laughed at the",
+   "prop": "cane",
+   "set": "town",
+   "place": [
+    -0.72,
+    0.44,
+    37.55
+   ],
+   "ry": 1.5707963267948966,
+   "rot": [
+    1.5707963267948966,
+    0,
+    0
+   ]
+  },
+  {
+   "at": 0,
+   "who": "demon",
+   "set": "town",
+   "place": [
+    -3.0900000000000003,
+    0.07,
+    41
+   ],
+   "ry": 1.815,
+   "pose": {
+    "base": "idle",
+    "rAf": 2.75,
+    "lAf": -0.2
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "everybody laughed at the",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "everybody laughed at the",
+   "who": "elderSit",
+   "set": "town",
+   "place": [
+    0,
+    0.18,
+    37.78
+   ],
+   "ry": 0,
+   "pose": "sit",
+   "face": "neutral",
+   "blend": 0.001
+  },
+  {
+   "at": "everybody laughed at the",
+   "who": "kidA",
+   "set": "town",
+   "place": [
+    1.7,
+    0.07,
+    39.4
+   ],
+   "ry": -2.332,
+   "pose": "point",
+   "face": "grin",
+   "blend": 0.001
+  },
+  {
+   "at": "everybody laughed at the",
+   "who": "kidB",
+   "set": "town",
+   "place": [
+    0.9,
+    0.07,
+    40
+   ],
+   "ry": -2.756,
+   "pose": "cheer",
+   "face": "happy",
+   "blend": 0.001
+  },
+  {
+   "at": "until the demon came",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    0,
+    0.07,
+    62
+   ],
+   "ry": 3.141592653589793,
+   "pose": {
+    "base": "idle",
+    "rAf": -0.45,
+    "lAf": -0.45
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "until the demon came+0.06",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    57
+   ],
+   "dur": 4.5
+  },
+  {
+   "at": "by noon our strongest",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "by noon our strongest",
+   "who": "kidA",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "by noon our strongest",
+   "who": "kidB",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "crowd",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "hole",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "hips",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "legL",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "legR",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "shoeL",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "shoeR",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock0",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock1",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock2",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock3",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock4",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock5",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock6",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock7",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "rock8",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "hole",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "hips",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "legL",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "legR",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "shoeL",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "shoeR",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock0",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock1",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock2",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock3",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock4",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock5",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock6",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock7",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "rock8",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "crowd",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "dax is the strongest",
+   "who": "dax",
+   "set": "town",
+   "place": [
+    -1,
+    0.07,
+    46
+   ],
+   "ry": -3.133,
+   "pose": "idle",
+   "face": "smug",
+   "blend": 0.001
+  },
+  {
+   "at": "dax is the strongest+0.06",
+   "who": "dax",
+   "set": "town",
+   "to": [
+    -1.07,
+    0.07,
+    37.65
+   ],
+   "dur": 2.2
+  },
+  {
+   "at": "dax is the strongest",
+   "who": "kidA",
+   "set": "town",
+   "place": [
+    1.7,
+    0.07,
+    39.4
+   ],
+   "ry": -2.134,
+   "pose": "idle",
+   "face": "happy",
+   "blend": 0.001
+  },
+  {
+   "at": "dax is the strongest",
+   "who": "kidB",
+   "set": "town",
+   "place": [
+    0.9,
+    0.07,
+    40
+   ],
+   "ry": -2.444,
+   "pose": "idle",
+   "face": "happy",
+   "blend": 0.001
+  },
+  {
+   "at": "dax is the strongest+2.3",
+   "who": "dax",
+   "set": "town",
+   "ry": 1.45,
+   "dur": 0.4
+  },
+  {
+   "at": "hell tell you himself",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 2.6
+   },
+   "face": "grin"
+  },
+  {
+   "at": "every morning he grabs+0.15",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1,
+    "lean": 0.35
+   },
+   "face": "grin",
+   "blend": 0.2
+  },
+  {
+   "at": "every morning he grabs+0.55",
+   "prop": "cane",
+   "set": "town",
+   "hold": "dax",
+   "hand": "right",
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "at": "every morning he grabs+0.6",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 0.4
+   },
+   "face": "smug",
+   "blend": 0.25
+  },
+  {
+   "at": "every morning he grabs+0.6",
+   "who": "elderSit",
+   "set": "town",
+   "pose": {
+    "base": "sit",
+    "rAf": 1
+   },
+   "face": "sad",
+   "blend": 0.25
+  },
+  {
+   "at": "and throws it across",
+   "who": "dax",
+   "set": "town",
+   "ry": 0.774,
+   "dur": 0.3,
+   "pose": {
+    "base": "idle",
+    "rAf": 2.7,
+    "lean": -0.15
+   },
+   "face": "grin",
+   "blend": 0.18
+  },
+  {
+   "at": "and throws it across+0.35",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1.63,
+    "rEl": 0.13,
+    "tw": 0.36,
+    "lean": 0.28
+   },
+   "blend": 0.08
+  },
+  {
+   "at": "and throws it across+0.38",
+   "prop": "cane",
+   "set": "town",
+   "place": [
+    -1.07,
+    2.1,
+    37.65
+   ],
+   "rot": [
+    0.6,
+    0,
+    0.4
+   ]
+  },
+  {
+   "at": "and throws it across+0.38",
+   "prop": "cane",
+   "set": "town",
+   "to": [
+    2.4,
+    0.11000000000000001,
+    41.2
+   ],
+   "dur": 0.7,
+   "linear": true,
+   "rot": [
+    1.5707963267948966,
+    0,
+    1.1
+   ]
+  },
+  {
+   "at": "everybody laughs",
+   "who": "dax",
+   "set": "town",
+   "pose": "point",
+   "face": "grin"
+  },
+  {
+   "at": "everybody laughs",
+   "who": "kidA",
+   "set": "town",
+   "pose": "cheer",
+   "face": "grin"
+  },
+  {
+   "at": "everybody laughs",
+   "who": "kidB",
+   "set": "town",
+   "pose": "point",
+   "face": "grin"
+  },
+  {
+   "at": "dax is the strongest",
+   "who": "liam",
+   "set": "town",
+   "place": [
+    1.2,
+    0.07,
+    43.6
+   ],
+   "ry": -2.938,
+   "pose": "idle",
+   "face": "worried",
+   "blend": 0.001
+  },
+  {
+   "at": "my name is liam",
+   "who": "dax",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "my name is liam",
+   "who": "kidA",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "my name is liam",
+   "who": "kidB",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "my name is liam",
+   "who": "liam",
+   "set": "town",
+   "to": [
+    2.9,
+    0.07,
+    41.5
+   ],
+   "dur": 1.2
+  },
+  {
+   "at": "im the one who picks",
+   "who": "liam",
+   "set": "town",
+   "pose": "crouch",
+   "face": "neutral",
+   "blend": 0.2
+  },
+  {
+   "at": "im the one who picks+0.45",
+   "prop": "cane",
+   "set": "town",
+   "hold": "liam",
+   "hand": "right",
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "at": "im the one who picks+0.6",
+   "who": "liam",
+   "set": "town",
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "im the one who picks+0.75",
+   "who": "liam",
+   "set": "town",
+   "to": [
+    1.4,
+    0.07,
+    38.2
+   ],
+   "dur": 2.6
+  },
+  {
+   "at": "he pays me in advice+1.2",
+   "who": "liam",
+   "set": "town",
+   "ry": -1.862,
+   "dur": 0.3,
+   "pose": {
+    "base": "idle",
+    "rAf": 1.1
+   },
+   "face": "smile"
+  },
+  {
+   "at": "he pays me in advice+1.6",
+   "prop": "cane",
+   "set": "town",
+   "hold": "elderSit",
+   "hand": "right"
+  },
+  {
+   "at": "he pays me in advice+1.6",
+   "who": "elderSit",
+   "set": "town",
+   "pose": "sit",
+   "face": "smile",
+   "blend": 0.3
+  },
+  {
+   "at": "he pays me in advice+1.8",
+   "who": "liam",
+   "set": "town",
+   "pose": "idle",
+   "face": "smile"
+  },
+  {
+   "at": "never swing first he told",
+   "who": "elderSit",
+   "set": "town",
+   "pose": {
+    "base": "sit",
+    "lAf": 1.3
+   },
+   "face": "talk"
+  },
+  {
+   "at": "the one who swings first is",
+   "who": "elderSit",
+   "set": "town",
+   "pose": "sit",
+   "face": "neutral"
+  },
+  {
+   "at": "the one who swings first is",
+   "who": "liam",
+   "set": "town",
+   "face": "neutral"
+  },
+  {
+   "at": "it was a perfect morning",
+   "who": "liam",
+   "set": "town",
+   "ry": -0.064,
+   "pose": "idle",
+   "face": "neutral"
+  },
+  {
+   "at": "it was a perfect morning",
+   "who": "elderSit",
+   "set": "town",
+   "pose": "sit",
+   "face": "neutral"
+  },
+  {
+   "at": "it was a perfect morning",
+   "who": "g1",
+   "set": "town",
+   "place": [
+    -1.5,
+    0.07,
+    52
+   ],
+   "ry": 3.141592653589793,
+   "pose": "idle",
+   "face": "neutral",
+   "blend": 0.001
+  },
+  {
+   "at": "it was a perfect morning",
+   "who": "g2",
+   "set": "town",
+   "place": [
+    1.5,
+    0.07,
+    52
+   ],
+   "ry": 3.141592653589793,
+   "pose": "idle",
+   "face": "neutral",
+   "blend": 0.001
+  },
+  {
+   "at": "it was a perfect morning",
+   "who": "dax",
+   "set": "town",
+   "place": [
+    2.6,
+    0.07,
+    41
+   ],
+   "ry": -0.136,
+   "pose": "idle",
+   "face": "neutral",
+   "blend": 0.001
+  },
+  {
+   "at": "then something fell out",
+   "prop": "meteor",
+   "set": "town",
+   "place": [
+    0,
+    62,
+    60
+   ],
+   "visible": true
+  },
+  {
+   "at": "then something fell out+0.05",
+   "prop": "meteor",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    60
+   ],
+   "dur": 2.487999999999997,
+   "linear": true
+  },
+  {
+   "at": "then something fell out",
+   "who": "g1",
+   "set": "town",
+   "ry": 0,
+   "pose": "lookUp",
+   "face": "shock"
+  },
+  {
+   "at": "then something fell out",
+   "who": "g2",
+   "set": "town",
+   "ry": 0,
+   "pose": "lookUp",
+   "face": "shock"
+  },
+  {
+   "at": "then something fell out",
+   "who": "liam",
+   "set": "town",
+   "pose": "lookUp",
+   "face": "shock"
+  },
+  {
+   "at": "it hit the road like",
+   "prop": "meteor",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "it hit the road like",
+   "prop": "crashBlast",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "it hit the road like",
+   "prop": "crater",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "it hit the road like",
+   "prop": "crashBlast",
+   "set": "town",
+   "scale": 0.15,
+   "dur": 0.001
+  },
+  {
+   "at": "it hit the road like+0.02",
+   "prop": "crashBlast",
+   "set": "town",
+   "scale": 1,
+   "dur": 0.5
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeA",
+   "set": "town",
+   "rot": [
+    -0.126,
+    0,
+    0.42
+   ],
+   "dur": 0.18
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeA",
+   "set": "town",
+   "sway": {
+    "angle": 0.12,
+    "period": 0.5,
+    "axis": "z"
+   }
+  },
+  {
+   "at": "it hit the road like+0.8",
+   "prop": "treeA",
+   "set": "town",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "dur": 0.9
+  },
+  {
+   "at": "it hit the road like+1.7",
+   "prop": "treeA",
+   "set": "town",
+   "sway": null
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeB",
+   "set": "town",
+   "rot": [
+    0.126,
+    0,
+    -0.42
+   ],
+   "dur": 0.18
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeB",
+   "set": "town",
+   "sway": {
+    "angle": 0.12,
+    "period": 0.5,
+    "axis": "z"
+   }
+  },
+  {
+   "at": "it hit the road like+0.8",
+   "prop": "treeB",
+   "set": "town",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "dur": 0.9
+  },
+  {
+   "at": "it hit the road like+1.7",
+   "prop": "treeB",
+   "set": "town",
+   "sway": null
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeC",
+   "set": "town",
+   "rot": [
+    -0.42,
+    0,
+    0.42
+   ],
+   "dur": 0.18
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeC",
+   "set": "town",
+   "sway": {
+    "angle": 0.12,
+    "period": 0.5,
+    "axis": "z"
+   }
+  },
+  {
+   "at": "it hit the road like+0.8",
+   "prop": "treeC",
+   "set": "town",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "dur": 0.9
+  },
+  {
+   "at": "it hit the road like+1.7",
+   "prop": "treeC",
+   "set": "town",
+   "sway": null
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeD",
+   "set": "town",
+   "rot": [
+    -0.42,
+    0,
+    -0.42
+   ],
+   "dur": 0.18
+  },
+  {
+   "at": "it hit the road like+0.05",
+   "prop": "treeD",
+   "set": "town",
+   "sway": {
+    "angle": 0.12,
+    "period": 0.5,
+    "axis": "z"
+   }
+  },
+  {
+   "at": "it hit the road like+0.8",
+   "prop": "treeD",
+   "set": "town",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "dur": 0.9
+  },
+  {
+   "at": "it hit the road like+1.7",
+   "prop": "treeD",
+   "set": "town",
+   "sway": null
+  },
+  {
+   "at": "it hit the road like+0.1",
+   "who": "g1",
+   "set": "town",
+   "pose": "duck",
+   "face": "shock",
+   "blend": 0.1
+  },
+  {
+   "at": "it hit the road like+0.1",
+   "who": "g2",
+   "set": "town",
+   "pose": "duck",
+   "face": "shock",
+   "blend": 0.1
+  },
+  {
+   "at": "out of the dust walked",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    0,
+    0.07,
+    59.5
+   ],
+   "ry": 3.141592653589793,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.12,
+    "lAf": 0.12,
+    "lean": 0.1
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "out of the dust walked+1.6",
+   "prop": "crashBlast",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "out of the dust walked+0.10",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    58.87
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "out of the dust walked+1.44",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    58.24
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "out of the dust walked+2.78",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    57.61
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "out of the dust walked+4.12",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    56.98
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "out of the dust walked+5.46",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    56.35
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "the guards took one look",
+   "who": "g1",
+   "set": "town",
+   "ry": 3.141592653589793,
+   "face": "shock",
+   "pose": "scared"
+  },
+  {
+   "at": "the guards took one look",
+   "who": "g2",
+   "set": "town",
+   "ry": 3.141592653589793,
+   "face": "shock",
+   "pose": "scared"
+  },
+  {
+   "at": "the guards took one look+0.5",
+   "who": "g1",
+   "set": "town",
+   "to": [
+    -1.6,
+    0.07,
+    40.5
+   ],
+   "dur": 2.6,
+   "pose": "jog"
+  },
+  {
+   "at": "the guards took one look+0.6",
+   "who": "g2",
+   "set": "town",
+   "to": [
+    1.6,
+    0.07,
+    40.5
+   ],
+   "dur": 2.5,
+   "pose": "jog"
+  },
+  {
+   "at": "the guards took one look+0.6",
+   "prop": "crowd",
+   "set": "town",
+   "to": [
+    9.5,
+    0.07,
+    33
+   ],
+   "dur": 2.6
+  },
+  {
+   "at": "dax had fought monsters",
+   "who": "g1",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "dax had fought monsters",
+   "who": "g2",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "dax had fought monsters",
+   "prop": "crowd",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "dax had fought monsters",
+   "who": "liam",
+   "set": "town",
+   "place": [
+    -0.72,
+    0.07,
+    39.34
+   ],
+   "ry": 0.048,
+   "pose": "idle",
+   "face": "worried",
+   "blend": 0.001
+  },
+  {
+   "at": "dax had fought monsters",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    0,
+    0.07,
+    56.35
+   ],
+   "ry": 3.141592653589793,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.12,
+    "lAf": 0.12,
+    "lean": 0.1
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "dax had fought monsters+0.10",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    55.85
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "dax had fought monsters+1.44",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    55.35
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "dax had fought monsters+2.78",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    54.85
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "dax had fought monsters+4.12",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    54.35
+   ],
+   "dur": 1.17
+  },
+  {
+   "at": "dax had fought monsters",
+   "who": "dax",
+   "set": "town",
+   "place": [
+    1.6,
+    0.07,
+    49.6
+   ],
+   "ry": -0.325,
+   "pose": "idle",
+   "face": "determined",
+   "blend": 0.001
+  },
+  {
+   "at": "he had never seen one",
+   "who": "dax",
+   "set": "town",
+   "face": "smug"
+  },
+  {
+   "at": "so he walked right up",
+   "who": "dax",
+   "set": "town",
+   "to": [
+    -0.59,
+    0.07,
+    53.15
+   ],
+   "dur": 2,
+   "pose": "idle",
+   "face": "smug"
+  },
+  {
+   "at": "this is my village he said",
+   "who": "dax",
+   "set": "town",
+   "ry": 0.457,
+   "pose": "point",
+   "face": "yell"
+  },
+  {
+   "at": "and he swung first",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "lAf": -0.86,
+    "lEl": 1.43,
+    "tw": -0.42,
+    "lean": -0.15
+   },
+   "face": "yell",
+   "blend": 0.18
+  },
+  {
+   "at": "and he swung first+0.45",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "lAf": 1.89,
+    "lAo": -0.3,
+    "lEl": 0.13,
+    "tw": 0.36,
+    "lean": 0.28
+   },
+   "face": "yell",
+   "blend": 0.1
+  },
+  {
+   "at": "and he swung first+0.72",
+   "who": "dax",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "lAf": 0.55,
+    "lEl": 1.12,
+    "lean": -0.09
+   },
+   "blend": 0.31
+  },
+  {
+   "at": "the demon didnt even look+0.3",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "lAf": -0.75,
+    "rAf": 0.12,
+    "lean": -0.18
+   },
+   "blend": 0.45
+  },
+  {
+   "at": "one hit",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "lAf": 1.75,
+    "rAf": 0.12,
+    "lean": 0.12
+   },
+   "blend": 0.06
+  },
+  {
+   "at": "one hit+0.07",
+   "who": "dax",
+   "set": "town",
+   "ry": 2.057,
+   "dur": 0.12,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.4,
+    "lean": -0.3
+   },
+   "face": "pain",
+   "blend": 0.06
+  },
+  {
+   "at": "one hit+0.22",
+   "who": "dax",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "hole",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "hips",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "legL",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "legR",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "shoeL",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "shoeR",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock0",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock1",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock2",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock3",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock4",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock5",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock6",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock7",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "rock8",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "hitDust",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "one hit+0.22",
+   "prop": "hitDust",
+   "set": "town",
+   "scale": 0.2,
+   "dur": 0.001
+  },
+  {
+   "at": "one hit+0.24",
+   "prop": "hitDust",
+   "set": "town",
+   "scale": 1,
+   "dur": 0.4
+  },
+  {
+   "at": "one hit+1.6",
+   "prop": "hitDust",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "one hit+0.5",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 0.12,
+    "lAf": 0.12,
+    "lean": 0.1
+   },
+   "blend": 0.4
+  },
+  {
+   "at": "one hit+0.25",
+   "who": "liam",
+   "set": "town",
+   "pose": "duck",
+   "face": "shock",
+   "blend": 0.12
+  },
+  {
+   "at": "up to his shoulders",
+   "who": "liam",
+   "set": "town",
+   "pose": "scared",
+   "face": "shock"
+  },
+  {
+   "at": "then it looked at me",
+   "who": "demon",
+   "set": "town",
+   "ry": -3.094,
+   "dur": 0.5
+  },
+  {
+   "at": "then it looked at me+0.50",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    53.475
+   ],
+   "dur": 0.98
+  },
+  {
+   "at": "then it looked at me+1.67",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    0,
+    0.07,
+    52.6
+   ],
+   "dur": 0.98
+  },
+  {
+   "at": "i couldnt move",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    -0.89,
+    0.07,
+    40.8
+   ],
+   "ry": 3.026,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.12,
+    "lAf": 0.12,
+    "lean": 0.1
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "i couldnt move",
+   "who": "liam",
+   "set": "town",
+   "ry": -0.116,
+   "pose": "scared",
+   "face": "shock"
+  },
+  {
+   "at": "it raised its hand",
+   "who": "demon",
+   "set": "town",
+   "ry": 3.026,
+   "pose": {
+    "base": "idle",
+    "rAf": -0.7,
+    "lAf": 0.12,
+    "lean": -0.15
+   },
+   "blend": 0.45
+  },
+  {
+   "at": "it never landed",
+   "who": "elderSit",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "it never landed",
+   "prop": "cane",
+   "set": "town",
+   "place": [
+    -0.55,
+    0.07,
+    38.05
+   ],
+   "rot": [
+    0.12,
+    0,
+    0
+   ]
+  },
+  {
+   "at": "it never landed-0.12",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1.1,
+    "lAf": 0.12,
+    "lean": 0.3
+   },
+   "blend": 0.1
+  },
+  {
+   "at": "it never landed",
+   "who": "elder",
+   "set": "town",
+   "place": [
+    0.04,
+    0.07,
+    40.22
+   ],
+   "ry": -1.935,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.9
+   },
+   "face": "neutral",
+   "blend": 0.04
+  },
+  {
+   "at": "it never landed",
+   "who": "liam",
+   "set": "town",
+   "pose": "duck",
+   "face": "shock"
+  },
+  {
+   "at": "an old hand was holding+0.25",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1.1,
+    "lAf": 0.12,
+    "lean": -0.12
+   },
+   "ry": 2.906,
+   "dur": 0.35,
+   "blend": 0.3
+  },
+  {
+   "at": "an old hand was holding+0.7",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1.1,
+    "lAf": 0.12,
+    "lean": 0.04
+   },
+   "ry": 3.126,
+   "dur": 0.35,
+   "blend": 0.3
+  },
+  {
+   "at": "an old hand was holding+1.15",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1.1,
+    "lAf": 0.12,
+    "lean": -0.16
+   },
+   "ry": 2.946,
+   "dur": 0.35,
+   "blend": 0.3
+  },
+  {
+   "at": "an old hand was holding+1.6",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 1.1,
+    "lAf": 0.12,
+    "lean": 0.02
+   },
+   "ry": 3.146,
+   "dur": 0.35,
+   "blend": 0.3
+  },
+  {
+   "at": "wrinkled",
+   "who": "liam",
+   "set": "town",
+   "to": [
+    -2.03,
+    0.07,
+    38.57
+   ],
+   "dur": 0.9,
+   "pose": "idle",
+   "face": "o"
+  },
+  {
+   "at": "not even shaking+0.35",
+   "who": "elder",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.35",
+   "who": "rage",
+   "set": "town",
+   "place": [
+    0.22,
+    0.07,
+    40.44
+   ],
+   "ry": -1.935,
+   "pose": {
+    "base": "idle",
+    "rAf": 1.3
+   },
+   "face": "angry",
+   "blend": 0.001
+  },
+  {
+   "at": "not even shaking+0.35",
+   "who": "rage",
+   "set": "town",
+   "scale": 0.62,
+   "dur": 0.001
+  },
+  {
+   "at": "not even shaking+0.4",
+   "who": "rage",
+   "set": "town",
+   "scale": 0.91,
+   "dur": 0.55
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap0",
+   "set": "town",
+   "place": [
+    0.04,
+    1.1,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap0",
+   "set": "town",
+   "to": [
+    2.44,
+    1,
+    40.22
+   ],
+   "dur": 0.45,
+   "rot": [
+    0,
+    0,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap0",
+   "set": "town",
+   "to": [
+    3.04,
+    0.09,
+    40.22
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap1",
+   "set": "town",
+   "place": [
+    0.04,
+    1.35,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap1",
+   "set": "town",
+   "to": [
+    1.979,
+    1.35,
+    41.634
+   ],
+   "dur": 0.45,
+   "rot": [
+    0.63,
+    1.26,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap1",
+   "set": "town",
+   "to": [
+    2.464,
+    0.09,
+    41.987
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    0.63,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap2",
+   "set": "town",
+   "place": [
+    0.04,
+    1.6,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap2",
+   "set": "town",
+   "to": [
+    0.774,
+    1.7,
+    42.505
+   ],
+   "dur": 0.45,
+   "rot": [
+    1.26,
+    2.52,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap2",
+   "set": "town",
+   "to": [
+    0.957,
+    0.09,
+    43.076
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    1.26,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap3",
+   "set": "town",
+   "place": [
+    0.04,
+    1.1,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap3",
+   "set": "town",
+   "to": [
+    -0.713,
+    2.05,
+    42.499
+   ],
+   "dur": 0.45,
+   "rot": [
+    1.8900000000000001,
+    3.7800000000000002,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap3",
+   "set": "town",
+   "to": [
+    -0.901,
+    0.09,
+    43.068
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    1.8900000000000001,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap4",
+   "set": "town",
+   "place": [
+    0.04,
+    1.35,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap4",
+   "set": "town",
+   "to": [
+    -1.911,
+    1,
+    41.618
+   ],
+   "dur": 0.45,
+   "rot": [
+    2.52,
+    5.04,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap4",
+   "set": "town",
+   "to": [
+    -2.399,
+    0.09,
+    41.967
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    2.52,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap5",
+   "set": "town",
+   "place": [
+    0.04,
+    1.6,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap5",
+   "set": "town",
+   "to": [
+    -2.36,
+    1.35,
+    40.2
+   ],
+   "dur": 0.45,
+   "rot": [
+    3.15,
+    6.3,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap5",
+   "set": "town",
+   "to": [
+    -2.96,
+    0.09,
+    40.195
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    3.15,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap6",
+   "set": "town",
+   "place": [
+    0.04,
+    1.1,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap6",
+   "set": "town",
+   "to": [
+    -1.887,
+    1.7,
+    38.79
+   ],
+   "dur": 0.45,
+   "rot": [
+    3.7800000000000002,
+    7.5600000000000005,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap6",
+   "set": "town",
+   "to": [
+    -2.369,
+    0.09,
+    38.432
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    3.7800000000000002,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap7",
+   "set": "town",
+   "place": [
+    0.04,
+    1.35,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap7",
+   "set": "town",
+   "to": [
+    -0.675,
+    2.05,
+    37.929
+   ],
+   "dur": 0.45,
+   "rot": [
+    4.41,
+    8.82,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap7",
+   "set": "town",
+   "to": [
+    -0.853,
+    0.09,
+    37.356
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    4.41,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap8",
+   "set": "town",
+   "place": [
+    0.04,
+    1.6,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap8",
+   "set": "town",
+   "to": [
+    0.812,
+    1,
+    37.948
+   ],
+   "dur": 0.45,
+   "rot": [
+    5.04,
+    10.08,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap8",
+   "set": "town",
+   "to": [
+    1.005,
+    0.09,
+    37.38
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    5.04,
+    0
+   ]
+  },
+  {
+   "at": "not even shaking+0.36",
+   "prop": "scrap9",
+   "set": "town",
+   "place": [
+    0.04,
+    1.1,
+    40.22
+   ],
+   "visible": true
+  },
+  {
+   "at": "not even shaking+0.37",
+   "prop": "scrap9",
+   "set": "town",
+   "to": [
+    2.003,
+    1.35,
+    38.839
+   ],
+   "dur": 0.45,
+   "rot": [
+    5.67,
+    11.34,
+    0.6
+   ]
+  },
+  {
+   "at": "not even shaking+0.85",
+   "prop": "scrap9",
+   "set": "town",
+   "to": [
+    2.493,
+    0.09,
+    38.494
+   ],
+   "dur": 0.7,
+   "rot": [
+    0,
+    5.67,
+    0
+   ]
+  },
+  {
+   "at": "the demon went very still",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    -1.92,
+    0.07,
+    40.36
+   ],
+   "dur": 0.8,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.3,
+    "lAf": 0.3,
+    "lean": -0.1
+   },
+   "blend": 0.3
+  },
+  {
+   "at": "the demon went very still",
+   "who": "rage",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 0.1
+   },
+   "face": "angry",
+   "blend": 0.3
+  },
+  {
+   "at": "you it said",
+   "who": "demon",
+   "set": "town",
+   "ry": 1.533,
+   "dur": 0.5,
+   "pose": {
+    "base": "point",
+    "lAf": 0.1
+   }
+  },
+  {
+   "at": "the old man looked up",
+   "who": "rage",
+   "set": "town",
+   "ry": -3.092,
+   "dur": 0.5,
+   "pose": "lookUp"
+  },
+  {
+   "at": "the old man looked up",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 0.5,
+    "lAf": 0.5,
+    "lean": 0.2
+   },
+   "blend": 0.6
+  },
+  {
+   "at": "the old man looked up",
+   "prop": "aura1",
+   "set": "town",
+   "place": [
+    -1.92,
+    0.07,
+    40.36
+   ],
+   "visible": true
+  },
+  {
+   "at": "the old man looked up",
+   "prop": "aura1",
+   "set": "town",
+   "scale": 0.3,
+   "dur": 0.001
+  },
+  {
+   "at": "the old man looked up+0.1",
+   "prop": "aura1",
+   "set": "town",
+   "scale": 1,
+   "dur": 3
+  },
+  {
+   "at": "the old man looked up",
+   "prop": "aura2",
+   "set": "town",
+   "place": [
+    -1.92,
+    0.07,
+    40.36
+   ],
+   "visible": true
+  },
+  {
+   "at": "the old man looked up",
+   "prop": "aura2",
+   "set": "town",
+   "scale": 0.3,
+   "dur": 0.001
+  },
+  {
+   "at": "the old man looked up+0.1",
+   "prop": "aura2",
+   "set": "town",
+   "scale": 1,
+   "dur": 3
+  },
+  {
+   "at": "the demon swung first",
+   "who": "rage",
+   "set": "town",
+   "ry": -1.608,
+   "dur": 0.3,
+   "pose": "idle",
+   "face": "angry"
+  },
+  {
+   "at": "the demon swung first",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": -0.8,
+    "lAf": 0.2,
+    "lean": -0.2
+   },
+   "blend": 0.25
+  },
+  {
+   "at": "the demon swung first+0.45",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    -1.14,
+    0.07,
+    40.42
+   ],
+   "dur": 0.3,
+   "pose": {
+    "base": "idle",
+    "rAf": 1.5,
+    "lAf": 0.2,
+    "lean": 0.35
+   },
+   "blend": 0.08
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "prop": "aura1",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "prop": "aura2",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "prop": "blastRing",
+   "set": "town",
+   "place": [
+    0.22,
+    0.07,
+    40.44
+   ],
+   "visible": true
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "prop": "blastRing",
+   "set": "town",
+   "scale": 0.1,
+   "dur": 0.001
+  },
+  {
+   "at": "the demon swung first+0.77",
+   "prop": "blastRing",
+   "set": "town",
+   "scale": 1.6,
+   "dur": 0.6
+  },
+  {
+   "at": "the demon swung first+1.5",
+   "prop": "blastRing",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the demon swung first+0.8",
+   "prop": "treeC",
+   "set": "town",
+   "rot": [
+    -0.07,
+    0,
+    0.35
+   ],
+   "dur": 0.2
+  },
+  {
+   "at": "the demon swung first+0.8",
+   "prop": "treeC",
+   "set": "town",
+   "sway": {
+    "angle": 0.14,
+    "period": 0.45,
+    "axis": "z"
+   }
+  },
+  {
+   "at": "the demon swung first+2.2",
+   "prop": "treeC",
+   "set": "town",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "dur": 1
+  },
+  {
+   "at": "the demon swung first+3.2",
+   "prop": "treeC",
+   "set": "town",
+   "sway": null
+  },
+  {
+   "at": "the demon swung first+0.8",
+   "prop": "treeD",
+   "set": "town",
+   "rot": [
+    -0.07,
+    0,
+    -0.35
+   ],
+   "dur": 0.2
+  },
+  {
+   "at": "the demon swung first+0.8",
+   "prop": "treeD",
+   "set": "town",
+   "sway": {
+    "angle": 0.14,
+    "period": 0.45,
+    "axis": "z"
+   }
+  },
+  {
+   "at": "the demon swung first+2.2",
+   "prop": "treeD",
+   "set": "town",
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "dur": 1
+  },
+  {
+   "at": "the demon swung first+3.2",
+   "prop": "treeD",
+   "set": "town",
+   "sway": null
+  },
+  {
+   "at": "the demon swung first+0.8",
+   "who": "liam",
+   "set": "town",
+   "to": [
+    -2.96,
+    0.07,
+    37.85
+   ],
+   "dur": 0.35,
+   "pose": {
+    "base": "idle",
+    "lean": -0.35
+   },
+   "face": "shock",
+   "blend": 0.1
+  },
+  {
+   "at": "it shook the whole",
+   "who": "liam",
+   "set": "town",
+   "pose": "duck",
+   "face": "shock"
+  },
+  {
+   "at": "the old man didnt move",
+   "who": "demon",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 0.6,
+    "lAf": 0.2,
+    "lean": -0.1
+   },
+   "blend": 0.3
+  },
+  {
+   "at": "the demon tried to run",
+   "who": "rage",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": -0.75,
+    "lean": -0.15
+   },
+   "face": "angry",
+   "blend": 0.35
+  },
+  {
+   "at": "the demon tried to run+0.3",
+   "who": "demon",
+   "set": "town",
+   "ry": -1.585,
+   "dur": 0.35,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.12,
+    "lAf": 0.12,
+    "lean": 0.1
+   }
+  },
+  {
+   "at": "the demon tried to run+0.6",
+   "who": "demon",
+   "set": "town",
+   "to": [
+    -2.59,
+    0.07,
+    40.4
+   ],
+   "dur": 1.51
+  },
+  {
+   "at": "the old man swung once",
+   "who": "rage",
+   "set": "town",
+   "to": [
+    -1.31,
+    0.07,
+    40.46
+   ],
+   "dur": 0.45,
+   "pose": {
+    "base": "idle",
+    "rAf": -0.75,
+    "lean": -0.1
+   }
+  },
+  {
+   "at": "the old man swung once+0.45",
+   "who": "rage",
+   "set": "town",
+   "pose": {
+    "base": "idle",
+    "rAf": 0.9,
+    "lean": 0.35
+   },
+   "blend": 0.06
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "who": "demon",
+   "set": "town",
+   "scale": 0.02,
+   "dur": 0.45
+  },
+  {
+   "at": "the old man swung once+1",
+   "who": "demon",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "endBlast",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "crater2",
+   "set": "town",
+   "visible": true
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "endBlast",
+   "set": "town",
+   "scale": 0.1,
+   "dur": 0.001
+  },
+  {
+   "at": "the old man swung once+0.52",
+   "prop": "endBlast",
+   "set": "town",
+   "scale": 1,
+   "dur": 0.6
+  },
+  {
+   "at": "the old man swung once+2",
+   "prop": "endBlast",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "embers",
+   "set": "town",
+   "place": [
+    -2.59,
+    0.07,
+    40.4
+   ],
+   "visible": true
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "embers",
+   "set": "town",
+   "scale": 0.3,
+   "dur": 0.001
+  },
+  {
+   "at": "the old man swung once+0.52",
+   "prop": "embers",
+   "set": "town",
+   "scale": 1.4,
+   "dur": 1.2
+  },
+  {
+   "at": "the old man swung once+1.9",
+   "prop": "embers",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "who": "liam",
+   "set": "town",
+   "pose": "duck",
+   "face": "shock",
+   "blend": 0.1
+  },
+  {
+   "at": "when the dust cleared",
+   "who": "elder",
+   "set": "town",
+   "pose": "idle",
+   "face": "neutral"
+  },
+  {
+   "at": "when the dust cleared",
+   "who": "liam",
+   "set": "town",
+   "face": "o",
+   "pose": "idle"
+  },
+  {
+   "at": "when the dust cleared",
+   "prop": "crowd",
+   "set": "town",
+   "place": [
+    4.6,
+    0.07,
+    38.6
+   ],
+   "visible": true
+  },
+  {
+   "at": "he picked up his cane",
+   "who": "rage",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "he picked up his cane",
+   "who": "elder",
+   "set": "town",
+   "place": [
+    -0.4,
+    0.07,
+    38.4
+   ],
+   "ry": -2.737,
+   "pose": {
+    "base": "idle",
+    "rAf": 0.9
+   },
+   "blend": 0.001
+  },
+  {
+   "at": "he picked up his cane+0.5",
+   "prop": "cane",
+   "set": "town",
+   "hold": "elder",
+   "hand": "right",
+   "rot": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "at": "he picked up his cane+0.6",
+   "who": "elder",
+   "set": "town",
+   "pose": "idle"
+  },
+  {
+   "at": "and sat back down",
+   "who": "elder",
+   "set": "town",
+   "to": [
+    0,
+    0.18,
+    37.78
+   ],
+   "dur": 0.9
+  },
+  {
+   "at": "and sat back down+0.9",
+   "who": "elderSit",
+   "set": "town",
+   "ry": 0,
+   "dur": 0.3,
+   "pose": "sit",
+   "face": "neutral",
+   "blend": 0.3
+  },
+  {
+   "at": "when the dust cleared",
+   "prop": "crowd",
+   "set": "town",
+   "ry": -1.325
+  },
+  {
+   "at": "when the dust cleared",
+   "who": "v1",
+   "set": "town",
+   "face": "shock"
+  },
+  {
+   "at": "when the dust cleared",
+   "who": "v2",
+   "set": "town",
+   "face": "shock"
+  },
+  {
+   "at": "when the dust cleared",
+   "who": "v3",
+   "set": "town",
+   "face": "shock"
+  },
+  {
+   "at": "when the dust cleared",
+   "who": "v4",
+   "set": "town",
+   "face": "shock"
+  },
+  {
+   "at": "he never swung first and",
+   "who": "liam",
+   "set": "town",
+   "to": [
+    1.4,
+    0.07,
+    38.2
+   ],
+   "dur": 2.4,
+   "face": "smile"
+  },
+  {
+   "at": "everybody laughed at the",
+   "who": "elder",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "and sat back down+0.9",
+   "who": "elder",
+   "set": "town",
+   "place": [
+    0,
+    -40,
+    0
+   ]
+  },
+  {
+   "at": "and sat back down+0.9",
+   "who": "elderSit",
+   "set": "town",
+   "place": [
+    0,
+    0.18,
+    37.78
+   ],
+   "ry": 0,
+   "pose": "sit",
+   "face": "neutral",
+   "blend": 0.001
+  },
+  {
+   "at": 0,
+   "prop": "clouds",
+   "set": "town",
+   "place": [
+    0,
+    20,
+    45
+   ],
+   "visible": true
+  },
+  {
+   "at": "everybody laughed at the",
+   "prop": "clouds",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "by noon our strongest",
+   "prop": "clouds",
+   "set": "town",
+   "place": [
+    0,
+    20,
+    45
+   ],
+   "visible": true
+  },
+  {
+   "at": "the statue is the knight",
+   "prop": "clouds",
+   "set": "town",
+   "visible": false
+  },
+  {
+   "at": "then something fell out",
+   "prop": "clouds",
+   "set": "town",
+   "place": [
+    0,
+    34,
+    174
+   ],
+   "visible": true
+  },
+  {
+   "at": "then something fell out+0.05",
+   "prop": "clouds",
+   "set": "town",
+   "to": [
+    0,
+    20,
+    45
+   ],
+   "dur": 4.1,
+   "linear": true
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "clouds",
+   "set": "town",
+   "to": [
+    0,
+    90,
+    45
+   ],
+   "dur": 1.4
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "prop": "clouds",
+   "set": "town",
+   "scale": 2.4,
+   "dur": 1.4
+  },
+  {
+   "at": "the old man swung once+2",
+   "prop": "clouds",
+   "set": "town",
+   "visible": false
+  }
+ ],
+ "graphics": [],
+ "sounds": [
+  {
+   "at": 0,
+   "sfx": "lowhit",
+   "db": -8
+  },
+  {
+   "at": 0,
+   "sfx": "drone",
+   "db": -20
+  },
+  {
+   "at": "everybody laughed at the",
+   "sfx": "ep7-crowd-laugh",
+   "db": -30
+  },
+  {
+   "at": "until the demon came",
+   "sfx": "drone",
+   "db": -22
+  },
+  {
+   "at": "by noon our strongest",
+   "sfx": "boom",
+   "db": -14
+  },
+  {
+   "at": "and throws it across+0.35",
+   "sfx": "whoosh",
+   "db": -14
+  },
+  {
+   "at": "and throws it across+1.1",
+   "sfx": "clatter",
+   "db": -12
+  },
+  {
+   "at": "everybody laughs",
+   "sfx": "ep7-crowd-laugh",
+   "db": -30
+  },
+  {
+   "at": "it was a perfect morning",
+   "sfx": "wind",
+   "db": -26
+  },
+  {
+   "at": "then something fell out",
+   "sfx": "starfall",
+   "db": -10
+  },
+  {
+   "at": "it hit the road like",
+   "sfx": "blast",
+   "db": -4
+  },
+  {
+   "at": "it hit the road like",
+   "sfx": "boom",
+   "db": -3
+  },
+  {
+   "at": "it hit the road like+0.3",
+   "sfx": "stonechip",
+   "db": -8
+  },
+  {
+   "at": "it hit the road like+0.1",
+   "sfx": "treecreak",
+   "db": -12
+  },
+  {
+   "at": "it hit the road like+0.1",
+   "sfx": "treecreak",
+   "db": -12
+  },
+  {
+   "at": "it hit the road like+0.1",
+   "sfx": "treecreak",
+   "db": -12
+  },
+  {
+   "at": "it hit the road like+0.1",
+   "sfx": "treecreak",
+   "db": -12
+  },
+  {
+   "at": "out of the dust walked+1.13",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "out of the dust walked+2.47",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "out of the dust walked+3.81",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "out of the dust walked+5.15",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "out of the dust walked+6.49",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "out of the dust walked",
+   "sfx": "drone",
+   "db": -20
+  },
+  {
+   "at": "the guards took one look+0.5",
+   "sfx": "steps",
+   "db": -14
+  },
+  {
+   "at": "dax had fought monsters+1.13",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "dax had fought monsters+2.47",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "dax had fought monsters+3.81",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "dax had fought monsters+5.15",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "and he swung first+0.4",
+   "sfx": "whoosh",
+   "db": -14
+  },
+  {
+   "at": "and he swung first+0.5",
+   "sfx": "thud",
+   "db": -14
+  },
+  {
+   "at": "the demon didnt even look+0.4",
+   "sfx": "ep7-cloth",
+   "db": -14
+  },
+  {
+   "at": "one hit+0.07",
+   "sfx": "lowhit",
+   "db": -4
+  },
+  {
+   "at": "one hit+0.22",
+   "sfx": "boom",
+   "db": -4
+  },
+  {
+   "at": "one hit+0.24",
+   "sfx": "stonechip",
+   "db": -8
+  },
+  {
+   "at": "one hit+0.6",
+   "sfx": "clatter",
+   "db": -16
+  },
+  {
+   "at": "then it looked at me+1.36",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "then it looked at me+2.53",
+   "sfx": "giantstep",
+   "db": -6
+  },
+  {
+   "at": "it never landed",
+   "sfx": "lowhit",
+   "db": -8
+  },
+  {
+   "at": "an old hand was holding+0.25",
+   "sfx": "ep7-cloth",
+   "db": -16
+  },
+  {
+   "at": "an old hand was holding+0.7",
+   "sfx": "ep7-cloth",
+   "db": -16
+  },
+  {
+   "at": "an old hand was holding+1.15",
+   "sfx": "ep7-cloth",
+   "db": -16
+  },
+  {
+   "at": "an old hand was holding+1.6",
+   "sfx": "ep7-cloth",
+   "db": -16
+  },
+  {
+   "at": "not even shaking+0.3",
+   "sfx": "rooftear",
+   "db": -6
+  },
+  {
+   "at": "not even shaking+0.38",
+   "sfx": "boom",
+   "db": -6
+  },
+  {
+   "at": "you killed my father",
+   "sfx": "drone",
+   "db": -18
+  },
+  {
+   "at": "the old man looked up",
+   "sfx": "ep7-low-drone",
+   "db": -14
+  },
+  {
+   "at": "the demon swung first+0.5",
+   "sfx": "whoosh",
+   "db": -10
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "sfx": "blast",
+   "db": -3
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "sfx": "boom",
+   "db": -3
+  },
+  {
+   "at": "the demon swung first+0.9",
+   "sfx": "wind",
+   "db": -10
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "sfx": "blast",
+   "db": -2
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "sfx": "boom",
+   "db": -2
+  },
+  {
+   "at": "one red eye+0.25",
+   "sfx": "thunder",
+   "db": -16
+  },
+  {
+   "at": "the guards took one look+0.25",
+   "sfx": "thunder",
+   "db": -16
+  },
+  {
+   "at": "you killed my father+0.25",
+   "sfx": "thunder",
+   "db": -16
+  }
+ ],
+ "lights": [
+  {
+   "at": "it hit the road like",
+   "type": "flash",
+   "dur": 0.1
+  },
+  {
+   "at": "one hit+0.08",
+   "type": "flash",
+   "dur": 0.06
+  },
+  {
+   "at": "it never landed",
+   "type": "flash",
+   "dur": 0.045
+  },
+  {
+   "at": "the demon swung first+0.75",
+   "type": "flash",
+   "dur": 0.09
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "type": "flash",
+   "dur": 0.12
+  },
+  {
+   "at": "it hit the road like",
+   "type": "exposure",
+   "to": 0.62,
+   "dur": 2.5
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "type": "exposure",
+   "to": 1,
+   "dur": 0.8
+  },
+  {
+   "at": "one red eye",
+   "type": "flash",
+   "dur": 0.18
+  },
+  {
+   "at": "the guards took one look",
+   "type": "flash",
+   "dur": 0.18
+  },
+  {
+   "at": "you killed my father",
+   "type": "flash",
+   "dur": 0.18
+  }
+ ],
+ "shots": [
+  {
+   "at": 0,
+   "set": "town",
+   "on": "rage",
+   "dist": 4.6,
+   "yaw": 0.35,
+   "off": [
+    0,
+    -0.6,
+    0
+   ],
+   "move": "creep",
+   "K": 1,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "pitch": -0.05,
+   "tone": "dread",
+   "exposure": 0.75
+  },
+  {
+   "at": "everybody laughed at the",
+   "set": "town",
+   "on": "elderSit",
+   "dist": 7.5,
+   "yaw": 0.1,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "pitch": 0.42,
+   "cut": "flash"
+  },
+  {
+   "at": "until the demon came",
+   "set": "town",
+   "point": [
+    0,
+    1.7,
+    58
+   ],
+   "dist": 7.0969999999999995,
+   "yaw": 3.075,
+   "pitch": -0.093,
+   "move": "push",
+   "K": 2,
+   "fov": 44,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "by noon our strongest",
+   "set": "town",
+   "point": [
+    0.6,
+    1.6,
+    38.98
+   ],
+   "dist": 17.17,
+   "yaw": -0.003,
+   "pitch": 0,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "cut": "flash",
+   "tone": "dread",
+   "exposure": 0.75
+  },
+  {
+   "at": "and the old man hadnt",
+   "set": "town",
+   "point": [
+    0,
+    1,
+    37.78
+   ],
+   "dist": 16.98,
+   "yaw": -0.038,
+   "pitch": 0.012,
+   "move": "push",
+   "K": 0,
+   "fov": 40,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "the statue is the knight",
+   "set": "town",
+   "point": [
+    0,
+    4.17,
+    36
+   ],
+   "dist": 6.36,
+   "yaw": -0.115,
+   "pitch": -0.605,
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "twenty years ago",
+   "set": "town",
+   "point": [
+    0,
+    4.37,
+    36
+   ],
+   "dist": 6.5612,
+   "yaw": 0.241,
+   "pitch": -0.286,
+   "move": "push",
+   "K": 2,
+   "fov": 40,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "then he vanished",
+   "set": "town",
+   "point": [
+    0,
+    2.6,
+    36
+   ],
+   "dist": 11.29,
+   "yaw": -0.223,
+   "pitch": -0.035,
+   "move": "pull",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "nobody ever found him",
+   "set": "town",
+   "on": "elderSit",
+   "dist": 2.8,
+   "yaw": 0.3,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 44,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "dax is the strongest",
+   "set": "town",
+   "on": "dax",
+   "dist": 2.8,
+   "yaw": 0.35,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 49,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "hell tell you himself",
+   "set": "town",
+   "on": "dax",
+   "dist": 3.4,
+   "yaw": 0,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "every morning he grabs",
+   "set": "town",
+   "point": [
+    -0.8,
+    0.85,
+    37.6
+   ],
+   "dist": 4.32,
+   "yaw": -0.053,
+   "pitch": 0.494,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "across the square",
+   "set": "town",
+   "point": [
+    1.8,
+    0.5,
+    40.6
+   ],
+   "dist": 3.65,
+   "yaw": 0.666,
+   "pitch": 0.221,
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "everybody laughs",
+   "set": "town",
+   "on": "elderSit",
+   "dist": 8.5,
+   "yaw": -0.6,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "pitch": 0.3
+  },
+  {
+   "at": "my name is liam",
+   "set": "town",
+   "on": "liam",
+   "dist": 3.4,
+   "yaw": 0.25,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "im the one who picks",
+   "set": "town",
+   "on": "liam",
+   "dist": 3.6,
+   "yaw": 0.4,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "he pays me in advice",
+   "set": "town",
+   "on": "elderSit",
+   "dist": 4.6,
+   "yaw": 0.55,
+   "off": [
+    0,
+    -0.4,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "pitch": 0.12
+  },
+  {
+   "at": "never swing first he told",
+   "set": "town",
+   "on": "elderSit",
+   "dist": 2.8,
+   "yaw": 0.2,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 44,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "the one who swings first is",
+   "set": "town",
+   "on": "liam",
+   "dist": 2.82,
+   "yaw": 0.3,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 2,
+   "fov": 44,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "i thought that was",
+   "set": "town",
+   "point": [
+    -0.7,
+    1.2,
+    37.8
+   ],
+   "dist": 5.72,
+   "yaw": -0.053,
+   "pitch": 0.07,
+   "move": "pull",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "it was a perfect morning",
+   "set": "town",
+   "point": [
+    0,
+    2,
+    42
+   ],
+   "dist": 57.45,
+   "yaw": 0.576,
+   "pitch": 0.591,
+   "move": "push",
+   "K": 0,
+   "fov": 54,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "then something fell out",
+   "set": "town",
+   "point": [
+    2,
+    14,
+    72
+   ],
+   "dist": 34.08,
+   "yaw": -3.04,
+   "pitch": -0.379,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "it hit the road like",
+   "set": "town",
+   "point": [
+    0,
+    3,
+    60
+   ],
+   "dist": 14.08,
+   "yaw": 3.035,
+   "pitch": 0,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "shake": 0.03,
+   "tone": "dread"
+  },
+  {
+   "at": "out of the dust walked",
+   "set": "town",
+   "point": [
+    0,
+    2,
+    59
+   ],
+   "dist": 5.83,
+   "yaw": 2.93,
+   "pitch": -0.19,
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "horns",
+   "set": "town",
+   "point": [
+    0,
+    2.7,
+    57.2
+   ],
+   "dist": 5.17,
+   "yaw": 2.991,
+   "pitch": -0.45,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "one red eye",
+   "set": "town",
+   "on": "demon",
+   "dist": 2.068,
+   "yaw": 0.12,
+   "off": [
+    0,
+    -0.2,
+    0
+   ],
+   "move": "push",
+   "K": 2,
+   "fov": 44,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "every step shook the",
+   "set": "town",
+   "on": "demon",
+   "dist": 2.4,
+   "yaw": 3.141592653589793,
+   "off": [
+    0,
+    -0.15,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "pitch": 0.12,
+   "shake": 0.008,
+   "exposure": 1.25,
+   "tone": "dread"
+  },
+  {
+   "at": "the guards took one look",
+   "set": "town",
+   "point": [
+    0,
+    1.8,
+    52
+   ],
+   "dist": 11.01,
+   "yaw": 3.123,
+   "pitch": -0.027,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "dax had fought monsters",
+   "set": "town",
+   "on": "dax",
+   "dist": 3.2,
+   "yaw": 0.25,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "he had never seen one",
+   "set": "town",
+   "point": [
+    0,
+    2.2,
+    51
+   ],
+   "dist": 8.290799999999999,
+   "yaw": 2.77,
+   "pitch": -0.057,
+   "move": "push",
+   "K": 2,
+   "fov": 44,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "so he walked right up",
+   "set": "town",
+   "on": "dax",
+   "dist": 4.5,
+   "yaw": 1.4,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "this is my village he said",
+   "set": "town",
+   "on": "dax",
+   "dist": 2.9,
+   "yaw": -0.7,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 1,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "and he swung first",
+   "set": "town",
+   "point": [
+    0.05,
+    1.8,
+    48.4
+   ],
+   "dist": 4.55,
+   "yaw": 1.571,
+   "pitch": -0.022,
+   "move": "push",
+   "K": 0,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "the demon didnt even look",
+   "set": "town",
+   "point": [
+    -0.3,
+    2,
+    48.9
+   ],
+   "dist": 4.68,
+   "yaw": 1.852,
+   "pitch": 0,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "one hit",
+   "set": "town",
+   "point": [
+    0.05,
+    1.7,
+    48.2
+   ],
+   "dist": 4.55,
+   "yaw": 1.571,
+   "pitch": 0,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "shake": 0.012,
+   "tone": "dread"
+  },
+  {
+   "at": "dax went into the ground",
+   "set": "town",
+   "point": [
+    -0.59,
+    0.7,
+    53.15
+   ],
+   "dist": 4.17,
+   "yaw": 2.253,
+   "pitch": 0.145,
+   "move": "push",
+   "K": 1,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "shake": 0.012,
+   "tone": "dread"
+  },
+  {
+   "at": "up to his shoulders",
+   "set": "town",
+   "point": [
+    -0.59,
+    0.9,
+    54.15
+   ],
+   "dist": 5.21,
+   "yaw": -2.521,
+   "pitch": 0.135,
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "then it looked at me",
+   "set": "town",
+   "point": [
+    -0.4,
+    2.6,
+    46.6
+   ],
+   "dist": 5.6964,
+   "yaw": -2.787,
+   "pitch": -0.319,
+   "move": "push",
+   "K": 2,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "i couldnt move",
+   "set": "town",
+   "point": [
+    -1,
+    1.5,
+    42
+   ],
+   "dist": 3.6283999999999996,
+   "yaw": -1.2,
+   "pitch": 0,
+   "move": "push",
+   "K": 2,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "it raised its hand",
+   "set": "town",
+   "point": [
+    -0.8,
+    1.8,
+    43.4
+   ],
+   "dist": 5.55,
+   "yaw": 2.018,
+   "pitch": 0,
+   "move": "push",
+   "K": 1,
+   "fov": 55,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "it never landed",
+   "set": "town",
+   "point": [
+    -0.4,
+    1.4,
+    42.6
+   ],
+   "dist": 3.99,
+   "yaw": 2.476,
+   "pitch": 0.468,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "an old hand was holding",
+   "set": "town",
+   "point": [
+    -0.4,
+    1.4,
+    42.5
+   ],
+   "dist": 2.444,
+   "yaw": 2.542,
+   "pitch": 0.481,
+   "move": "push",
+   "K": 2,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "wrinkled",
+   "set": "town",
+   "point": [
+    -0.4,
+    1.4,
+    42.6
+   ],
+   "dist": 3.99,
+   "yaw": 2.476,
+   "pitch": 0.468,
+   "move": "pull",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "not even shaking",
+   "set": "town",
+   "point": [
+    0,
+    1.2,
+    40.2
+   ],
+   "dist": 3.91,
+   "yaw": 0.731,
+   "pitch": 0.09,
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "not even shaking+0.35",
+   "set": "town",
+   "point": [
+    -0.2,
+    1.8,
+    42.9
+   ],
+   "dist": 5.03,
+   "yaw": -1.631,
+   "pitch": 0.099,
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "shake": 0.01,
+   "tone": "dread"
+  },
+  {
+   "at": "the demon went very still",
+   "set": "town",
+   "point": [
+    -1.85,
+    2.2,
+    42.8
+   ],
+   "dist": 3.51,
+   "yaw": -2.326,
+   "pitch": -0.057,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "you it said",
+   "set": "town",
+   "point": [
+    -0.6,
+    2,
+    45.5
+   ],
+   "dist": 4.9,
+   "yaw": 3.142,
+   "pitch": -0.041,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "you killed my father",
+   "set": "town",
+   "point": [
+    -1.92,
+    2.3,
+    40.36
+   ],
+   "dist": 3.62,
+   "yaw": 1.337,
+   "pitch": -0.028,
+   "move": "push",
+   "K": 3,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "the old man looked up",
+   "set": "town",
+   "point": [
+    0.6,
+    3.2,
+    37
+   ],
+   "dist": 5.65,
+   "yaw": 0.395,
+   "pitch": -0.4,
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "they made me too tall",
+   "set": "town",
+   "on": "rage",
+   "dist": 3.4,
+   "yaw": 0.3,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "the demon swung first",
+   "set": "town",
+   "point": [
+    -0.4,
+    1.9,
+    43.1
+   ],
+   "dist": 4.05,
+   "yaw": 2.411,
+   "pitch": 0.275,
+   "move": "push",
+   "K": 0,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "it shook the whole",
+   "set": "town",
+   "point": [
+    0,
+    3,
+    46
+   ],
+   "dist": 41,
+   "yaw": 0.785,
+   "pitch": 0.596,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "shake": 0.02,
+   "tone": "dread"
+  },
+  {
+   "at": "the old man didnt move",
+   "set": "town",
+   "point": [
+    0.22,
+    2.1,
+    40.44
+   ],
+   "dist": 1.33,
+   "yaw": -1.429,
+   "pitch": -0.554,
+   "move": "push",
+   "K": 1,
+   "fov": 46,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "the demon tried to run",
+   "set": "town",
+   "point": [
+    -1,
+    1.9,
+    45
+   ],
+   "dist": 8.5,
+   "yaw": 0,
+   "pitch": -0.012,
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "the old man swung once",
+   "set": "town",
+   "point": [
+    -1.1,
+    1.8,
+    48.2
+   ],
+   "dist": 5.01,
+   "yaw": 2.026,
+   "pitch": 0.02,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "tone": "dread"
+  },
+  {
+   "at": "the old man swung once+0.5",
+   "set": "town",
+   "point": [
+    -1.6,
+    2,
+    49.5
+   ],
+   "dist": 6.24,
+   "yaw": 0.624,
+   "pitch": 0.161,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise",
+   "shake": 0.03
+  },
+  {
+   "at": "the old man swung once+1.5",
+   "set": "town",
+   "point": [
+    0,
+    6,
+    46
+   ],
+   "dist": 30.13,
+   "yaw": 0.507,
+   "pitch": 0.818,
+   "move": "push",
+   "K": 1,
+   "fov": 54,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "when the dust cleared",
+   "set": "town",
+   "point": [
+    -2.59,
+    0.9,
+    40.4
+   ],
+   "dist": 6.3,
+   "yaw": 1.178,
+   "pitch": 0.095,
+   "move": "push",
+   "K": 0,
+   "fov": 50,
+   "light": "Autumn Sunrise",
+   "cut": "flash"
+  },
+  {
+   "at": "he picked up his cane",
+   "set": "town",
+   "on": "elder",
+   "dist": 3.6,
+   "yaw": 0.5,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "push",
+   "K": 0,
+   "fov": 46,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "and sat back down",
+   "set": "town",
+   "point": [
+    0.5,
+    1.3,
+    37.4
+   ],
+   "dist": 5.38,
+   "yaw": 0.322,
+   "pitch": 0,
+   "move": "push",
+   "K": 1,
+   "fov": 50,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "nobody in my village laughs",
+   "set": "town",
+   "point": [
+    4.6,
+    1.3,
+    38.6
+   ],
+   "dist": 6.41,
+   "yaw": -0.896,
+   "pitch": 0.047,
+   "move": "push",
+   "K": 0,
+   "fov": 54,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "he never swung first and",
+   "set": "town",
+   "point": [
+    0,
+    1,
+    37.78
+   ],
+   "dist": 16.1492,
+   "yaw": -0.038,
+   "pitch": 0.006,
+   "move": "push",
+   "K": 2,
+   "fov": 46,
+   "light": "Autumn Sunrise"
+  },
+  {
+   "at": "he only ever had to",
+   "set": "town",
+   "on": "elderSit",
+   "dist": 3,
+   "yaw": 0.2,
+   "off": [
+    0,
+    -0.35,
+    0
+   ],
+   "move": "pull",
+   "K": 4,
+   "fov": 44,
+   "light": "Autumn Sunrise"
+  }
+ ]
+}

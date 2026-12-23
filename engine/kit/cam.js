@@ -21,10 +21,13 @@ export function makeW(words) {
   }
   return W;
 }
+// [pause] / [pause 1.2] in a script: a held silence in the draft timing (default 0.8 s); like every [tag] it is never captioned (ep6)
+export const pauseMarks = text => text.replace(/\[pause(?:\s+([\d.]+))?\]/gi, (m, s) => ' \u23F8' + (s || '0.8') + ' ');
 // placeholder timings for a script with no voice yet: 223 wpm, word length weighted, sentence gaps 0.12 s
 export function fakeWords(text, wpm = 223) {
   const out = [], per = 60 / wpm; let t = 0;
   for (const raw of text.split(/\s+/).filter(Boolean)) {
+    const pz = /^\u23F8([\d.]+)$/.exec(raw); if (pz) { t += +pz[1]; continue; }   // a [pause 1.2] tag in the script (pauseMarks below): silence in the draft
     const n = norm(raw).replace(/'/g, ''); if (!n) continue;
     const d = per * (0.55 + 0.45 * Math.min(2.2, n.length / 4.5));
     out.push({ w: raw.replace(/^[^\w']+|[^\w'!?.,]+$/g, ''), s: +t.toFixed(3), e: +(t + d * 0.92).toFixed(3) });
@@ -50,6 +53,12 @@ export function shotTarget(sh, out = new THREE.Vector3()) {
   return out.fromArray(sh.at);
 }
 // put the camera where shot `sh` wants it at time t (actors must already be updated to t)
+// Picture size in pixels, set by createEngine. The composition lens shift and the caption scale are relative to it,
+// so a 16:9 picture composes and reads like the 9:16 one instead of snapping back to portrait.
+// shortcut: module-level, so one page draws one picture size; upgrade to a per-engine value if a page ever shows two sizes at once.
+export const FRAME = { w: 1080, h: 1920 };
+export const setFrame = (w, h) => { FRAME.w = w; FRAME.h = h; };
+
 export function placeCamera(camera, sh, t) {
   sh._t = t;
   const u = Math.min(1, Math.max(0, (t - sh.t0) / Math.max(0.05, sh.t1 - sh.t0))), e = ease(u), c = e - 0.5;
@@ -109,7 +118,8 @@ export function placeCamera(camera, sh, t) {
   // composition: place the subject on the frame with a lens shift (verticals stay vertical).
   // frame: [fx, fy] (0..1, y from the top) | 'center' | 'auto' (default with `on`: eyes on the upper third, lead room ahead of the face)
   const fr = compose(sh, yaw);
-  if (fr) camera.setViewOffset(1080, 1920, (0.5 - fr[0]) * 1080, (0.5 - fr[1]) * 1920, 1080, 1920); else camera.clearViewOffset();
+  // setViewOffset also sets camera.aspect, so it must be given the real picture size (clearViewOffset does not put the aspect back).
+  if (fr) camera.setViewOffset(FRAME.w, FRAME.h, (0.5 - fr[0]) * FRAME.w, (0.5 - fr[1]) * FRAME.h, FRAME.w, FRAME.h); else { camera.clearViewOffset(); camera.aspect = FRAME.w / FRAME.h; camera.updateProjectionMatrix(); }
   camera.updateMatrixWorld();
   return { target: tgt, dist, frame: fr };
 }
@@ -137,19 +147,19 @@ export function captionAt(words, t) {
   for (let i = 0; i < words.length; i++) {
     const w = words[i], nx = words[i + 1];
     const end = nx ? (nx.s - w.e > 0.6 ? w.e + 0.25 : nx.s) : w.e + 0.4;
-    if (t >= w.s && t < end) return { text: capText(w.w), age: t - w.s };
+    if (t >= w.s && t < end) return { text: capText(w.w), age: t - w.s, color: w.c };   // w.c (ep15, opt-in): this word's fill colour; words without it stay white
   }
   return null;
 }
 export function drawCaption(g, VW, VH, cap) {
   g.clearRect(0, 0, VW, VH);
   if (!cap || !cap.text) return;
-  const S = VW / 1080, pop = 1 + 0.1 * (1 - Math.min(1, cap.age / 0.07));
-  g.save(); g.translate(540 * S, CAP.base * S); g.scale(pop, pop);
+  const S = VH / 1920, pop = 1 + 0.1 * (1 - Math.min(1, cap.age / 0.07));   // text is sized to the picture height, so 9:16 is unchanged and 16:9 keeps the same share of the frame
+  g.save(); g.translate(VW / 2, CAP.base * S); g.scale(pop, pop);
   g.font = `700 ${CAP.size * S}px Poppins`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.lineJoin = 'round'; g.miterLimit = 2;
   g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 14 * S; g.shadowOffsetY = 4 * S;
   g.lineWidth = CAP.stroke * S; g.strokeStyle = '#000'; g.strokeText(cap.text, 0, 0);
   g.shadowColor = 'transparent'; g.strokeText(cap.text, 0, 0);
-  g.fillStyle = '#ffffff'; g.fillText(cap.text, 0, 0);
+  g.fillStyle = cap.color || '#ffffff'; g.fillText(cap.text, 0, 0);
   g.restore();
 }

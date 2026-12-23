@@ -1,3 +1,4 @@
+import {dressEpisode7} from './ep7-outfit.js';
 import * as T from 'three';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 
@@ -150,6 +151,20 @@ function shirt(p,o){
   if(o.cut==='waist-apron'||o.cut==='bib-apron'||o.cut==='chef'){
     const bib=o.cut==='bib-apron', a=bib?'#614839':o.cut==='chef'?cream:'#333033';
     box(p,a,0,bib?.246:.025,z+.025,bib?.602:.745,bib?.70:.36,.038);
+    if(bib && o.apronDepth) {
+      // Continuous curved bib over the fitted blouse, dimensions in metres.
+      const d=o.apronDepth;
+      const seam=1.35;
+      for(const [start,span,color] of [[0,seam,c],[seam,Math.PI-seam,a]]) {
+        const panel=new T.SphereGeometry(.5,32,12,0,Math.PI*2,start,span);
+        mesh(p,panel,color,0,.421,.208,.746,.512,2*d);
+      }
+      for(const side of [-1,1]) {
+
+        tube(p,a,[[side*.212,.735,.21],[side*.216,.625,.21+d*.51],[side*.214,.55,.21+d*.73],[side*.214,.465,.21+d*.82]],.028);
+        box(p,c,side*.108,.682,.247,.161,.114,.04).rotation.z=side*.44;
+      }
+    }
     pocket(p,a,0,bib?.06:.047,z+.051,.50,.143,false);
     if(bib) for(const s of [-1,1]) box(p,a,s*.181,.647,z+.036,.052,.186,.022).rotation.z=s*.15;
     band(p,a,.13,.775,.444,.041);
@@ -196,7 +211,7 @@ function shirt(p,o){
     box(p,gold,-.228,.536,z+.013,.118,.022,.015);
   }
 }
-function arm(p,o,skin){
+function arm(p,o,skin,side){
   const c=o.cut==='varsity'?cream:o.top;
   const cuff=blend(c,dark,.22);
   const short=['tank','scrubs','bib-apron','waist-apron','construction','overalls'].includes(o.cut);
@@ -205,7 +220,18 @@ function arm(p,o,skin){
   if(o.cut!=='tank'){
     const length=short?.276:.632;
     const textile=['construction','overalls'].includes(o.cut)?'plaid':['sweater','cardigan','hoodie','blazer','fleece'].includes(o.cut)?'knit':o.cut==='denim-jacket'?'denim':'woven';
-    box(p,fabric(c,textile),0,.007-length/2,0,.409,length,.421);
+    if(o.roundShoulders){
+      // Round the cap and slope it away from the neck. Keep the cuff edge square.
+      const cap=new RoundedBoxGeometry(.409,length,.421,5,.135);
+      const pos=cap.attributes.position;
+      for(let i=0;i<pos.count;i++){
+        const y=pos.getY(i), outward=side*pos.getX(i)/.409+.5;
+        if(y<0) pos.setY(i,-length/2+(y+length/2)*.095);
+        else pos.setY(i,y-.058*outward*(y/(length/2)));
+      }
+      cap.computeVertexNormals();
+      mesh(p,cap,fabric(c,textile),0,.007-length/2,0).name='Rounded sleeve cap';
+    }else box(p,fabric(c,textile),0,.007-length/2,0,.409,length,.421);
     band(p,cuff,.014-length,.409,.427,.045);
     if(o.cut==='varsity'||o.cut==='bunker'){
       for(const y of o.cut==='bunker'?[-.235,-.501]:[-.56,-.596]){
@@ -224,6 +250,65 @@ function arm(p,o,skin){
     const glove=o.id==='look-firefighter'?dark:'#489bcd';
     box(p,glove,0,-.650,0,.411,.174,.409);
     band(p,blend(glove,cream,.18),-.573,.422,.423,.048);
+  }
+}
+
+// Horizontal garment sections, bottom to top. Each row gives height, half width,
+// front and back depth, lateral shift and optional panel half-angle in radians.
+function tailoredPanel(parent,name,color,rows){
+  const xyz=[],indices=[],steps=32;
+  rows.forEach(([y,w,front,back,shift=0,arc=Math.PI],i)=>{
+    for(let j=0;j<=steps;j++){
+      const angle=(2*j/steps-1)*arc, c=Math.cos(angle);
+      const a=xyz.length/3;
+      xyz.push(shift+w*Math.sin(angle),y,c*(c>0?front:back));
+      if(i && j) indices.push(a-steps-2,a-steps-1,a,a-steps-2,a,a-1);
+    }
+  });
+  const geo=new T.BufferGeometry();
+  geo.setAttribute('position',new T.Float32BufferAttribute(xyz,3));
+  geo.setIndex(indices);
+  geo.computeVertexNormals();
+  const cloth=new T.MeshStandardMaterial({color,roughness:.88,side:T.DoubleSide});
+  mesh(parent,geo,cloth,0,0,0).name=name;
+}
+
+function drapedUniform(g,o,legSide){
+  if(legSide){
+    const s=legSide;
+    tailoredPanel(g,'Flared trouser',o.pants,[
+      [-.675,.155,.174,.162,s*.023],[-.63,.169,.182,.175,s*.023],
+      [-.52,.143,.146,.143,s*.02],[-.39,.119,.124,.126,s*.014],
+      [-.32,.122,.134,.142,s*.014],[-.21,.149,.158,.178,s*.013],
+      [-.12,.171,.176,.203,s*.011],[-.045,.174,.178,.212,s*.009],
+      [.035,.154,.149,.173],[.083,.115,.118,.127]]);
+    box(g,o.shoe,s*.023,-.694,.038,.271,.109,.365);
+    box(g,dark,s*.023,-.733,.038,.274,.037,.37);
+    return;
+  }
+  const coffee='#553932',trim='#815c47';
+  tailoredPanel(g,'High waist',o.pants,[
+    [-.132,.265,.139,.165],[-.085,.32,.172,.211],[-.03,.338,.194,.221],
+    [.028,.321,.189,.21],[.09,.269,.163,.172],[.164,.209,.139,.143]]);
+  // The front falls from the fullest point to the tie without an under-bust seam.
+  const blouse=[[.105,.226,.163,.154],[.165,.206,.16,.143],
+    [.225,.209,.178,.149],[.32,.235,.224,.16],[.403,.262,.258,.167],
+    [.461,.274,.271,.171],[.515,.274,.262,.174],[.597,.266,.215,.17],
+    [.676,.278,.167,.156],[.712,.26,.146,.14],[.748,.14,.126,.125],[.76,.06,.06,.06]];
+  tailoredPanel(g,'Blouse',o.top,blouse);
+  const bib=blouse.slice(0,7).map(([y,w,f,b])=>[y,w+.014,f+.015,b,0,.91]);
+  tailoredPanel(g,'Apron bib',coffee,bib);
+  tailoredPanel(g,'Waist tie',coffee,[[.108,.267,.199,.184],[.145,.232,.183,.166],[.18,.218,.18,.158]]);
+  tailoredPanel(g,'Apron hem',coffee,[[-.142,.368,.244,.22,0,.87],
+    [-.048,.361,.234,.237,0,.9],[.034,.341,.215,.22,0,.97],[.119,.259,.193,.177,0,1.07]]);
+  for(const s of [-1,1]){
+    tube(g,coffee,[[s*.173,.501,.237],[s*.176,.587,.182],[s*.18,.68,.137],
+      [s*.181,.737,.056],[s*.18,.739,-.054],[s*.171,.676,-.14],
+      [s*.115,.45,-.17],[s*.035,.159,-.16]],.019);
+    box(g,o.top,s*.075,.675,.169,.104,.124,.027).rotation.z=s*.54;
+    fastener(g,'#d9ab63',s*.173,.501,.242,.024);
+    tube(g,trim,[[0,.14,-.171],[s*.082,.166,-.18],[s*.091,.132,-.185],
+      [0,.14,-.171],[s*.063,.014,-.226]],.011);
   }
 }
 
@@ -256,7 +341,7 @@ function leg(p,o,skin){
   }
   const runner=['look-athleisure','look-streetwear','look-smart-casual','look-developer'].includes(o.id);
   const boot=['construction','bunker','overalls','coverall','police'].includes(o.cut);
-  const sole=runner?'#d5d5d1':blend(shoe,dark,.45);
+  const sole=blend(shoe,dark,.15);   // owner 2026-12-12: the sole matches the shoe (a shade darker so the edge reads); was white on runners, near-black on the rest
   box(p,sole,0,-.722,.033,.394,.057,.493);
   box(p,shoe,0,-.669,.034,.389,.107,.483);
   if(boot||runner){
@@ -571,6 +656,17 @@ export function applyCastOutfit(part,look,height=2,hair){
   part.node.updateWorldMatrix(true,true);
   const pos=bone=>bone.getWorldPosition(new T.Vector3());
   const hip=pos(torso);
+  // Move the joints with the fitted costume so anchors remain on the narrower rig.
+  const petite=look.fit==='petite';
+  const armWidth=look.armWidth ?? 1;
+  if(petite) for(const name of ['leftArm','rightArm','leftLeg','rightLeg']){
+    const joint=boneFor(name);
+    if(!joint) continue;
+    const point=pos(joint);
+    point.x=hip.x+(point.x-hip.x)*(name.endsWith('Arm')?.73:.78);
+    joint.position.copy(joint.parent.worldToLocal(point));
+    joint.updateWorldMatrix(false,true);
+  }
   const scale=height/2;
   const face=part.rig.face?.mesh;
   const measuredHead=face?.getWorldPosition(new T.Vector3());
@@ -581,29 +677,46 @@ export function applyCastOutfit(part,look,height=2,hair){
     if(node.isSkinnedMesh&&!skin&&!Array.isArray(node.material)&&node.material.color?.getHexString()!=='ffffff')
       skin=node.material.color;
   });
-  const skinColor=skin?'#'+skin.getHexString():'#d5a67e';
+  const skinColor=look.skinColor ?? (skin?'#'+skin.getHexString():'#d5a67e');
+  if(look.skinColor && skin) part.rig.model.traverse(node=>{
+    if(node.isSkinnedMesh && node.material.color?.equals(skin)){
+      node.material=node.material.clone();
+      node.material.color.set(skinColor);
+    }
+  });
   for(const name of ['torso','leftArm','rightArm','leftLeg','rightLeg']){
     const bone=boneFor(name);
     if(!bone)continue;
     for(const child of [...bone.children]) if(!child.isBone&&!child.isSkinnedMesh)child.removeFromParent();
     const at=pos(bone);
     if(name.endsWith('Arm')){
-      at.x+=Math.sign(at.x-hip.x)*.177*scale;
+      at.x+=Math.sign(at.x-hip.x)*(petite ? .108*armWidth : .177)*scale;
       at.y=hip.y+.726*scale;
     }
     if(name.endsWith('Leg'))at.y=hip.y;
     addFittedGroup(bone,'fitted-'+name,at,scale,g=>{
+      if(look.drape && look.cut==='bib-apron' && !name.endsWith('Arm')){
+        return drapedUniform(g,look,name==='torso'?0:Math.sign(at.x-hip.x));
+      }
+      if(petite) {
+        if(name.endsWith('Arm'))g.scale.multiply(new T.Vector3(.56*armWidth,1,.59*armWidth));
+        else if(name.endsWith('Leg'))g.scale.multiply(new T.Vector3(.78,1,.83));
+        else g.scale.multiply(new T.Vector3(.70,1,.84));
+      }
+      if(look.cut==='ep7')return dressEpisode7(g,name,look,skinColor);
       if(name==='torso'){shirt(g,look);fittings(g,look);}
       else if(name.endsWith('Arm')){
-        arm(g,look,skinColor);
+        arm(g,look,skinColor,Math.sign(at.x-hip.x));
         if(name==='rightArm')held(g,look);
       }else leg(g,look,skinColor);
     });
   }
-  if(fittedHats.has(look.headwear)&&!hair){
+  // Scale the head joint so the portrait and attached hair follow the skull.
+  if(look.headWidth) head.scale.x*=look.headWidth;
+  if((fittedHats.has(look.headwear)||look.cut==='ep7'&&look.headwear!=='liam')&&!hair){
     head.traverse(node=>{if(node.isMesh&&node!==face&&!node.isSkinnedMesh)node.visible=false;});
   }
-  addFittedGroup(head,'wardrobe-head-fitted',headPosition,scale,g=>headwear(g,look));
+  addFittedGroup(head,'wardrobe-head-fitted',headPosition,scale,g=>look.cut==='ep7'?dressEpisode7(g,'head',look,skinColor):headwear(g,look));
 }
 
 // Keep the original skinned head and neck. The fitted outfit supplies the visible rigid torso and limbs.

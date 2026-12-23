@@ -10,6 +10,7 @@ creator's videos: use the findings, never the frames, characters, names or sign 
 | Outfits | `reference-catalog/outfits/outfits.md`, `studio-brief.md` | what characters wear, which outfit ids we already have, the brief for new ones |
 | Lighting | `reference-catalog/lighting/lighting.md` | the seven lighting families and where our looks fall short |
 | Camera framing | `reference-catalog/camera/camera.md`, `shot-presets.json` | shot sizes, subject placement, distances for our camera |
+| Crush videos (nine more, supplied 2026-12-22) | `skill/crush-shorts/breakdowns.md` | hooks, sound effects, camera and body motion, scene by scene |
 | Sets | `reference-catalog/sets/sets.md` | how few places a video needs and how they are reused |
 
 Decisions the owner made on 2026-12-10: hair and headwear belong to the character; outfits stay interchangeable;

@@ -167,9 +167,10 @@ export class Rig {
   private model: T.Object3D;
   private height = 1;
   private hip = .5;
+  private restUnit = 0;   // left shoulder to left hip at rest, in the model's own units / 1.37 (see anchor)
   /** World transform (position + rotation, unit scale) of the point props attach to: a hand, a foot or the head.
    *  It follows the limb: the limb's rotation away from its rest pose (in character space) swings the rest offset. */
-  anchor(joint:'leftHand'|'rightHand'|'head'|'leftFoot'|'rightFoot'){
+  anchor(joint:'leftHand'|'rightHand'|'head'|'leftFoot'|'rightFoot', steady=false){
     // Rest offsets from the joint pivot, in character units (R6: limb pivot to hand/foot ≈ 1.25, neck to head centre ≈ 0.42).
     const map={leftHand:['leftArm',-1.25],rightHand:['rightArm',-1.25],leftFoot:['leftLeg',-1.25],rightFoot:['rightLeg',-1.25],head:['head',.42]} as const;
     const [name,offset]=map[joint];const b=this.bones.get(name);
@@ -177,7 +178,11 @@ export class Rig {
     if(!b||!arm||!leg)return undefined;
     this.model.updateWorldMatrix(true,true);
     const pivot=b.bone.getWorldPosition(new T.Vector3());
-    const unit=arm.getWorldPosition(new T.Vector3()).distanceTo(leg.getWorldPosition(new T.Vector3()))/1.37; // world metres per character unit
+    // world metres per character unit. Measured live from the left shoulder to the left hip, which moves when the left arm is posed;
+    // for the feet (only ep5 holds props there) use the rest-pose distance instead, so a raised arm does not shift the foot anchors (ep5, 2026-12-13).
+    // steady (opt-in, a held prop's `steady: true`): use the rest-pose size for any joint, so the anchor does not slide when the left arm moves
+    const foot=joint==='leftFoot'||joint==='rightFoot';
+    const unit=(foot||steady)&&this.restUnit?this.restUnit*this.model.getWorldScale(new T.Vector3()).x:arm.getWorldPosition(new T.Vector3()).distanceTo(leg.getWorldPosition(new T.Vector3()))/1.37;
     const root=this.model.getWorldQuaternion(new T.Quaternion());
     const now=root.clone().invert().multiply(b.bone.getWorldQuaternion(new T.Quaternion())); // bone in character space now
     const delta=now.multiply(b.frame.clone().multiply(b.rest).invert());                    // rotation away from rest, character space
@@ -206,6 +211,8 @@ export class Rig {
       const side=Math.max(size.x,size.y)*1.12;
       this.face={mesh,map:material.map,geometry:g,square:new T.PlaneGeometry(side,side),current:-1};
     });
+    { const la=this.bones.get('leftArm')?.bone, ll=this.bones.get('leftLeg')?.bone;
+      if(la&&ll)this.restUnit=model.worldToLocal(la.getWorldPosition(new T.Vector3())).distanceTo(model.worldToLocal(ll.getWorldPosition(new T.Vector3())))/1.37; }
     const bounds=new T.Box3().setFromObject(model);this.height=bounds.max.y-bounds.min.y||1;
     const hips=this.bones.get('torso')?.bone;
     this.hip=hips?body.worldToLocal(hips.getWorldPosition(new T.Vector3())).y:this.height*.5;

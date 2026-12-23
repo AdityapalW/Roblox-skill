@@ -1,0 +1,557 @@
+{
+  "id": "ep11-edit",
+  "title": "Ep 11 • The old man stood still",
+  "duration": 18.033333333333335,
+  "preset": "cinematic",
+  "script": "",
+  "timing": {
+    "mode": "draft"
+  },
+  "sets": {
+    "town": {
+      "dir": "fantasy-town",
+      "light": "Autumn Sunrise"
+    }
+  },
+  "cast": {
+    "rage": {
+      "id": "bruno",
+      "glb": "/episodes/ep11/elder-rig/angry-rig.glb",
+      "set": "town",
+      "at": [
+        0.22,
+        0.07,
+        40.44
+      ],
+      "ry": -1.5707963267948966
+    }
+  },
+  "props": {
+    "statue": {
+      "id": "ep11-knight-statue",
+      "h": 4.2,
+      "set": "town",
+      "at": [
+        0,
+        1.1700000000000002,
+        36
+      ],
+      "ry": 0
+    }
+  },
+  "keys": [
+    {
+      "at": 0,
+      "who": "rage",
+      "set": "town",
+      "scale": 0.91,
+      "pose": "idle",
+      "blend": 0.001,
+      "dur": 0.001
+    }
+  ],
+  "lights": [],
+  "graphics": [],
+  "sounds": [],
+  "sound": {
+    "beds": [
+      {
+        "file": "/episodes/ep11-edit/music/beat.m4a",
+        "at": 0,
+        "offset": 0,
+        "db": 0,
+        "loop": false,
+        "fadeIn": 0,
+        "fadeOut": 0.12
+      }
+    ]
+  },
+  "shots": [
+    {
+      "at": 0,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 0
+    },
+    {
+      "at": 0.7666666666666667,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 1
+    },
+    {
+      "at": 1.4666666666666666,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 2
+    },
+    {
+      "at": 2.1666666666666665,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 3
+    },
+    {
+      "at": 2.9,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 4
+    },
+    {
+      "at": 3.6,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 5
+    },
+    {
+      "at": 4.3,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 6
+    },
+    {
+      "at": 5,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 7
+    },
+    {
+      "at": 5.733333333333333,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 8
+    },
+    {
+      "at": 6.433333333333334,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 9
+    },
+    {
+      "at": 7.133333333333334,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 10
+    },
+    {
+      "at": 7.866666666666666,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 0
+    },
+    {
+      "at": 8.566666666666666,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 1
+    },
+    {
+      "at": 9.266666666666667,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 2
+    },
+    {
+      "at": 9.966666666666667,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 3
+    },
+    {
+      "at": 10.7,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 11
+    },
+    {
+      "at": 11.4,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 4
+    },
+    {
+      "at": 12.1,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 5
+    },
+    {
+      "at": 12.266666666666667,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 9
+    },
+    {
+      "at": 12.9,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 10
+    },
+    {
+      "at": 13.633333333333333,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 0
+    },
+    {
+      "at": 14.333333333333334,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 1
+    },
+    {
+      "at": 15.033333333333333,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 2
+    },
+    {
+      "at": 15.733333333333333,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 3
+    },
+    {
+      "at": 16.466666666666665,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 11
+    },
+    {
+      "at": 17.166666666666668,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 4
+    },
+    {
+      "at": 17.866666666666667,
+      "set": "town",
+      "point": [
+        0.22,
+        2.1,
+        40.44
+      ],
+      "dist": 1.33,
+      "yaw": -1.429,
+      "pitch": -0.554,
+      "move": "push",
+      "K": 1,
+      "fov": 46,
+      "light": "Autumn Sunrise",
+      "tone": "dread",
+      "motif": 0
+    }
+  ]
+}

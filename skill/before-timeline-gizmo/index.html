@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Editor</title>
+<style>
+  @font-face{font-family:Poppins;font-weight:700;src:url(/fonts/Poppins-Bold.ttf)}
+  html,body{margin:0;height:100%;background:#15161a;color:#e8e8ec;font:13px system-ui;overflow:hidden}
+  body{display:flex;flex-direction:column}
+  header{display:flex;align-items:center;gap:12px;padding:8px 16px} header b{font-size:14px} header span{color:#9a9ba6}
+  header nav{margin-left:auto;display:flex;gap:14px} header a{color:#9a9ba6}
+  main{flex:1;min-height:0;display:flex;gap:12px;padding:0 16px}
+  #view{flex:1;min-width:0;display:flex;justify-content:center;align-items:center}
+  #view canvas{max-height:100%;max-width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}
+  #view.picking canvas{cursor:crosshair;outline:2px solid #ffcf5a}
+  #panel{width:270px;flex:none;overflow:auto;padding-bottom:8px}
+  h3{margin:14px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#9a9ba6;font-weight:600} h3:first-child{margin-top:0}
+  label{display:flex;align-items:center;gap:6px;margin-bottom:5px} label>span{width:82px;flex:none;color:#9a9ba6}
+  input,select,textarea{font:inherit;flex:1;min-width:0;box-sizing:border-box;padding:4px 6px;background:#26272e;color:inherit;border:1px solid #3a3b44;border-radius:5px}
+  textarea{width:100%;height:110px;resize:vertical} input[type=range]{padding:0}
+  button{font:inherit;padding:5px 11px;border-radius:6px;border:1px solid #444;background:#26272e;color:inherit;cursor:pointer}
+  button:disabled{opacity:.4;cursor:default} .hint{color:#9a9ba6;margin:4px 0 8px}
+  .check{padding:4px 6px;margin-bottom:3px;border-radius:5px;background:#26272e;cursor:pointer;border-left:3px solid #9a9ba6} .check.problem{border-left-color:#ff7b7b}
+  #error{color:#ff7b7b;white-space:pre-wrap;padding:4px 16px 0;min-height:0}
+  #bar{display:flex;align-items:center;gap:8px;padding:8px 16px} #time{font-variant-numeric:tabular-nums;margin:0 6px} #saved{color:#9a9ba6;margin-left:auto}
+  #timeline{flex:none;max-height:32vh;margin:0 16px 12px;background:#1d1e24;border-radius:8px;user-select:none;overflow:auto}
+  #tl{position:relative;min-width:100%} #shots,#words{position:sticky;z-index:4;background:#1d1e24} #shots{top:0} #words{bottom:0}
+  #zoom{flex:none;width:110px}
+  .row{position:relative;height:26px;margin:4px 0} .row>i{position:absolute;left:4px;top:5px;font-style:normal;font-size:10px;color:#666;pointer-events:none;z-index:1}
+  #shots{height:30px;margin-top:6px} #words{height:20px;cursor:pointer}
+  .shot{position:absolute;top:0;bottom:0;box-sizing:border-box;border-radius:5px;background:#34507a;border:1px solid #1d1e24;padding:6px;white-space:nowrap;overflow:hidden;font-size:12px;cursor:pointer}
+  .shot.now{background:#4f7fd0} .shot.sel{outline:2px solid #ffcf5a;outline-offset:-2px;z-index:1}
+  .shot b{position:absolute;left:0;top:0;bottom:0;width:7px;cursor:ew-resize}
+  .key{position:absolute;top:5px;width:12px;height:12px;margin-left:-6px;transform:rotate(45deg);background:#7fd08a;border:1px solid #15161a;box-sizing:border-box;cursor:pointer;z-index:2}
+  .key.sel{background:#ffcf5a} .key.prop{background:#e0a35a} .key.snd{background:#5ab0e0;border-radius:50%;transform:none}
+  .gfx{position:absolute;top:3px;bottom:3px;box-sizing:border-box;border-radius:4px;background:#7a4fb0;padding:2px 5px;white-space:nowrap;overflow:hidden;font-size:11px;cursor:pointer;min-width:8px} .gfx.sel{outline:2px solid #ffcf5a}
+  .word{position:absolute;top:0;bottom:0;box-sizing:border-box;border-left:1px solid #555;padding:2px 0 0 3px;white-space:nowrap;overflow:hidden;color:#9a9ba6;font-size:11px}
+  .word.now{color:#fff;border-color:#fff}
+  #head{position:absolute;top:0;bottom:0;width:2px;background:#ff5a5a;pointer-events:none;z-index:3}
+  /* camera tool (2026-12-14): a landscape viewport filling the picture area; the shot in the corner; bar on top, status at the bottom */
+  #view{position:relative} #view.director{display:block}
+  #view canvas.director{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none;max-height:none;aspect-ratio:auto;border-radius:8px;outline:2px solid #ffb347;background:#000;cursor:grab}
+  #view.director canvas:not(.director){position:absolute;right:10px;bottom:34px;height:46%;width:auto;z-index:2;outline:2px solid #e8e8ec;box-shadow:0 4px 18px #000a}
+  .camtool-bar{position:absolute;left:8px;top:8px;right:8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;pointer-events:none;z-index:3}
+  .camtool-bar>*{pointer-events:auto} .camtool-bar button{padding:3px 8px;background:#26272ecc} .camtool-bar button.on{background:#ffb347;color:#15161a;border-color:#ffb347}
+  .camtool-bar label{margin:0;background:#26272ecc;padding:2px 6px;border-radius:6px} .camtool-bar input{width:52px;flex:none}
+  .camtool-status{position:absolute;left:8px;right:8px;bottom:6px;z-index:3;padding:4px 8px;border-radius:6px;background:#15161acc;border:2px solid transparent;font-size:12px;pointer-events:none}
+  /* background music row (2026-12-14) */
+  .row.musicrow{height:34px} .mus{position:absolute;top:2px;bottom:2px;box-sizing:border-box;border-radius:5px;background:#1f4d3a;border:1px solid #2f7a5a;overflow:hidden;cursor:grab;z-index:2}
+  .mus canvas{position:absolute;inset:0;width:100%;height:100%} .mus span{position:absolute;left:5px;top:2px;font-size:11px;color:#e8fff2;text-shadow:0 1px 2px #000;white-space:nowrap}
+  .mus.sel{outline:2px solid #ffcf5a;outline-offset:-2px} .mus.empty{left:0;width:140px;border-style:dashed;background:transparent;color:#9a9ba6;font-size:11px;padding:8px 6px;cursor:pointer}
+  /* images row (2026-12-17): clips with a thumbnail; drag to move, right edge to change length */
+  .row.imgrow{height:34px} .imgclip{position:absolute;top:2px;bottom:2px;box-sizing:border-box;border-radius:5px;background:#6a5a2e center/cover no-repeat;border:1px solid #c9a64a;overflow:hidden;cursor:grab;z-index:2}
+  .imgclip span{position:absolute;left:5px;top:2px;font-size:11px;color:#fff;text-shadow:0 1px 2px #000;white-space:nowrap} .imgclip b{position:absolute;right:0;top:0;bottom:0;width:7px;cursor:ew-resize;background:#0007}
+  .imgclip.sel{outline:2px solid #ffcf5a;outline-offset:-2px} .imgclip.empty{left:0;width:140px;border-style:dashed;background:transparent;color:#9a9ba6;font-size:11px;padding:8px 6px;cursor:pointer}
+  #camtool.on{background:#ffb347;color:#15161a;border-color:#ffb347}
+</style></head>
+<body>
+<header><b id="title">Editor</b><span id="sub"></span><nav><button id="ratio" style="padding:3px 9px"></button><select id="episode" title="episode"></select><a href="/characters.html">characters</a><a href="/sets.html">sets</a></nav></header>
+<main><div id="view"></div><div id="panel"></div></main>
+<div id="error"></div>
+<div id="bar"><button id="play">Play</button><span id="time"></span>
+  <button id="addShot" title="Cut to a new shot at the playhead">+ Shot</button><button id="addImage" title="Add an image (jpg, png, webp) at the playhead on the images row: shown full-frame for 3 s, cropped to 9:16 or 16:9">+ Image</button><button id="addKey" title="Add an action at the playhead">+ Action</button><button id="addGraphic" title="Add an on-screen graphic at the playhead">+ Graphic</button><button id="addSound" title="Add a sound effect at the playhead">+ Sound</button>
+  <button id="del" title="Delete the selected shot or action">Delete</button><button id="copy" title="Copy the selected sound effect, audio clip or image (⌘C)">Copy</button><button id="paste" title="Paste the copy at the playhead (⌘V)" disabled>Paste</button><button id="undo" title="Undo (⌘Z)">Undo</button>
+  <button id="camtool" title="Camera tool (C): move and turn the shot camera with a gizmo, like Blender">Camera</button><button id="check" title="Look for blocked, out-of-frame and back-of-head shots">Check shots</button><button id="style" title="Re-cut to the pace and camera moves measured on the reference videos">Reference style</button><button id="mute" title="Music and sound effects in the preview">Sound on</button><label style="margin:0" title="Timeline zoom (also ⌘ or Ctrl + scroll on the timeline)">Zoom <input id="zoom" type="range" min="1" max="40" step="0.5" value="1"></label><span id="saved"></span></div>
+<div id="timeline"><div id="tl"><div class="row" id="shots"></div><div id="tracks"></div><div class="row" id="words"></div><div id="head"></div></div></div>
+<script type="module" src="/src/editor-page.js"></script>
+</body></html>

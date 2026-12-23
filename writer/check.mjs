@@ -10,7 +10,7 @@ import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { homedir } from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { fakeWords, makeW, norm } from '../engine/kit/cam.js';
+import { fakeWords, makeW, norm, pauseMarks } from '../engine/kit/cam.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const TAGS = ['excited', 'sighs', 'laughs', 'nervous', 'sarcastic', 'shouting', 'sad', 'curious', 'proud', 'mischievously', 'deadpan', 'whispers'];
@@ -47,7 +47,7 @@ for (const line of raw.split('\n')) { if (line.startsWith('## ')) { if (cur.text
 if (cur.text.trim()) beats.push(cur);
 const spoken = beats.map(b => b.text).join(' ').replace(/\s+/g, ' ').trim();          // what the voice gets (tags in)
 const plain = spoken.replace(/\[[^\]]*\]/g, ' ').replace(/\s+/g, ' ').trim();         // what the engine times and captions
-const words = fakeWords(plain, wpm), W = makeW(words), toks = words.map(w => norm(w.w).replace(/'/g, ''));
+const words = fakeWords(pauseMarks(spoken).replace(/\[[^\]]*\]/g, ' '), wpm), W = makeW(words), toks = words.map(w => norm(w.w).replace(/'/g, ''));
 const duration = words.length ? words.at(-1).e + 0.5 : 0;
 const sentences = plain.split(/(?<=[.!?…])\s+/).filter(s => /[a-z0-9]/i.test(s)), count = s => norm(s).split(' ').filter(Boolean).length;
 const occurrences = phrase => { const q = norm(phrase).replace(/'/g, '').split(' ').filter(Boolean); let n = 0; for (let i = 0; i + q.length <= toks.length; i++) if (q.every((x, j) => toks[i + j] === x)) n++; return n; };
@@ -78,7 +78,7 @@ sentences.forEach((s, i) => {
 if (episode) {
   const ats = [];
   for (const kind of ['shots', 'keys', 'graphics', 'sounds']) (episode[kind] || []).forEach((x, i) => { for (const f of ['at', 'until']) if (typeof x[f] === 'string') ats.push([`${kind} ${i + 1} ${f}`, x[f]]); });
-  for (const [what, phrase] of ats) { const n = occurrences(phrase); if (!n) problem(`${what}: "${phrase}" is not in the script`); else if (n > 1) note(`${what}: "${phrase}" is said ${n} times; it lands on the first`); }
+  for (const [what, at] of ats) { const phrase = at.replace(/\s*[+-]\d*\.?\d+$/, ''); const n = occurrences(phrase); if (!n) problem(`${what}: "${phrase}" is not in the script`); else if (n > 1) note(`${what}: "${phrase}" is said ${n} times; it lands on the first`); }   // 'phrase+0.12' checks the phrase
   if (existsSync(join(dir, 'script.txt')) && norm(episode.script.replace(/\[[^\]]*\]/g, ' ')) !== norm(plain)) problem('episode.json "script" differs from script.txt: re-stage from the approved text');
 }
 
@@ -93,7 +93,9 @@ if (!/\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twent
 
 // 5. emotion tags
 const tags = [...spoken.matchAll(/\[([^\]]*)\]/g)].map(m => m[1].trim().toLowerCase());
-if (narrator === 'flat') { if (tags.length) problem(`narrator is flat but the script has ${tags.length} tags (${[...new Set(tags)].join(', ')})`); }
+// speaker marks (2026-12-18, ep11): [narrator] and every speaker in episodes/<id>/voice/cast.json "speakers" switch the voice, they are not moods
+const SPK = new Set(['narrator', ...Object.keys((() => { try { return JSON.parse(readFileSync(join(dir, 'voice', 'cast.json'), 'utf8')).speakers || {}; } catch { return {}; } })())]);
+if (narrator === 'flat') { const mood = tags.filter(x => !/^pause\b/.test(x) && !SPK.has(x)); if (mood.length) problem(`narrator is flat but the script has ${mood.length} tags (${[...new Set(mood)].join(', ')})`); }   // [pause] is timing, not a mood
 else {
   for (const t of new Set(tags)) if (!TAGS.includes(t)) note(`tag [${t}] is not on the list (${TAGS.join(', ')})`);
   if (tags.includes('whispers')) note('[whispers]: the owner banned whispering in the earlier series; confirm before voicing');

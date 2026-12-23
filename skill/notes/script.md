@@ -19,12 +19,22 @@ Status and owner decisions are at the bottom. Sources are named in brackets afte
 3. **Draft** `episodes/<id>/script.txt` from the genre's beat sheet (section 2), in the format of section 3.
 3b. **Loop edit** (owner's rule, 2026-12-10): edit the draft with `writer/open-close-loops.md` and write the loop map
    `episodes/<id>/loops.md` (section 3b). Every sentence closes a question and/or opens the next one.
+3c. **Arc edit** (owner's rule, 2026-12-13): edit with `writer/modern-story-arc.md` and write the energy map
+   `episodes/<id>/arc.md` (section 3c). Start at 70, spike to 90 by 15 s, stack small peaks, no mid-video climax.
 4. **Check** `node writer/check.mjs <id>`. Fix every PROBLEM; read every note and either fix it or say why not.
-5. **Show the owner** the script with tags visible, the check's one-line summary, and anything accepted. Wait for a yes.
+4b. **Cold read** (owner's rule, 2026-12-13): give the narration alone (tags stripped) to a Fable subagent
+   (Agent tool, model `fable`) with **no context of the film**: no premise, visuals, staging, reference or notes.
+   Ask it to critique the storytelling: which parts confused it, what was never explained or set up properly,
+   where it did not flow, and what should be fixed (ranked rewrites). Save its answer as
+   `episodes/<id>/story-critique-fable.md`. Do not change the script yourself: the fixes go to the owner in step 5.
+   Run it again after any script rewrite. (First used on ep6: it found an ending that paid off things never planted.)
+5. **Show the owner** the script with tags visible, the arc map (before/after), the check's one-line summary, the
+   cold read's findings and proposed fixes, and anything accepted. Wait for a yes.
    Nothing after this step is final until then (gate 1).
 6. **Scene table** `episodes/<id>/scenes.md` (section 4): one row per beat, in the engine's own words.
 7. **Stage** `episodes/<id>/episode.json` from the scene table: one shot per row first, then the editor's
    **Reference style** button re-cuts to the measured pace. Re-run the check (it now also tests every phrase time).
+   Pictures follow the arc map: the most striking frame first, a staged reveal on each peak, no flat stretch of 5 s.
 8. **Hand-off** `episodes/<id>/assets-needed.md` (section 6) for whatever the script wanted and the pipeline lacks.
 9. **Verify** in the editor: loads with no error, `await window.check()` lists nothing that is not written down as accepted.
 
@@ -32,7 +42,7 @@ Status and owner decisions are at the bottom. Sources are named in brackets afte
 
 | Rule | Value | From |
 | --- | --- | --- |
-| First words | The rule, as a flat statement: "In this town / world, [ordinary thing] does [impossible thing]." First word at 0.00 s, the whole line said by 4 s, 8 or more words in the first 3 s. Never a question. | bible, style, v2 |
+| First words | The rule, as a flat statement: "In this town / world, [ordinary thing] does [impossible thing]." First word at 0.00 s, the whole line said by 4 s, 8 or more words in the first 3 s. Never a question. **When the episode is made from a reference that opens on its own hook, keep that hook's shape instead, and ask the owner which hook at the pitch** (owner, ep5: "dont make this video "in this world" just do the same hook"); the check's "first line is not In this town…" note is then expected. | bible, style, v2, owner ep5 |
 | Stakes | A cost or consequence in sentence 2, before 10 s. | style |
 | The rule is visible | It must read with the sound off: a number over a head, a pill, a banner, a prop everyone carries. Decide the visible form before writing line 2; if the engine cannot draw it, change the rule. | bible "Tip #1", v2 |
 | Person | First person, past tense for the story; present tense for the rule and the last line. "I / my" by 25 s. (Drama may be warm third person.) | style, v2 drama |
@@ -62,17 +72,21 @@ What the script owes the cut is short clauses: one picture is about 4 words, so 
 
 Positions are a share of the runtime so they scale with length. The check prints each beat's start and share.
 
+**The modern arc overrides these sheets where they clash** (section 3c): beats 1–2 must reach 70 by 5 s and a 90
+spike (the rule's worst consequence or its exception) by 15 s, however long the video; no beat is pure explanation;
+the biggest moment goes at the end, not the middle; the last 20% is at least as tense as the middle.
+
 ### Default: the one-rule fable [bible §2, v1; the long form adds style §9]
 | # | Beat | At | What it does |
 | --- | --- | --- | --- |
 | 1 | Rule | 0% | One sentence. |
-| 2 | How it works | to ~8% | Why or how, with the visible signal and a number. Long form: opens with "You see,". |
+| 2 | How it works | to ~8% | Why or how, with the visible signal and a number. Long form: opens with "You see,". Lands the 90 spike by 15 s (worst consequence or exception); explanation rides on it. |
 | 3 | Town examples | to ~20% | 2–3 one-line examples (3–5 in long form), each a picture, each with a number or a joke. |
 | 4 | Then there's me | ~22% | The hero, worst at the rule (or outside it). A nickname. A want. |
 | 5 | Ally + planted line | ~30% | A friend or elder says a short line the ending needs. |
 | 6 | Trigger | ~38% | An accident makes the problem. Long form: a deadline said aloud. |
 | 7 | Tries fail | 45–65% | Three attempts, each a quick physical gag, each worse. |
-| 8 | Low point | ~70% | Long form only (over ~100 s): alone, one quiet sentence of realisation. |
+| 8 | Low point | ~70% | Long form only (over ~100 s): alone, one quiet sentence of realisation. A breathe, not a flat: one line, then climb. |
 | 9 | The flaw saves | 70–90% | The planted line returns; the hero's flaw or the rule's loophole is exactly what is needed. The town reacts. |
 | 10 | Callback | last line | A punchline that flips the rule. Long form: a 25 s coda (cost or twist) before it. |
 
@@ -81,7 +95,7 @@ Positions are a share of the runtime so they scale with length. The check prints
 | --- | --- | --- | --- | --- |
 | **comedy** | 50–65 s | Examples become a roll-call: three townsfolk, each a number and a one-line roast. An "exception" is planted at ~35%. "Me?" plus three rapid rejections replaces the failed tries; a DAY 1 / DAY 14 / DAY 30 montage. | Deadpan. Tags only `[deadpan] [sarcastic] [nervous] [laughs]`. | The twist in two short sentences, the second an escalation; hard cut. |
 | **horror** (kid-safe) | 60–75 s | The rule is a visible safety marker. "You see, after ___ …" names the threat with a bland job title. Examples are calm and mundane and end on a mantra. A parent ritual and a small object "just in case". The protection breaks; the kid uses the object the non-obvious way. | Flat, factual, fast; no spooky adjectives; the kid never says they were scared. | The mantra word for word, then one still final image. |
-| **drama** | 120–180 s | An "everyone except ___" villain, a mysterious habit, a loss, the world breaks, a written reveal (journal), a deliberate hard choice. | Warm; may be third person; sentences shrink to 2–3 words at emotional beats; the rule's sound word recurs. | The rule restated as the last line, without calling it a lesson. |
+| **drama** | 120–180 s | An "everyone except ___" villain, a mysterious habit, a loss, the world breaks, a written reveal (journal), a deliberate hard choice. | Warm; may be third person; sentences shrink to 2–3 words at emotional beats; the rule's sound word recurs. | The rule's line returns as the last line with new meaning (a loop back), never a calm restatement or a lesson. |
 | **mystery** | 60–100 s | Three funny adaptations, then "the worst part is…". An exception run by a named adult; a friend lost; "but that didn't make sense"; a close-up object with text; caught; the rule turned into the escape. | Short declaratives, kid logic, exact numbers. | The villain beaten by the rule itself; a comic last line. |
 | **anime serial** | 80–110 s per part | A "PART N" title card at 0–2 s and the rule as recap; threat, exchange (4–8 word lines), fight in three-beat rhythm, awakening, mercy, alliance. | Short, quiet, cool; fragments for action. | Names the next obstacle; "PART N+1?" card. |
 
@@ -132,6 +146,34 @@ The beat sheet says *what* happens where; the loop edit decides *how each line i
 Loops are letters (`A`, `B`, `P2`); `closes` lists letters, `opens` is `letter: the question`. The check does the counting.
 When showing a script to the owner, give the three parts the method asks for: the script, the loop map, cuts and risks.
 
+## 3c. Modern story arc [arc: `writer/modern-story-arc.md`, given by the owner 2026-12-13]
+
+The beat sheet says what happens; the loop edit words each line; the arc edit decides where the energy sits. In short:
+- **0–5 s, start at 70:** the rule as a lived fact, mid-scene, the hero already reacting; or open mid-action, or on
+  the most striking frame of the film, or spoil the ending and make them watch how. No greeting, no town tour.
+  Test: if line 1 can be deleted and nothing is lost, delete it.
+- **5–15 s, spike to 90:** the rule's worst consequence, its exception, or a true contrast. Then one short breathe.
+- **After that, stack small peaks** every few seconds, each case testing the rule harder (small, personal, the one
+  that breaks someone). Falling action is banned; a true climax goes at the very end.
+- **Flats:** 5+ s under ~60 with no new question, reveal or visual change. Fix by cutting, compressing or moving a
+  later peak earlier, never with filler.
+- **Ending:** the hardest consequence, a twist, or a loop back to line 1 with new meaning. Never a summary.
+- **Truth:** no invented numbers or quotes for a spike; the 1.7 s dwell figure is 2016 Facebook feed data, never a
+  platform rule. Keep the narrator's voice; cut and reorder rather than adding retention-speak.
+
+`episodes/<id>/arc.md` is the energy map, one row per beat, with the timestamps the check prints:
+
+```
+| time | beat | energy before -> after | move |
+| 0:00 | rule as lived fact, hero mid-reaction | 40 -> 75 | 70 |
+| 0:06 | the worst consequence | 55 -> 90 | 90 |
+| 0:12 | one quiet line | 50 -> 50 | breathe |
+| 0:20 | town examples, merged into one case | 45 -> 70 | flat-cut |
+```
+When showing a script, give its three parts: the edited script with beats timestamped, the arc map, and cuts and
+risks (what moved and why, any spike needing a source, anything a first-time viewer may not follow).
+The check does not score energy yet; the 70 / 90 / flats / ending checks are read by a person against the map.
+
 ## 4. The check (`writer/check.mjs`)
 
 `node writer/check.mjs <episode id>` (or a `.txt` / `episode.json` path; `--seconds --wpm --narrator` override the first line).
@@ -181,6 +223,7 @@ back of the head.
 
 ### Casting: hair and outfit
 Every role in the script states its gender and its job or situation. Pick from those, never by default:
+- **The lead is always Liam** (owner, 2026-12-12): cast id `liam` with his own hair and clothes, named Liam in the script, in every episode (see `owner-preferences.md` section 10).
 - **Hair by gender, and rotate it.** The library hairs (`hair-*` in `assets/props/manifest.json`) are worn with
   `{ "id": "noah", "hair": "hair-blue-short-spiky" }`. Pick from the list that matches the role's gender. No two roles
   in one episode share a hair, and a recurring character keeps the same hair in every episode. Everyone else rotates:
@@ -200,7 +243,12 @@ Every role in the script states its gender and its job or situation. Pick from t
   a cop is `look-police`, a cafe worker `look-barista`, a delivery driver `look-courier` and a grandparent
   `look-senior`. Kids and people at home wear `look-streetwear`, `look-loungewear`, `look-athleisure` or
   `look-preppy`. A role the script gives no job wears its own clothes (no `outfit`). Two roles in the same job
-  wear the same look, and their hair tells them apart.
+  may wear the same look, but **two named people on screen together never look identical** (crowds in wide shots excepted): change one's colours with
+  `outfitColors` (owner, ep5: both grandmas in `look-senior` had the same cardigan; one was made pink). A role with
+  no job never gets a job look (ep5: Wren wore a library outfit and was put back in her own clothes).
+- **Worn things named in the script are part of the outfit.** If a line or Visual note says a character wears
+  something (owner, ep5: "the slipers are not in her model, just colder her shoes pink"), colour it into the outfit from the first shot (`outfitColors`), not as a prop
+  stuck on, and show the new state when it comes off (the bare foot).
 - **Hats.** Looks with fitted headwear (police, firefighter, construction, chef, farmer and the other caps and helmets)
   hide the actor's own hair. Add a library `hair` under a hat only after checking it on that actor in
   `/characters.html`.
@@ -223,7 +271,7 @@ Every role in the script states its gender and its job or situation. Pick from t
 - **Movement**: `to` (walks there), `place` (appears there), `ry` (turns).
 - **Camera moves** (`engine/kit/cam.js`): push pull orbitL orbitR slideL slideR craneUp craneDown rise fall zoomIn zoomOut
   shake snap snapOut crash whipIn whipOut arcL arcR dollyZoom dollyZoomOut handheld impact reveal trackL trackR creep.
-  Cut effects: flash, black, dip, glitch.
+  Cut effects: flash, black, dip, glitch, land (blurred zoom landing), tear (the picture breaks across the cut).
 - **Graphics** (`engine/kit/overlay.js`): seen working: `number` (held over a head), `pill` (pops over a head), `banner`,
   `title`. Wired but unseen: bubble, textfx, mascot, card, clock, page, note, photo, peephole.
 - **Props** (`engine/props.js`, 378 library ids at `GET /api/props`): placed in a set or held in a hand or on the head;
@@ -275,6 +323,11 @@ a number over every head (rating, luck, money); bottles of time; a wish statue; 
 shadows work at night; your heart is an animal; a robot that needs jobs; bottles that erase sadness; a sheriff's star
 that gives orders; a soulmate alarm; kindness pays cash; chalk circles; 47 ghosts.
 
+- 2026-12-13 · **Owner: every script gets a Fable cold read** with no context of the film (step 4b): what confused
+  it, what was not explained, where it did not flow, what to fix. Saved as `story-critique-fable.md`, shown at step 5.
+- 2026-12-13 · **Owner: scripts and story timing follow the modern story arc** (`writer/modern-story-arc.md`).
+  Added as step 3c, section 3c and the `arc.md` map; the beat sheets now land a 90 spike by 15 s, keep the long-form
+  low point to a one-line breathe, and the drama ending loops back instead of restating the rule.
 - 2026-12-10 · **Owner: scripts are edited with the open/close loops method** (`writer/open-close-loops.md`). Added as
   step 3b, the `loops.md` map and its checks. Whether a predicted answer is "unexpected" and a payoff "worth the wait"
   stay a reader's call.

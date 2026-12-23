@@ -1,4 +1,5 @@
 const groups = [
+  ['Episode 7', [["ep7-commander","Knight Commander","#40414a","#554f4c","#302b2a","ep7","commander","ep7"],["ep7-guard","Town guard","#a8b5bd","#554f4c","#302b2a","ep7","guard","ep7"],["ep7-knight","Ring Knight","#272635","#554f4c","#302b2a","ep7","knight","ep7"],["ep7-grandpa","Grandpa • sweeper","#837969","#554f4c","#302b2a","ep7","grandpa","ep7"],["ep7-liam","Liam • sweeper","#948878","#554f4c","#302b2a","ep7","liam","ep7"],["ep7-priest","Priest","#242631","#554f4c","#302b2a","ep7","priest","ep7"]]],
   ['Everyday', [
     ['streetwear','Modern streetwear','#859f8b','#778e7b','#d5ded0','hoodie','beanie','cargo','crossbody'],
     ['smart-casual','Smart casual','#263c5d','#b9a47f','#f6f3e8','sweater','','chinos','watch'],

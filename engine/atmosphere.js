@@ -23,14 +23,16 @@ export function makeAtmosphere(scene, base, sky) {
   const forest = new T.FogExp2();
   let skyWasFogged = false;
   return (preset, camera, setX, palette) => {
+    // a shot's own fog, in any set (episodes/ep4 graveyard): { density, mix } — density as FogExp2, mix 0..1 toward the mist colour
+    const own = preset && typeof preset === 'object' ? preset : null;
     const local = {position:{ x:camera.position.x-setX, y:camera.position.y, z:camera.position.z }};
     const dense = preset === DENSE_FOREST ? forestFogWeight(local) : 0;
     const haze = preset === DENSE_FOREST ? cityHazeWeight(local) : 0;
-    const weight = Math.max(dense,haze*.6);
+    const weight = own ? (own.mix ?? .75) : Math.max(dense,haze*.6);
     const active = weight > 0 && base?.isFogExp2;
     if (active) {
-      forest.color.copy(base.color).lerp(palette.key < 1.6 ? nightMist : mist,weight*.91);
-      forest.density=T.MathUtils.lerp(T.MathUtils.lerp(base.density,.034,haze),.136,dense);
+      forest.color.copy(base.color).lerp(palette.key < 1.6 ? nightMist : mist,own ? weight : weight*.91);
+      forest.density=own ? own.density : T.MathUtils.lerp(T.MathUtils.lerp(base.density,.034,haze),.136,dense);
     }
     scene.fog=active ? forest : base;
 

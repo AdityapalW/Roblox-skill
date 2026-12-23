@@ -8,9 +8,11 @@ import { propLibrary } from './props.js';
 const loader = new GLTFLoader(), NAME = 'wardrobe-head-hair';   // the studio wardrobe leaves `wardrobe-head-*` pieces alone
 const HEAD = 1.2, CENTRE = [0, 0.50, 0];                        // the cast head in its bone's own units: width, and neck pivot → head centre (the face decal sits 0.1 lower)
 
-export async function wearHair(actor, id, color) {
+// k (opt-in, cast `hairScale`, ep8 2026-12-14): head-bone units differ between rigs; jessica's head bone is 3.14x smaller than liam's, so
+// library hair came out tiny and sunk into her neck. k scales the hair and its offset together; 1 (the default) changes nothing.
+export async function wearHair(actor, id, color, k = 1) {
   const head = actor.rig.bones.get('head')?.bone; if (!head) return;
-  const sig = `${id || ''}|${color || ''}`; if (head.userData.hairSig === sig) return;
+  const sig = `${id || ''}|${color || ''}|${k}`; if (head.userData.hairSig === sig) return;
   head.getObjectByName(NAME)?.removeFromParent();
   const own = []; const fitted = head.getObjectByName('wardrobe-head-fitted');
   const insideFitted = o => { for (let node=o;node;node=node.parent) if (node===fitted) return true; return false; };
@@ -20,6 +22,6 @@ export async function wearHair(actor, id, color) {
   const entry = (await propLibrary())[id]; if (!entry) throw new Error(`cast "${actor.name}": no hair "${id}" in the library`);
   const model = (await loader.loadAsync(entry.url)).scene, at = entry.grip?.at || [0, 0, 0], g = new T.Group(); g.name = NAME;
   model.traverse(m => { if (!m.isMesh) return; m.castShadow = true; m.receiveShadow = true; if (color) { const base = new T.Color(color); m.material = m.material.clone(); m.material.color.copy(/crease/.test(m.material.name) ? base.multiplyScalar(0.82) : base); } });
-  g.add(model); g.scale.setScalar(HEAD); g.position.set(CENTRE[0] - at[0] * HEAD, CENTRE[1] - at[1] * HEAD, CENTRE[2] - at[2] * HEAD);
+  g.add(model); g.scale.setScalar(HEAD * k); g.position.set((CENTRE[0] - at[0] * HEAD) * k, (CENTRE[1] - at[1] * HEAD) * k, (CENTRE[2] - at[2] * HEAD) * k);
   head.add(g);
 }

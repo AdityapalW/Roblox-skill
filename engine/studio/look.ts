@@ -103,6 +103,9 @@ export const palettes: Record<Lighting, Palette> = {
   // Night interior memory scene: cool lavender moonlight, very dark (the "70 years later" look).
   // Hospital Dim: cold overcast daylight through the window, no ceiling glare (paralysis scenes).
   'Hospital Dim': {top:'#6d7d86',mid:'#8a979d',horizon:'#aab4b6',haze:'#7f8c8f',sun:'#d8e6ee',fill:'#9fb7c0',ground:'#4e5a5c',rim:'#a9c9d4',cloud:'#9aa6ab',key:1.25,ambient:.78,edge:.35,fog:.01,sunDisk:0,clouds:.9,exposure:.9,practical:.6,position:[8,9,-12]},
+  // Moonlit Snow (owner reference painting, 2026-12-17, ep9-recut dead dragon): a full moon in a pale grey-blue sky, the snow lit
+  // almost white with a cold cyan cast, soft haze in the trees. Opt-in per shot.
+  'Moonlit Snow': {top:'#121a2a',mid:'#27344a',horizon:'#56667e',haze:'#43536b',sun:'#e2eeff',fill:'#5f86c0',ground:'#2a3850',rim:'#cfe4ff',cloud:'#3a465a',key:1.4,ambient:.6,edge:.6,fog:.022,sunDisk:1,clouds:.25,exposure:.66,practical:.8,position:[-6,14,22]},
   'Moonlit Memory': {top:'#0b0a1c',mid:'#1b1838',horizon:'#3a3560',haze:'#2b2747',sun:'#b9b2ff',fill:'#8e88c9',ground:'#2c2840',rim:'#a69cff',cloud:'#3c3866',key:1.0,ambient:.55,edge:.5,fog:.012,sunDisk:0,clouds:.4,exposure:.96,practical:1,position:[-6,9,-12]},
   // Interiors (2026-12-10, look stream). Meant for the `follow` shadow option: the ceiling then blocks the sun, daylight comes
   // in through the windows only and the room's own lamps (practical) carry the rest. Interior Day: a bright room by day.
