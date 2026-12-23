@@ -1,0 +1,184 @@
+{
+ "dir": "lush-living-room",
+ "name": "Lush · Living Room + Kitchen",
+ "tags": [
+  "lush",
+  "home",
+  "living room",
+  "kitchen",
+  "interior",
+  "sofa",
+  "tv",
+  "front door",
+  "porch"
+ ],
+ "notes": "Imported from Lush Studio (living-room-scene, day, TV off). Sectional sofa on the back wall (-Z), TV wall at the front, open kitchen and dining table through the opening on the left (-X), front door and porch on the right (+X). The front of the room (+Z) is open, so cameras can stand outside it. Lush lamps removed: light it with a preset.",
+ "lighting": "Daylight",
+ "source": {
+  "project": "Lush Studio",
+  "id": "living-room-scene",
+  "scale": 1.1
+ },
+ "models": [
+  {
+   "file": "lush-living-room.glb",
+   "bounds": {
+    "min": [
+     -38.279,
+     -1.1,
+     -37.195
+    ],
+    "max": [
+     41.721,
+     5.5,
+     42.805
+    ]
+   }
+  }
+ ],
+ "marks": {
+  "room": {
+   "p": [
+    1.496,
+    0.039,
+    0
+   ]
+  },
+  "sofa_front": {
+   "p": [
+    0.495,
+    0.039,
+    -0.88
+   ]
+  },
+  "door_inside": {
+   "p": [
+    2.42,
+    0.021,
+    2.805
+   ]
+  },
+  "porch": {
+   "p": [
+    4.29,
+    0,
+    2.805
+   ]
+  },
+  "kitchen": {
+   "p": [
+    -4.51,
+    -0.016,
+    3.08
+   ]
+  }
+ },
+ "cameras": {
+  "Window and sectional": {
+   "p": [
+    1.441,
+    1.683,
+    3.916
+   ],
+   "target": [
+    -0.44,
+    1.199,
+    -0.935
+   ],
+   "focal": 28
+  },
+  "Sectional from the window side": {
+   "p": [
+    -2.552,
+    1.54,
+    2.607
+   ],
+   "target": [
+    0.297,
+    1.309,
+    -1.507
+   ],
+   "focal": 28
+  },
+  "TV wall from the sectional": {
+   "p": [
+    -1.661,
+    1.595,
+    -2.101
+   ],
+   "target": [
+    0.132,
+    1.199,
+    3.872
+   ],
+   "focal": 36
+  },
+  "Front door from the room": {
+   "p": [
+    -0.55,
+    1.65,
+    0.77
+   ],
+   "target": [
+    3.19,
+    1.21,
+    2.695
+   ],
+   "focal": 31
+  },
+  "Into the room from the porch": {
+   "p": [
+    5.445,
+    1.705,
+    2.97
+   ],
+   "target": [
+    0.44,
+    1.1,
+    1.87
+   ],
+   "focal": 33
+  },
+  "Through to the kitchen": {
+   "p": [
+    1.87,
+    1.705,
+    3.3
+   ],
+   "target": [
+    -6.38,
+    1.1,
+    1.65
+   ],
+   "focal": 28
+  },
+  "Kitchen run and dining table": {
+   "p": [
+    -3.74,
+    1.76,
+    3.63
+   ],
+   "target": [
+    -7.7,
+    1.1,
+    1.43
+   ],
+   "focal": 28
+  },
+  "From the sink to the living room": {
+   "p": [
+    -7.04,
+    1.705,
+    0.605
+   ],
+   "target": [
+    1.1,
+    1.1,
+    1.76
+   ],
+   "focal": 27
+  }
+ },
+ "triangles": 78866,
+ "bytes": 4877344
+}

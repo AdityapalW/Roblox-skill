@@ -1,0 +1,118 @@
+{
+ "dir": "lush-school-exterior",
+ "name": "Lush · School Exterior",
+ "tags": [
+  "lush",
+  "school",
+  "exterior",
+  "brick",
+  "entrance",
+  "forecourt",
+  "lawn",
+  "trees",
+  "path"
+ ],
+ "notes": "Imported from Lush Studio (school-exterior, \"MERIDIAN HALL\"). Brick school front with an entrance canopy and steps, a paved forecourt, lawns, trees and a campus path running out to +Z.",
+ "lighting": "Blue Sky Day",
+ "source": {
+  "project": "Lush Studio",
+  "id": "school-exterior",
+  "scale": 1.1
+ },
+ "models": [
+  {
+   "file": "lush-school-exterior.glb",
+   "bounds": {
+    "min": [
+     -219.628,
+     -2.782,
+     -208.642
+    ],
+    "max": [
+     219.635,
+     13.757,
+     230.621
+    ]
+   }
+  }
+ ],
+ "marks": {
+  "forecourt": {
+   "p": [
+    2.64,
+    -0.006,
+    17.05
+   ]
+  },
+  "entrance": {
+   "p": [
+    3.795,
+    -0.006,
+    4.95
+   ]
+  },
+  "path": {
+   "p": [
+    5.5,
+    -0.011,
+    45.65
+   ]
+  }
+ },
+ "cameras": {
+  "School and forecourt": {
+   "p": [
+    -9.57,
+    1.848,
+    19.14
+   ],
+   "target": [
+    -1.815,
+    5.203,
+    0.627
+   ],
+   "focal": 35
+  },
+  "Front entrance and steps": {
+   "p": [
+    11.88,
+    1.804,
+    13.64
+   ],
+   "target": [
+    3.795,
+    3.014,
+    0.715
+   ],
+   "focal": 33
+  },
+  "Campus path toward the school": {
+   "p": [
+    5.72,
+    1.76,
+    48.4
+   ],
+   "target": [
+    3.52,
+    3.52,
+    4.4
+   ],
+   "focal": 33
+  },
+  "From the forecourt out along the path": {
+   "p": [
+    2.64,
+    1.815,
+    17.05
+   ],
+   "target": [
+    4.62,
+    1.43,
+    57.2
+   ],
+   "focal": 33
+  }
+ },
+ "triangles": 1218336,
+ "bytes": 5770272
+}

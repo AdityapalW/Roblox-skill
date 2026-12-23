@@ -1,0 +1,102 @@
+{
+ "dir": "lush-classroom",
+ "name": "Lush · Classroom",
+ "tags": [
+  "lush",
+  "school",
+  "classroom",
+  "desks",
+  "lockers",
+  "interior"
+ ],
+ "notes": "Imported from Lush Studio (classroom-scene, day). Closed room about 8.1 x 8.9 m, ceiling 3.4 m: 4 x 4 desks facing the chalkboard (-Z), windows down one side, lockers at the back (+Z), teacher desk front right. Lush lights removed: light it with a preset.",
+ "lighting": "Daylight",
+ "source": {
+  "project": "Lush Studio",
+  "id": "classroom-scene",
+  "scale": 1.1
+ },
+ "models": [
+  {
+   "file": "lush-classroom.glb",
+   "bounds": {
+    "min": [
+     -40,
+     -0.21,
+     -40
+    ],
+    "max": [
+     40,
+     3.498,
+     40
+    ]
+   }
+  }
+ ],
+ "marks": {
+  "front": {
+   "p": [
+    -0.495,
+    0,
+    -2.585
+   ]
+  },
+  "aisle": {
+   "p": [
+    0.11,
+    0,
+    0.77
+   ]
+  },
+  "back": {
+   "p": [
+    1.485,
+    0,
+    3.575
+   ]
+  }
+ },
+ "cameras": {
+  "Windows and chalkboard": {
+   "p": [
+    3.124,
+    1.804,
+    3.806
+   ],
+   "target": [
+    -0.957,
+    1.518,
+    -2.42
+   ],
+   "focal": 26
+  },
+  "Lockers and rear desks": {
+   "p": [
+    -0.781,
+    1.232,
+    1.408
+   ],
+   "target": [
+    -2.332,
+    1.144,
+    3.762
+   ],
+   "focal": 25
+  },
+  "Sunlit desks from the window aisle": {
+   "p": [
+    -3.201,
+    1.485,
+    2.805
+   ],
+   "target": [
+    0.143,
+    1.122,
+    -1.98
+   ],
+   "focal": 30
+  }
+ },
+ "triangles": 56062,
+ "bytes": 5449956
+}

@@ -1,0 +1,1240 @@
+{
+  "dir": "sakura-lane",
+  "name": "Sakura Lane · Walk Home",
+  "tags": [
+    "rural Japan",
+    "spring",
+    "street",
+    "ep8"
+  ],
+  "notes": "Shop at origin, walk east via home_00 to home_12.",
+  "lighting": "Clear Day",
+  "models": [
+    {
+      "file": "sakura-lane.glb",
+      "bounds": {
+        "min": [
+          -65,
+          -18.33116,
+          -64
+        ],
+        "max": [
+          106.84502,
+          29.96004,
+          80
+        ]
+      }
+    },
+    {
+      "file": "sakura-noodles.glb",
+      "bounds": {
+        "min": [
+          -13.20342,
+          -1.74413,
+          -12
+        ],
+        "max": [
+          13.1888,
+          9.06598,
+          14
+        ]
+      }
+    },
+    {
+      "file": "sakura-home.glb",
+      "bounds": {
+        "min": [
+          41.32522,
+          -0.199,
+          4.80222
+        ],
+        "max": [
+          56.5,
+          6.378,
+          13.63778
+        ]
+      }
+    }
+  ],
+  "marks": {
+    "door": {
+      "p": [
+        0,
+        0,
+        5
+      ],
+      "note": "Open entrance"
+    },
+    "queue": {
+      "p": [
+        0,
+        -0.08,
+        6.6
+      ],
+      "note": "Queue extends east"
+    },
+    "liam": {
+      "p": [
+        -2.56,
+        0.95,
+        3.73
+      ],
+      "note": "Tabletop"
+    },
+    "liam_west": {
+      "p": [
+        -3.7,
+        0,
+        3.73
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "liam_east": {
+      "p": [
+        -1.4200000000000002,
+        0,
+        3.73
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table2": {
+      "p": [
+        -2.56,
+        0.95,
+        1.5699999999999998
+      ],
+      "note": "Tabletop"
+    },
+    "table2_west": {
+      "p": [
+        -3.7,
+        0,
+        1.5699999999999998
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table2_east": {
+      "p": [
+        -1.4200000000000002,
+        0,
+        1.5699999999999998
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table3": {
+      "p": [
+        -2.56,
+        0.95,
+        -0.5900000000000003
+      ],
+      "note": "Tabletop"
+    },
+    "table3_west": {
+      "p": [
+        -3.7,
+        0,
+        -0.5900000000000003
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table3_east": {
+      "p": [
+        -1.4200000000000002,
+        0,
+        -0.5900000000000003
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table4": {
+      "p": [
+        2.56,
+        0.95,
+        3.73
+      ],
+      "note": "Tabletop"
+    },
+    "table4_west": {
+      "p": [
+        1.4200000000000002,
+        0,
+        3.73
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table4_east": {
+      "p": [
+        3.7,
+        0,
+        3.73
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table5": {
+      "p": [
+        2.56,
+        0.95,
+        1.5699999999999998
+      ],
+      "note": "Tabletop"
+    },
+    "table5_west": {
+      "p": [
+        1.4200000000000002,
+        0,
+        1.5699999999999998
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table5_east": {
+      "p": [
+        3.7,
+        0,
+        1.5699999999999998
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table6": {
+      "p": [
+        2.56,
+        0.95,
+        -0.5900000000000003
+      ],
+      "note": "Tabletop"
+    },
+    "table6_west": {
+      "p": [
+        1.4200000000000002,
+        0,
+        -0.5900000000000003
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "table6_east": {
+      "p": [
+        3.7,
+        0,
+        -0.5900000000000003
+      ],
+      "note": "Seat top .54 m, face table"
+    },
+    "aisle": {
+      "p": [
+        0,
+        0,
+        1.5
+      ],
+      "note": "Central aisle"
+    },
+    "luna": {
+      "p": [
+        0,
+        0,
+        -3.03
+      ],
+      "note": "Behind till, faces +Z"
+    },
+    "customer": {
+      "p": [
+        0,
+        0,
+        -1.05
+      ],
+      "note": "Faces -Z"
+    },
+    "receipt": {
+      "p": [
+        0,
+        1.22,
+        -2
+      ],
+      "note": "Counter"
+    },
+    "photo": {
+      "p": [
+        2.85,
+        2.23,
+        -4.876
+      ],
+      "note": "Wall reserved for framed photograph, faces +Z"
+    },
+    "cushion_0": {
+      "p": [
+        45.35,
+        0.42,
+        8.87
+      ],
+      "note": "Seat surface 0.19 m above tatami"
+    },
+    "cushion_1": {
+      "p": [
+        46.71,
+        0.42,
+        10.56
+      ],
+      "note": "Seat surface 0.19 m above tatami"
+    },
+    "cushion_2": {
+      "p": [
+        48.07,
+        0.42,
+        8.87
+      ],
+      "note": "Seat surface 0.19 m above tatami"
+    },
+    "cushion_3": {
+      "p": [
+        46.71,
+        0.42,
+        7.18
+      ],
+      "note": "Seat surface 0.19 m above tatami"
+    },
+    "tea": {
+      "p": [
+        46.71,
+        1.039,
+        8.87
+      ],
+      "note": "Low table"
+    },
+    "granny": {
+      "p": [
+        47.95,
+        0.42,
+        7.08
+      ],
+      "note": "Faces the entrance"
+    },
+    "liam_living": {
+      "p": [
+        45.2,
+        0.42,
+        11
+      ],
+      "note": "Faces Granny"
+    },
+    "box_hidden": {
+      "p": [
+        52.65,
+        0.425,
+        8.93
+      ],
+      "note": "Base centre. Use a box up to 0.32 m high."
+    },
+    "box_out": {
+      "p": [
+        52.65,
+        0.425,
+        10.214
+      ],
+      "note": "Slide along world +Z from box_hidden"
+    },
+    "liam_box": {
+      "p": [
+        51.665,
+        0.42,
+        10.54
+      ],
+      "note": "Kneeling space beside the bed"
+    },
+    "bedroom_door": {
+      "p": [
+        49.6,
+        0.448,
+        11.55
+      ],
+      "note": "Clear opening"
+    },
+    "bed": {
+      "p": [
+        53.28,
+        1.38,
+        8.39
+      ],
+      "note": "Duvet centre"
+    },
+    "porch_0": {
+      "p": [
+        42.339,
+        0.295,
+        9.22
+      ],
+      "note": "Step"
+    },
+    "porch_1": {
+      "p": [
+        41.95,
+        0.17,
+        9.22
+      ],
+      "note": "Step"
+    },
+    "porch_2": {
+      "p": [
+        41.561,
+        0.045,
+        9.22
+      ],
+      "note": "Step"
+    },
+    "family_door": {
+      "p": [
+        43.6,
+        0.42,
+        9.22
+      ],
+      "note": "Entrance faces -X"
+    },
+    "desk_paper": {
+      "p": [
+        53.203,
+        1.391,
+        12.12
+      ],
+      "note": "Desk writing surface"
+    },
+    "hallway": {
+      "p": [
+        48.536,
+        0.42,
+        11.564
+      ],
+      "note": "Approach bedroom"
+    },
+    "threshold": {
+      "p": [
+        43.005,
+        0.42,
+        9.22
+      ],
+      "note": "Top landing"
+    },
+    "home_00": {
+      "p": [
+        0,
+        0,
+        5
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_01": {
+      "p": [
+        0,
+        -0.08,
+        6.65
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_02": {
+      "p": [
+        0.9,
+        -0.08,
+        8.19
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_03": {
+      "p": [
+        3.5,
+        -0.08,
+        8.99
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_04": {
+      "p": [
+        8,
+        -0.08,
+        9.18
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_05": {
+      "p": [
+        13.5,
+        -0.08,
+        9.22
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_06": {
+      "p": [
+        18.5,
+        -0.08,
+        9.1
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_07": {
+      "p": [
+        23.6,
+        -0.08,
+        8.88
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_08": {
+      "p": [
+        28.3,
+        -0.08,
+        8.8
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_09": {
+      "p": [
+        33.5,
+        -0.08,
+        9
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_10": {
+      "p": [
+        37.7,
+        -0.08,
+        9.15
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_11": {
+      "p": [
+        39.75,
+        -0.08,
+        9.22
+      ],
+      "note": "Walk home in increasing order"
+    },
+    "home_12": {
+      "p": [
+        40.72,
+        -0.08,
+        9.22
+      ],
+      "note": "Walk home in increasing order"
+    }
+  },
+  "cameras": {
+    "House": {
+      "p": [
+        33.19,
+        1.8,
+        9.5
+      ],
+      "target": [
+        43.49,
+        2.59,
+        9.22
+      ],
+      "focal": 49
+    },
+    "duskHouse": {
+      "p": [
+        35.42,
+        1.66,
+        7.6
+      ],
+      "target": [
+        43.39,
+        2.23,
+        9.22
+      ],
+      "focal": 56
+    },
+    "LivingRoom": {
+      "p": [
+        43.794,
+        1.76,
+        9.9
+      ],
+      "target": [
+        47.26,
+        1.78,
+        8.75
+      ],
+      "focal": 66
+    },
+    "Tea": {
+      "p": [
+        45.21,
+        1.525,
+        6.28
+      ],
+      "target": [
+        46.76,
+        1.34,
+        9.03
+      ],
+      "focal": 58
+    },
+    "duskBedroom": {
+      "p": [
+        50.15,
+        1.902,
+        11.86
+      ],
+      "target": [
+        52.962,
+        1.57,
+        8.695
+      ],
+      "focal": 62
+    },
+    "duskReceiptBox": {
+      "p": [
+        51.635,
+        0.751,
+        11.057
+      ],
+      "target": [
+        52.72,
+        0.737,
+        9.047
+      ],
+      "focal": 49
+    },
+    "duskRoomDesk": {
+      "p": [
+        50.9,
+        2.11,
+        6.46
+      ],
+      "target": [
+        53.12,
+        1.76,
+        11.97
+      ],
+      "focal": 58
+    },
+    "duskBedroomPortrait": {
+      "p": [
+        50.08,
+        1.67,
+        10.76
+      ],
+      "target": [
+        53.499,
+        1.73,
+        8.51
+      ],
+      "focal": 75
+    },
+    "RoomReverse": {
+      "p": [
+        48.67,
+        2.09,
+        7.48
+      ],
+      "target": [
+        44.89,
+        1.82,
+        10.88
+      ],
+      "focal": 61
+    },
+    "RoomPortrait": {
+      "p": [
+        44.14,
+        1.96,
+        10.83
+      ],
+      "target": [
+        47.77,
+        1.77,
+        7.93
+      ],
+      "focal": 69
+    },
+    "duskBedroomReverse": {
+      "p": [
+        55.22,
+        1.87,
+        10.8
+      ],
+      "target": [
+        50.71,
+        1.73,
+        7.57
+      ],
+      "focal": 63
+    },
+    "duskTeaDetail": {
+      "p": [
+        45.64,
+        1.65,
+        7.65
+      ],
+      "target": [
+        46.724,
+        1.19,
+        8.805
+      ],
+      "focal": 49
+    },
+    "spring": {
+      "p": [
+        -4.74,
+        1.55,
+        12.93
+      ],
+      "target": [
+        -0.22,
+        2.42,
+        5
+      ],
+      "focal": 55
+    },
+    "front": {
+      "p": [
+        0.24,
+        1.62,
+        12.25
+      ],
+      "target": [
+        0,
+        2.21,
+        5
+      ],
+      "focal": 52
+    },
+    "dusk": {
+      "p": [
+        0.4,
+        1.62,
+        12.2
+      ],
+      "target": [
+        0,
+        2.04,
+        4.91
+      ],
+      "focal": 49
+    },
+    "dining": {
+      "p": [
+        0,
+        1.85,
+        5.18
+      ],
+      "target": [
+        -0.3,
+        1.43,
+        -1.25
+      ],
+      "focal": 65
+    },
+    "two": {
+      "p": [
+        -1.55,
+        1.64,
+        4.86
+      ],
+      "target": [
+        -2.46,
+        1.29,
+        3.24
+      ],
+      "focal": 69
+    },
+    "counter": {
+      "p": [
+        0.8,
+        1.76,
+        0.22
+      ],
+      "target": [
+        0,
+        1.8,
+        -2.55
+      ],
+      "focal": 57
+    },
+    "duskEntrancePortrait": {
+      "p": [
+        0.31,
+        1.52,
+        12.25
+      ],
+      "target": [
+        0,
+        2.17,
+        4.96
+      ],
+      "focal": 65
+    },
+    "duskTablePortrait": {
+      "p": [
+        -0.56,
+        1.56,
+        4.73
+      ],
+      "target": [
+        -2.64,
+        1.3,
+        3.68
+      ],
+      "focal": 61
+    },
+    "duskReverse": {
+      "p": [
+        0,
+        1.71,
+        -3.99
+      ],
+      "target": [
+        0,
+        1.54,
+        2.7
+      ],
+      "focal": 60
+    },
+    "kitchenMemory": {
+      "p": [
+        2.44,
+        2.145,
+        -3.29
+      ],
+      "target": [
+        2.85,
+        2.282,
+        -4.836
+      ],
+      "focal": 37
+    },
+    "duskReceiptPass": {
+      "p": [
+        1.76,
+        1.7,
+        -0.31
+      ],
+      "target": [
+        0,
+        1.38,
+        -2.03
+      ],
+      "focal": 49
+    },
+    "duskAisle": {
+      "p": [
+        0.27,
+        1.5,
+        4.69
+      ],
+      "target": [
+        -0.38,
+        1.41,
+        -1.3
+      ],
+      "focal": 61
+    },
+    "duskCorner": {
+      "p": [
+        -3.89,
+        1.67,
+        2.69
+      ],
+      "target": [
+        0.23,
+        1.26,
+        -1.3
+      ],
+      "focal": 58
+    },
+    "duskSupper": {
+      "p": [
+        -2.17,
+        1.845,
+        4.731
+      ],
+      "target": [
+        -2.56,
+        1.02,
+        3.749
+      ],
+      "focal": 54
+    },
+    "duskLastPair": {
+      "p": [
+        -0.78,
+        1.46,
+        2.39
+      ],
+      "target": [
+        -2.55,
+        1.22,
+        3.62
+      ],
+      "focal": 56
+    },
+    "aerial": {
+      "p": [
+        -6,
+        17.5,
+        25
+      ],
+      "target": [
+        14,
+        1,
+        8
+      ],
+      "focal": 54
+    },
+    "hillView": {
+      "p": [
+        35.2,
+        10.3,
+        22.4
+      ],
+      "target": [
+        11.3,
+        3,
+        8
+      ],
+      "focal": 54
+    },
+    "duskWalkPortrait": {
+      "p": [
+        21,
+        1.44,
+        9.55
+      ],
+      "target": [
+        34.3,
+        1.64,
+        9.04
+      ],
+      "focal": 64
+    },
+    "crossing": {
+      "p": [
+        11.61,
+        1.48,
+        11.33
+      ],
+      "target": [
+        16.14,
+        2.1,
+        4.35
+      ],
+      "focal": 58
+    },
+    "portrait": {
+      "p": [
+        10.95,
+        1.45,
+        8.97
+      ],
+      "target": [
+        24.7,
+        2.1,
+        9.23
+      ],
+      "focal": 69
+    },
+    "duskPortrait": {
+      "p": [
+        8.25,
+        1.46,
+        10.61
+      ],
+      "target": [
+        2.19,
+        1.66,
+        7.25
+      ],
+      "focal": 66
+    },
+    "lane": {
+      "p": [
+        0.08,
+        1.6,
+        8.58
+      ],
+      "target": [
+        18,
+        2.65,
+        9.35
+      ],
+      "focal": 54
+    },
+    "shopView": {
+      "p": [
+        7.87,
+        1.76,
+        11.43
+      ],
+      "target": [
+        0.35,
+        2.03,
+        5.85
+      ],
+      "focal": 52
+    },
+    "duskReceipt": {
+      "p": [
+        12.1,
+        1.57,
+        9.56
+      ],
+      "target": [
+        1.1,
+        1.73,
+        7.04
+      ],
+      "focal": 46
+    },
+    "walk": {
+      "p": [
+        13,
+        1.62,
+        9.25
+      ],
+      "target": [
+        27,
+        2.06,
+        9.58
+      ],
+      "focal": 53
+    },
+    "duskHome": {
+      "p": [
+        22.58,
+        1.44,
+        9.34
+      ],
+      "target": [
+        38,
+        1.93,
+        9.16
+      ],
+      "focal": 48
+    },
+    "gate": {
+      "p": [
+        32.16,
+        1.63,
+        9.6
+      ],
+      "target": [
+        42,
+        1.82,
+        10.8
+      ],
+      "focal": 51
+    }
+  },
+  "triangles": 757834,
+  "bytes": 112425452,
+  "lights": [
+    {
+      "name": "Door -1",
+      "p": [
+        -1.64,
+        2.39,
+        5.95
+      ],
+      "power": 6,
+      "color": "#ffb367"
+    },
+    {
+      "name": "Door 1",
+      "p": [
+        1.64,
+        2.39,
+        5.95
+      ],
+      "power": 6,
+      "color": "#ffb367"
+    },
+    {
+      "name": "Table glow -1",
+      "p": [
+        -2.56,
+        2.43,
+        1.57
+      ],
+      "power": 10,
+      "color": "#ffb367"
+    },
+    {
+      "name": "Table glow 1",
+      "p": [
+        2.56,
+        2.43,
+        1.57
+      ],
+      "power": 10,
+      "color": "#ffb367"
+    },
+    {
+      "name": "Kitchen",
+      "p": [
+        0,
+        2.43,
+        -3.32
+      ],
+      "power": 13,
+      "color": "#ffb367"
+    },
+    {
+      "name": "Service",
+      "p": [
+        0,
+        2.58,
+        -1.35
+      ],
+      "power": 9,
+      "color": "#ffb367"
+    },
+    {
+      "name": "Tea pendant",
+      "p": [
+        46.71,
+        3.03,
+        8.87
+      ],
+      "power": 10,
+      "color": "#ffc37b"
+    },
+    {
+      "name": "Alcove",
+      "p": [
+        48.37,
+        2.83,
+        6.87
+      ],
+      "power": 3,
+      "color": "#ffc37b"
+    },
+    {
+      "name": "Reading lamp",
+      "p": [
+        54.649,
+        1.635,
+        10.338
+      ],
+      "power": 2.8,
+      "color": "#ffac59"
+    },
+    {
+      "name": "Blue hour",
+      "p": [
+        52.43,
+        2.64,
+        6.45
+      ],
+      "power": 6,
+      "color": "#84bcff"
+    },
+    {
+      "name": "Porch",
+      "p": [
+        41.99,
+        2.48,
+        9.22
+      ],
+      "power": 6,
+      "color": "#ffc37b"
+    },
+    {
+      "name": "Study shade",
+      "p": [
+        53.14,
+        1.69,
+        12.054
+      ],
+      "power": 0.29,
+      "color": "#ffd69a"
+    },
+    {
+      "name": "Street lamp 3.2",
+      "p": [
+        3.2,
+        3.95,
+        11.65
+      ],
+      "power": 15,
+      "color": "#ffcd8b"
+    },
+    {
+      "name": "Street lamp 16.8",
+      "p": [
+        16.8,
+        3.95,
+        11.65
+      ],
+      "power": 15,
+      "color": "#ffcd8b"
+    },
+    {
+      "name": "Street lamp 27.2",
+      "p": [
+        27.2,
+        3.95,
+        11.65
+      ],
+      "power": 15,
+      "color": "#ffcd8b"
+    },
+    {
+      "name": "Street lamp 40.4",
+      "p": [
+        40.4,
+        3.95,
+        11.65
+      ],
+      "power": 15,
+      "color": "#ffcd8b"
+    },
+    {
+      "name": "Path light 9.21",
+      "p": [
+        9.21,
+        2.93,
+        5.93
+      ],
+      "power": 9,
+      "color": "#ff9851"
+    },
+    {
+      "name": "Path light 18.63",
+      "p": [
+        18.63,
+        2.93,
+        5.93
+      ],
+      "power": 9,
+      "color": "#ff9851"
+    },
+    {
+      "name": "Path light 26.86",
+      "p": [
+        26.86,
+        2.93,
+        5.93
+      ],
+      "power": 9,
+      "color": "#ff9851"
+    },
+    {
+      "name": "Path light 36.34",
+      "p": [
+        36.34,
+        2.93,
+        5.93
+      ],
+      "power": 9,
+      "color": "#ff9851"
+    },
+    {
+      "name": "Warm window return",
+      "p": [
+        20.86,
+        2.64,
+        7.48
+      ],
+      "power": 5.2,
+      "color": "#ffca93"
+    }
+  ]
+}
